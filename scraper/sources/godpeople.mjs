@@ -7,6 +7,7 @@ export default {
   id: 'godpeople', short: 'gp', name: '갓피플', group: '구인 사이트',
   home: 'https://recruit.godpeople.com/?GO=recruit_find&rc_tab=1',
   enabled: true,
+  viaKR: true,       // 11/25부터 GitHub(미국) 서버만 403 → 서울 중계(kr-relay) 경유. 맥은 직접
   pages: 2,          // 1쪽 = 100건
   async collect({ http }) {
     const out = [];

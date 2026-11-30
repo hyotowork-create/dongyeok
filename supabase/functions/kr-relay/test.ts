@@ -81,6 +81,9 @@ Deno.test("허용하지 않은 사이트·POST·메서드는 거절", async () =
   const ok = await call({ url: "https://www.csu.ac.kr/api/user/board/getBoardContentSummaryList", method: "POST", body: "page=1", headers: { "Content-Type": "application/x-www-form-urlencoded" } }, t);
   eq(ok.headers.get("x-upstream-status"), "200", "총신대 목록 API POST는 허용");
   eq(seen[0].method, "POST");
+  const gp = await call({ url: "https://recruit.godpeople.com/ajax_file.php", method: "POST", body: "rc_pgno=1" }, t);
+  eq(gp.headers.get("x-upstream-status"), "200", "갓피플 목록 POST는 허용");
+  eq((await call({ url: "https://recruit.godpeople.com/other.php", method: "POST", body: "a=1" }, t)).status, 403, "갓피플 다른 주소 POST는 거절");
 });
 Deno.test("넘겨주기는 허용 목록 안에서만 따라감", async () => {
   const t = await token();

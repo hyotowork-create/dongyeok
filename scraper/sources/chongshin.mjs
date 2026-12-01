@@ -7,7 +7,7 @@ const strip = h => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, '
 
 export default {
   id: 'chongshin', short: 'cs', name: '총신대', group: '신학교',
-  home: 'https://www.csu.ac.kr/?m1=page&menu_id=1110',
+  home: 'https://dept.csu.ac.kr/?m1=page&menu_id=1110',   // 2026-12-01 www.csu.ac.kr → dept.csu.ac.kr로 옮김(옛 주소는 301·308로 넘겨줌)
   enabled: true,
   noDetail: true,    // 상세 화면은 자바스크립트로 그려 읽을 것이 없음 — 본문은 목록 API에서 받음
   viaKR: true,       // 해외(GitHub) 접속을 막음 → GitHub Actions에서는 서울 중계 함수(kr-relay)를 거침
@@ -16,7 +16,7 @@ export default {
   async collect({ http }) {
     const out = [];
     for (let page = 1; page <= this.pages; page++) {
-      const ask = (withBody, count) => http.request('https://www.csu.ac.kr/api/user/board/getBoardContentSummaryList', {
+      const ask = (withBody, count) => http.request('https://dept.csu.ac.kr/api/user/board/getBoardContentSummaryList', {
         source: this, method: 'POST', timeoutMs: withBody ? 60000 : 20000,
         body: new URLSearchParams({ boardIdList: '178', isAvailable: '1', isDeleted: '0', page: String(page), count: String(count), includeBody: withBody ? '1' : '0', orderByCode: '4', parentBoardContentId: '-1', includeProperties: '1' }),
         headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8', Referer: this.home, 'X-Requested-With': 'XMLHttpRequest' }
@@ -45,7 +45,7 @@ export default {
             addr: parseAddress(strip(it.body)) || (p.location ? parseAddress('주소 ' + p.location) : null),
             info: parseInfo(strip(it.body)),
           } : {}),
-          url: `https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=${encodeURIComponent(it.id)}`
+          url: `https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=${encodeURIComponent(it.id)}`
         });
       }
       if (list.length < 50) break;

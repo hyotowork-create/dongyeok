@@ -30,7 +30,7 @@
 | 운영자 맥의 작업 폴더 | `~/Downloads/dongyeok` (git 클론, origin = 위 저장소) |
 | 배포 | `.github/workflows/fetch-jobs.yml`. main에 push하면 배포만, 예약·수동 실행이면 수집→커밋→배포. Pages Source = GitHub Actions |
 | 자동 수집 | 하루 3번 — KST 06·12·18시에 시작하는 수집 시간대마다 한 번. 예약은 06~23시 매시 17·47분에 깨어나(`cron: '17,47 21-23,0-14 * * *'`) 이번 시간대에 아직 안 모았을 때만 수집(10/13부터, 아래 결정 기록) |
-| 해외 차단 출처 | 총신대·대신대·목원대·기독정보넷·갓피플은 **서울 리전 Supabase 함수 `kr-relay`를 거쳐** GitHub가 직접 모읍니다. 광신대만 운영자 맥(launchd)이 모읍니다 |
+| 해외 차단 출처 | 총신대(12/1부터 `dept.csu.ac.kr`)·대신대·목원대·기독정보넷은 **서울 리전 Supabase 함수 `kr-relay`를 거쳐** GitHub가 직접 모읍니다. 광신대·갓피플(클라우드 주소 전부 차단)·아신대(GitHub에서 접속 끊김)는 운영자 맥(launchd)이 모읍니다 |
 | 커뮤니티 기능 | Supabase 운영 중. 프로젝트 `xjmexzeyxkxqsgvwaupz`(서울 ap-northeast-2, 조직 dongyeok, Free). **이용자는 로그인 없이 익명 식별값(Supabase anonymous sign-in)으로 쓰고 개인정보를 받지 않습니다.** 이메일 로그인은 운영자만(관리자 2명: 처음 운영자 메일 + 공개 메일 seraphim7997@gmail.com, 10/12 추가) |
 | 공개 연락처 | `seraphim7997@gmail.com` — `config.js` `contactEmail`. 신고·임시조치·삭제 요청 접수처로 이용 안내·개인정보처리방침에 표시됨 |
 | 디자인 | v2: 밤색(#0e1230)·금색(#ffc24b)·보라(#7c5cff), 예배 사진 슬라이드와 조명 빔, Unsplash 사진 핫링크 |
@@ -84,7 +84,7 @@
 | Supabase Auth | Anonymous sign-ins **켜짐**, Email(운영자 전용), Site URL·Redirect = 공개 주소 | 운영자 메일은 Supabase 기본 메일 |
 | Supabase DB | `supabase/schema.sql` 전체 적용됨(여러 번 실행 안전) | 관리자 2명(`public.admins`) |
 | Supabase Storage | 버킷 `resources`(10MB, 문서·이미지) | 익명 이용자 업로드 금지(정책·트리거) |
-| Supabase Edge Function | **`kr-relay`**(서울 중계) — 코드 `supabase/functions/kr-relay/index.ts` | 대시보드에 붙여 넣거나 Supabase 커넥터 `deploy_edge_function`으로 배포(11/30 2판, 배포 전 `get_edge_function`으로 운영 코드가 저장소와 같은지 확인). 시험용 `probe-kr`은 2026-10-12 삭제 |
+| Supabase Edge Function | **`kr-relay`**(서울 중계) — 코드 `supabase/functions/kr-relay/index.ts` | 대시보드에 붙여 넣거나 Supabase 커넥터 `deploy_edge_function`으로 배포(12/1 3판, 배포 전 `list_edge_functions`·`get_edge_function`으로 운영 코드가 저장소와 같은지 확인). 시험용 `probe-kr`은 2026-10-12 삭제 |
 | 운영자 맥 launchd | `~/Library/LaunchAgents/kr.dongyeok.fetch.plist`(05:45·11:45·17:45) → `~/Developer/dongyeok-collector/scripts/mac-fetch-jobs.sh` | 별도 git 클론. `~/Downloads`는 macOS 폴더 보호로 예약 작업이 못 읽음 |
 | 세라핌 | 저장소 `hyotowork-create/Seraphim`, 최신 릴리스 **0.4.0**(2026-11-14, Windows 설치형·포터블, Mac Apple Silicon·Intel dmg, ad-hoc 서명 — 공증 없음, 운영자 결정) | 사이트 「내려받기」 = `/releases/latest`. 운영자 맥 작업 브랜치(`feature/v0.2.0-worship-tools`)의 기능은 0.4.0에 모두 합쳐짐(가사 든 시험 파일은 가짜 문구로 바꿈) |
 | 사진 | Unsplash 핫링크(`photo-…` 아이디) | 목록은 운영가이드 2-3 |
@@ -189,9 +189,9 @@ promo/                     홍보 문구(저장소 제외)
 - **어디서 요청하나**
   | 출처 | GitHub Actions(미국) | 경로 |
   |---|---|---|
-  | 20곳 | 직접 | GitHub |
-  | 총신대·대신대·목원대·기독정보넷·갓피플 | 막힘 | GitHub → **서울 함수 kr-relay** → 사이트 |
-  | 광신대 | 막힘(서울 함수도 TLS 실패) | 운영자 맥 launchd → `data/jobs-local.json` → GitHub가 합침 |
+  | 19곳(아신대는 실패가 잦아 사실상 맥) | 직접 | GitHub |
+  | 총신대·대신대·목원대·기독정보넷 | 막힘 | GitHub → **서울 함수 kr-relay** → 사이트 |
+  | 광신대·갓피플 | 막힘(광신대는 서울 함수도 TLS 실패, 갓피플은 서울 AWS도 403) | 운영자 맥 launchd → `data/jobs-local.json` → GitHub가 합침 |
 - **저장하는 것**: 제목, 날짜, 원문 링크, 교회명(교회·공동체로 끝나는 이름만), 지역, 직책, 모집 부서, 교단, 마감, 사례비 숫자, 그리고 본문에서 정해진 낱말로만 뽑은 `addr`(교회 주소: 시도 시군구 도로명·읍면동 번지)과 `info`(사역 형태·처우·제출 서류·나이 상한, `lib.mjs` `parseAddress`·`parseInfo`). 본문 문장·연락처·작성자 이름은 저장하지 않습니다.
   - `info`가 없는(`undefined`) 공고는 본문을 한 번 다시 읽어 채웁니다(11/1 이전 공고, 목록에서 사례비만 받은 영남신대·기독정보넷). 못 찾으면 `null`. 총신대는 목록 API 본문에서 바로 뽑습니다(`noDetail`).
 - **병합 규칙**
@@ -209,7 +209,7 @@ promo/                     홍보 문구(저장소 제외)
 - **직책**: 제목 + 부서 + 태그로 분류합니다. 제목으로 모르면 본문 앞부분에서 교역자 직책만 보충합니다(`posHint`).
 - **서울 중계(kr-relay)**
   - 수집기(`KrRelay`)는 워크플로 환경값 `KR_RELAY_URL`·`KR_RELAY_APIKEY`(공개값)와 Actions OIDC 토큰이 있을 때만 켜집니다. 맥에서는 꺼져 있습니다.
-  - 함수는 허용 5개 사이트만 중계합니다(GET, POST는 총신대 목록 API·갓피플 목록 주소만). 이 저장소 main의 OIDC 토큰만 받고, 서울이 아니면 거절합니다. 비밀키 없음.
+  - 함수는 허용 사이트만 중계합니다(총신대 새·옛 주소, 대신대, 목원대, 기독정보넷. GET, POST는 총신대 목록 API만). 이 저장소 main의 OIDC 토큰만 받고, 서울이 아니면 거절합니다. 비밀키 없음.
   - UA·robots.txt·3초 간격은 수집기가 그대로 지킵니다. 출처 상태 `note`에 「서울 중계 서버 경유」가 붙습니다.
   - 출처를 중계에 넣거나 뺄 때는 소스의 `viaKR`과 함수의 `ALLOW`를 같이 고치고 함수를 다시 배포합니다.
 - **맥 보충 수집**
@@ -398,4 +398,6 @@ gh workflow run fetch-jobs.yml -R hyotowork-create/dongyeok --ref main -f args="
 | 2026-11-24 | (운영자 지시) **배포 액션 버전 올림**: 11/20·21·24 배포 단계가 「github-pages 결과물을 찾지 못함」으로 실패(GitHub 일시 오류로 보이나 반복) → `checkout` v4→v7, `setup-node` v4→v7, `configure-pages` v5→v6, `upload-pages-artifact` v3→v5, `deploy-pages` v4→v5(모두 Node 24 실행, Node 20 지원 종료 경고도 없어짐). 입력값 바뀐 것 없음, 공개 파일에 점(.)으로 시작하는 파일 없음 확인. 수집기가 쓰는 Node 버전(20)은 그대로 |
 | 2026-11-25 | (운영자 승인) 정밀점검: 액션 버전을 올린 뒤에도 배포 단계가 「artifact metadata 가져오기 실패」로 2번 더 실패(결과물은 올라가 있음) → **배포 실패 시 1분 뒤 한 번 더 시도**(`continue-on-error` + 재시도 단계). 갓피플이 GitHub에서만 403(맥에서는 우리 UA로 200, 맥 보충이 자동으로 맡음), 대신대는 중계·맥 모두 접속 실패 뒤 맥에서 다시 응답(학교 서버 일시 장애로 봄) |
 | 2026-11-30 | (운영자 승인) 점검: 맥이 11/26 저녁~11/30 밤 거의 꺼져 맥 보충이 4.4일 멈춤 → 수동 보충(aeb3990, 갓피플 200·광신대 10·아신대 9). **갓피플을 서울 중계로**(11/25부터 GitHub에서만 403): 소스 `viaKR`, 함수 `ALLOW`에 `recruit.godpeople.com`(POST는 `/ajax_file.php`만), 함수 2판을 Supabase 커넥터로 배포(배포 전 운영 코드=저장소 확인), 중계 점검 7·14개 통과. 배포 재시도는 11/27·11/28 깊게 읽기 회차에서 실제로 두 번 살림 |
+| 2026-11-30 | (정정) 갓피플 서울 중계 시험(저장 안 함)에서 서울 AWS도 403 → 중계로는 안 됨. 피클(AI 비서)도 클라우드에서 접속해 같은 이유로 안 됨(노션 「피클 ↔ 클로드 소통함」에 공유). 갓피플은 맥 보충만 |
+| 2026-12-01 | (운영자 승인) **총신대 주소 이전 대응**: 12/1 오전 총신대가 게시판을 `www.csu.ac.kr`→`dept.csu.ac.kr`로 옮김(옛 주소는 301·308로 넘겨줌) → 12시 회차부터 「넘겨준 곳이 허용하지 않은 사이트」로 실패. 소스 주소 3곳(게시판·목록 API·공고 링크)을 새 주소로, 함수 `ALLOW`에 `dept.csu.ac.kr` 추가(옛 주소 유지), 갓피플 중계 허용·`viaKR`은 되돌림. 함수 3판 배포, 점검 7·14·18개 통과. 새 주소 robots.txt는 없음(404) |
 | 2026-10-29 | **세라핌 0.3.1 릴리스**(Mac 「손상된 앱」 수정: 앱 전체 ad-hoc 서명, 빌드 중 서명 점검 — 못 맞추면 릴리스 중단, Seraphim main 361221e, Release run 40808130655). Apple 개발자 계정·공증은 계획 없음(운영자 결정) → Mac은 첫 실행 때 「그래도 열기」 1번. 사이트 내려받기 창의 「Mac 버전 수정 중」 문단 삭제, 터미널 방법은 0.3.0 이하용으로 표시 |

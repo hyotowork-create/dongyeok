@@ -2,7 +2,7 @@
 //
 // GitHub Actions(미국 서버)의 청빙 수집기가 해외 접속을 막는 출처에 접속할 때, 서울 리전에서 같은 식별 UA로
 // 대신 요청하고 응답을 그대로 돌려준다. robots.txt 확인과 3초 간격은 수집기(scraper/lib.mjs)가 그대로 지킨다.
-//  - 정해 둔 사이트(ALLOW)만 중계한다. GET만 받고, POST는 총신대·갓피플 목록 주소만 받는다. 아무 주소나 받는 프록시가 아니다.
+//  - 정해 둔 사이트(ALLOW)만 중계한다. GET만 받고, POST는 총신대 목록 API만 받는다. 아무 주소나 받는 프록시가 아니다.
 //  - 호출 권한은 이 저장소의 main 브랜치 GitHub Actions가 발급한 OIDC 토큰으로만 증명한다(따로 둔 비밀키 없음).
 //  - 서울(ap-northeast-2)이 아닌 곳에서 실행되면 거절한다. 호출할 때 x-region 헤더로 서울을 지정해야 한다.
 //  - 응답 본문은 저장하지 않고 넘기기만 한다. 로그에는 사이트·경로·상태·크기만 남긴다.
@@ -19,11 +19,11 @@ const BRANCH = "refs/heads/main";
 const REGION = "ap-northeast-2";
 
 const ALLOW: Record<string, { post?: string[]; extraCa?: boolean }> = {
-  "www.csu.ac.kr": { post: ["/api/user/board/getBoardContentSummaryList"] }, // 총신대
+  "dept.csu.ac.kr": { post: ["/api/user/board/getBoardContentSummaryList"] }, // 총신대(2026-12-01 이 주소로 옮김)
+  "www.csu.ac.kr": { post: ["/api/user/board/getBoardContentSummaryList"] }, // 총신대 옛 주소(새 주소로 넘겨줌)
   "www.daeshin.ac.kr": { extraCa: true }, // 대신대(서버가 중간 인증서를 빠뜨림)
   "www.mokwon.ac.kr": {}, // 목원대
   "www.cjob.co.kr": {}, // 기독정보넷
-  "recruit.godpeople.com": { post: ["/ajax_file.php"] }, // 갓피플(11/25부터 GitHub 서버만 403, 한국 회선은 우리 UA 그대로 허용)
 };
 const PASS_HEADERS = ["content-type", "referer", "x-requested-with", "accept"];
 const MAX_BYTES = 4 * 1024 * 1024; // 총신대 목록 1쪽(본문 포함)이 약 0.8MB

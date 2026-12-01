@@ -5,7 +5,7 @@
 # 그래서 평소에는 광신대만 맥이 맡고, 중계가 실패한 출처가 생기면 auto가 자동으로 다시 맡는다.
 #
 #   수동 실행:  zsh scripts/mac-fetch-jobs.sh
-#   자동 실행:  docs/운영가이드.md 6-3의 launchd 설정 참고
+#   자동 실행:  docs/운영가이드.md 6-3의 launchd 설정 참고(하루 3번 kr.dongyeok.fetch + 맥이 켜질 때 kr.dongyeok.fetch-boot가 --if-stale로)
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
@@ -19,6 +19,12 @@ pull() { for n in 1 2 3; do git pull --rebase --autostash --quiet origin main &&
   # 지난 회차가 커밋만 하고 올리지 못했을 수 있음(10/15 올리는 중 잠들어 끊김 → 그 뒤 --ff-only가 계속 멈춤) → 최신 위에 다시 얹고 남은 것 올림
   pull
   [ "$(git rev-list --count origin/main..HEAD)" = 0 ] || { git push -q origin main && echo "지난 회차 커밋 올림"; }
+  # 맥이 켜질 때(launchd kr.dongyeok.fetch-boot) 부르면 직전 보충이 6시간 안이면 건너뜀 — 꺼져 있던 동안 빠진 회차만 메움(12/1)
+  if [ "${1:-}" = "--if-stale" ]; then
+    age=$(node -e 'try{console.log(Math.floor((Date.now()-new Date(require("./data/jobs-local.json").updatedAt))/3600e3))}catch{console.log(999)}')
+    if [ "$age" -lt 6 ]; then echo "켜질 때 확인: 직전 보충이 ${age}시간 전 — 건너뜀"; exit 0; fi
+    echo "켜질 때 확인: 직전 보충이 ${age}시간 전 — 보충함"
+  fi
   [ -d scraper/node_modules ] || (cd scraper && npm ci --no-audit --no-fund)
   node scraper/test-parsers.mjs > /dev/null
   # GitHub(해외)에서 막히는 출처만 맥(한국 회선)에서 보충 수집 → data/jobs-local.json

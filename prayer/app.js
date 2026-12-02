@@ -12,6 +12,8 @@
 
   // ---------- 오르간 소리 ----------
   let ac = null, out = null, playing = false, loopTimer = null;
+  const voices = new Set(); // 예약된 소리 — 끌 때 모두 멈춤
+  const ctx = () => { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); return ac; };
   const CHORDS = [[48, 55, 60, 64, 67], [45, 52, 57, 60, 64], [41, 48, 53, 57, 60], [43, 50, 55, 59, 62], [48, 55, 60, 64, 67], [41, 48, 53, 57, 65], [43, 50, 55, 62, 67], [48, 52, 55, 60, 64]];
   const hz = m => 440 * 2 ** ((m - 69) / 12);
   function organChord(notes, t, dur) {
@@ -20,11 +22,11 @@
       o.type = 'sine'; o.frequency.value = hz(m) * mul;
       e.gain.setValueAtTime(0, t); e.gain.linearRampToValueAtTime(g * .035, t + 1.6); e.gain.setValueAtTime(g * .035, t + dur - 1.4); e.gain.linearRampToValueAtTime(0, t + dur + .6);
       o.connect(e).connect(out); o.start(t); o.stop(t + dur + .7);
+      voices.add(o); o.onended = () => voices.delete(o);
     }
   }
   function startOrgan() {
-    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
-    ac.resume();
+    ctx();
     if (!out) {
       out = ac.createGain(); out.gain.value = .9;
       const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2400;
@@ -33,10 +35,10 @@
     }
     playing = true;
     let i = 0, t = ac.currentTime + .1;
-    const step = () => { if (!playing) return; organChord(CHORDS[i++ % CHORDS.length], t, 6); t += 6; loopTimer = setTimeout(step, 5000); };
+    const step = () => { if (!playing) return; t = Math.max(t, ac.currentTime + .1); organChord(CHORDS[i++ % CHORDS.length], t, 6); t += 6; loopTimer = setTimeout(step, (t - ac.currentTime - 1) * 1000); };
     step();
   }
-  function stopOrgan() { playing = false; clearTimeout(loopTimer); }
+  function stopOrgan() { playing = false; clearTimeout(loopTimer); for (const o of voices) o.stop(ac.currentTime + .1); }
   function bell() {
     if (!ac) return;
     const t = ac.currentTime;
@@ -68,7 +70,7 @@
   }
   $('go').addEventListener('click', () => {
     if (tick) return finish(false);
-    ac?.resume();
+    ctx(); // 누를 때 준비해 두어야 오르간을 켜지 않아도 마침 종이 울림
     document.body.classList.add('lit');
     $('go').textContent = '마치기';
     t0 = Date.now();

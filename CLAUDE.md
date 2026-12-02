@@ -89,7 +89,7 @@
 | 세라핌 | 저장소 `hyotowork-create/Seraphim`, 최신 릴리스 **0.4.0**(2026-11-14, Windows 설치형·포터블, Mac Apple Silicon·Intel dmg, ad-hoc 서명 — 공증 없음, 운영자 결정) | 사이트 「내려받기」 = `/releases/latest`. 운영자 맥 작업 브랜치(`feature/v0.2.0-worship-tools`)의 기능은 0.4.0에 모두 합쳐짐(가사 든 시험 파일은 가짜 문구로 바꿈) |
 | 사진 | Unsplash 핫링크(`photo-…` 아이디) | 목록은 운영가이드 2-3 |
 | 튠메이트·Gemini 채보 | 공개 저장소 `hyotowork-create/TuneMate`(Mac dmg 릴리스 v0.1.0, ad-hoc 서명 — 키체인 공유 권한을 빼야 실행됨)·`hyotowork-create/gemini-transcriber`(설치판). 둘 다 개인정보를 뺀 새 기록(작성자 「동역 운영자」). 옛 기록은 비공개 `TuneMate-archive`와 운영자 맥 `~/Downloads/TuneMate`·`~/Downloads/gemini-piano-transcriber` | 동역 웹판 채보는 `tools/transcribe/`(원본 lib 복사, 점검 `node --test scripts/test-transcribe.mjs` 6개) |
-| 방문 통계 | GoatCounter `dongyeok` — https://dongyeok.goatcounter.com (`config.js` `goatcounter`) | 2026-10-12 연결. 쿠키 없음. 운영자 계정(운영자가 가입). 화면 이동마다 `/dongyeok/#pg-…` 경로로 집계. 기도실·Sermon Insight·채보(`/dongyeok/prayer/`·`/dongyeok/tools/sermon.html`·`/dongyeok/tools/transcribe/`)는 11/21부터 이미지 한 장으로만 집계(API 키를 넣는 화면이라 외부 스크립트 없음). 공개 카운터로 경로별 숫자를 읽을 수 있음: `https://dongyeok.goatcounter.com/counter/<경로를 URL 인코딩>.json?start=YYYY-MM-DD&end=YYYY-MM-DD` |
+| 방문 통계 | GoatCounter `dongyeok` — https://dongyeok.goatcounter.com (`config.js` `goatcounter`) | 2026-10-12 연결. 쿠키 없음. 운영자 계정(운영자가 가입). 화면 이동마다 `/dongyeok/#pg-…` 경로로 집계. 기도실·Sermon Insight·채보(`/dongyeok/prayer/`·`/dongyeok/tools/sermon.html`·`/dongyeok/tools/transcribe/`)는 11/21부터 이미지 한 장으로만 집계(API 키를 넣는 화면이라 외부 스크립트 없음). 공개 카운터로 경로별 숫자를 읽을 수 있음: `https://dongyeok.goatcounter.com/counter/<경로를 URL 인코딩>.json?start=YYYY-MM-DD&end=YYYY-MM-DD`(**end 날짜는 빠짐** — 7일을 보려면 다음 날을 적음. 11/21·25 주별 표는 이 때문에 6일 합계였음). 도구 카드 클릭은 `event-<도구 id>-open`·`-dl` |
 
 ## 현재 상태 (2026-10-12)
 
@@ -172,6 +172,7 @@ scripts/hero-stats.mjs     첫 화면 숫자 줄(data/hero-stats.json: 공고·�
 scripts/status.mjs         상태 점검 한 번에(맥·클라우드 공용, --health면 「상태 확인」 워크플로까지)
 scripts/cloud-setup.sh     클라우드 세션 준비(작성자·의존성·Deno·글꼴)
 scripts/mobile-check.mjs   휴대폰 폭 21개 화면 점검
+scripts/test-tools.mjs     Sermon Insight·기도실 소리 점검 7개(가짜 응답, `node --test`)
 .github/workflows/         fetch-jobs.yml(수집·배포), health.yml(상태 확인, 수동 실행 전용)
 .claude/skills/dongyeok-scraper/SKILL.md   수집기 수리·출처 추가 절차
 docs/운영가이드.md          설정·운영·법적 유의사항 전체
@@ -402,4 +403,5 @@ gh workflow run fetch-jobs.yml -R hyotowork-create/dongyeok --ref main -f args="
 | 2026-12-01 | (운영자 승인) **총신대 주소 이전 대응**: 12/1 오전 총신대가 게시판을 `www.csu.ac.kr`→`dept.csu.ac.kr`로 옮김(옛 주소는 301·308로 넘겨줌) → 12시 회차부터 「넘겨준 곳이 허용하지 않은 사이트」로 실패. 소스 주소 3곳(게시판·목록 API·공고 링크)을 새 주소로, 함수 `ALLOW`에 `dept.csu.ac.kr` 추가(옛 주소 유지), 갓피플 중계 허용·`viaKR`은 되돌림. 함수 3판 배포, 점검 7·14·18개 통과. 새 주소 robots.txt는 없음(404) |
 | 2026-12-01 | (운영자 승인) **맥이 켜지면 바로 보충**: 맥이 꺼져 있던 동안의 예약은 launchd가 따라잡지 않아 갓피플·광신대·아신대가 며칠씩 끊기던 것(11/26~30) → `mac-fetch-jobs.sh --if-stale`(직전 보충 6시간 안이면 건너뜀)과 로그인할 때 1번 도는 `kr.dongyeok.fetch-boot.plist` 추가. 같은 날 맥 보충 수동 1회(7ea64c4, 총신대·갓피플·광신대·아신대 370건) |
 | 2026-12-02 | (운영자 승인) **잘못 지운 공고 복구**: 11/16에 넣은 `dropVanished`가 날짜순이 아닌 고려신대원 목록에서 살아 있는 공고를 지움(220→10건). 11/19 게시판 개편 뒤로는 노회 배지 링크를 제목으로 읽음. 11/17~12/2 점검이 모두 놓침(상태 ok만 봄). 고침: 지우기 안전장치 3가지, 글 번호가 있는 링크만 읽기, 노회 이름 10건 삭제, 원문 목록에서 확인된 공고만 되살림(고려신대원 247건, 총신대 14·갓피플 9·기독일보 1). 총신대는 중계 접속 오류(HTTP/2)를 한 번 더 시도하고 뒤쪽에서 끊기면 앞쪽만 씀. `status.mjs`가 이틀 사이 공고 30% 이상 감소·맥 파일로 가려진 실패(`failed`)·지우기 멈춤(`held`)을 알림 |
+| 2026-12-02 | (운영자 승인) **Sermon Insight 결함 수정**: 붙여 넣은 원고에서 「음·악·박·수·웃」 글자를 모두 지우던 것(「예수님」→「예님」, 공개 11/5부터), 판정이 빠진 응답을 🟢로 보이던 것, 못 들은 유튜브 구간을 알리지 않고 완료하던 것, 35,000자 자르기(→10만 자, 넘으면 알림), 틀린 키·한도 초과 안내, 긴 음성 안내, 「외부 서버 전송 0건」 문구. 기도실: 끄면 예약된 오르간 소리도 멈춤, 오르간을 켜지 않아도 마침 종. 채보 모델: 3.6-flash 기본(3.5-flash는 구글이 3.6으로 연결), 2.5-pro 뺌. 실제 키로 다시 분석해 보지는 않음 |
 | 2026-10-29 | **세라핌 0.3.1 릴리스**(Mac 「손상된 앱」 수정: 앱 전체 ad-hoc 서명, 빌드 중 서명 점검 — 못 맞추면 릴리스 중단, Seraphim main 361221e, Release run 40808130655). Apple 개발자 계정·공증은 계획 없음(운영자 결정) → Mac은 첫 실행 때 「그래도 열기」 1번. 사이트 내려받기 창의 「Mac 버전 수정 중」 문단 삭제, 터미널 방법은 0.3.0 이하용으로 표시 |

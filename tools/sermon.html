@@ -210,7 +210,7 @@
     </div>
     <div class="badge-row">
       <span class="badge ok" id="keyStatusBadge">● Gemini API 대기 중</span>
-      <span class="badge">Direct Google API · 외부 서버 전송 0건</span>
+      <span class="badge">설교 내용은 Google AI로만 전송</span>
     </div>
   </header>
 
@@ -219,7 +219,7 @@
     <div>
       <div class="panel">
         <h2>1. 설교 소스 입력</h2>
-        <p class="hint">모든 데이터는 외부 중계 서버를 거치지 않고 사용자의 브라우저에서 Google Gemini API로 직접 전송됩니다.</p>
+        <p class="hint">설교 내용과 API 키는 동역 서버를 거치지 않고 이 브라우저에서 Google로 바로 전송됩니다. 그 밖에는 글꼴, 유튜브 영상 제목, 방문 횟수(쿠키 없음)만 해당 서비스에 요청합니다.</p>
 
         <div class="tabs">
           <button type="button" class="tab-btn active" onclick="switchInputTab('text')">설교문/스크립트</button>
@@ -511,7 +511,10 @@ async function prepareAudioForGeminiInline(file, onProgress) {
   }
 
   const maxSec = Math.min(decoded.duration, 55 * 60); // 최대 55분
+  if (decoded.duration > maxSec) notices.push("음성이 길어 앞부분 55분만 분석했습니다.");
   const dynamicRate = Math.min(16000, Math.max(4000, Math.floor(MAX_RAW_BYTES / maxSec)));
+
+  if (dynamicRate < 8000) notices.push("음성이 길어 음질을 많이 낮춰 보냈습니다. 잘못 알아들은 부분이 있을 수 있으니 원고나 유튜브 링크로도 확인하세요.");
 
   const offline = new OfflineAudioContext(1, Math.floor(dynamicRate * maxSec), dynamicRate);
   const src = offline.createBufferSource();
@@ -582,8 +585,10 @@ async function transcribeYoutube(watchUrl, key, signal, onProgress, opt = {}) {
       generationConfig: { mediaResolution: "MEDIA_RESOLUTION_LOW", temperature: 0, maxOutputTokens: 8192 }
     }, ac.signal);
     clearTimeout(tm);
-    if (res.status === 403) throw new Error("AI가 이 영상을 열 수 없습니다(생방송 중이거나 막 끝난 영상, 연령 제한·회원 전용 영상 등). 몇 시간 뒤 다시 시도하거나 [설교문/스크립트] 탭을 이용해 주세요.");
     const j = await res.json().catch(() => ({}));
+    if (res.status === 401 || /API[ _]key/i.test(j.error?.message || "")) throw new Error("Gemini API 키가 유효하지 않습니다. 키를 다시 확인해 주세요.");
+    if (res.status === 429) throw new Error("Gemini 무료 한도를 넘었거나 요청이 몰렸습니다. 잠시 뒤 다시 시도해 주세요(이미 들은 부분은 다시 쓰지 않습니다).");
+    if (res.status === 403) throw new Error("AI가 이 영상을 열 수 없습니다(생방송 중이거나 막 끝난 영상, 연령 제한·회원 전용 영상 등). 몇 시간 뒤 다시 시도하거나 [설교문/스크립트] 탭을 이용해 주세요.");
     if (!res.ok) {
       if (a > 0 && res.status === 400) { endAt = Math.min(endAt, a); return { st: "없음", text: "" }; }
       if (res.status === 400) throw new Error("비공개·일부 공개 영상이거나 열 수 없는 링크입니다. [설교문/스크립트] 탭을 이용해 주세요.");
@@ -591,11 +596,12 @@ async function transcribeYoutube(watchUrl, key, signal, onProgress, opt = {}) {
     }
     if ((j.usageMetadata?.promptTokenCount || 0) < CH * 20) endAt = Math.min(endAt, b);
     const raw = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || "").join("").trim();
+    if (!raw) throw new Error("AI가 빈 응답을 보냈습니다.");
     const first = raw.split("\n")[0];
     const st = (first.match(/없음|전체|시작|끝|안/) || ["없음"])[0];
-    return cache[a] = { st, text: st === "없음" ? "" : raw.split("\n").slice(1).join("\n").trim() };
+    return cache[a] = { st, partial: j.candidates[0].finishReason === "MAX_TOKENS", text: st === "없음" ? "" : raw.split("\n").slice(1).join("\n").trim() };
   };
-  const tryAsk = async a => { try { return await ask(a); } catch (e) { if (signal.aborted || /키가 유효하지|비공개|열 수 없습니다/.test(e.message)) throw e; try { return await ask(a); } catch (e2) { if (/키가 유효하지|비공개|열 수 없습니다/.test(e2.message)) throw e2; return { st: "실패", text: "" }; } } };
+  const tryAsk = async a => { const stop = /키가 유효하지|한도를 넘었|비공개|열 수 없습니다/; try { return await ask(a); } catch (e) { if (signal.aborted || stop.test(e.message)) throw e; try { return await ask(a); } catch (e2) { if (signal.aborted || stop.test(e2.message)) throw e2; return { st: "실패", text: "" }; } } };
   const fetchAll = async list => { let i = 0; const r = {}; await Promise.all(Array.from({ length: PAR }, async () => { while (i < list.length) { const a = list[i++]; r[a] = await tryAsk(a); onProgress("유튜브 영상에서 설교를 살펴보는 중입니다...", 15 + Math.min(50, Object.keys(cache).length * 6)); } })); return r; };
   const grid = t => Math.floor(t / CH) * CH;
   let from, to, auto = !opt.fixed;
@@ -620,7 +626,10 @@ async function transcribeYoutube(watchUrl, key, signal, onProgress, opt = {}) {
   }
   const used = list().filter(a => cache[a]);
   const sermon = used.filter(a => !/없음|실패/.test(cache[a].st));
+  const missed = list().filter(a => !cache[a] || cache[a].partial);
+  if (missed.length) notices.push(`다 듣지 못한 구간이 있습니다: ${missed.map(a => mmss(a) + "~" + mmss(a + CH)).join(", ")}. 이 부분은 판정에서 빠졌거나 일부만 들어갔습니다. 다시 분석하면 빠진 구간만 다시 듣습니다.`);
   return {
+    missed: missed.length,
     text: used.map(a => cache[a].text).filter(Boolean).join("\n").trim(),
     from, to: Math.min(to, endAt),
     sermonFrom: sermon.length ? sermon[0] : null, sermonTo: sermon.length ? Math.min(sermon[sermon.length - 1] + CH, endAt) : null
@@ -676,13 +685,14 @@ async function startSermonAnalysis() {
 
     // 1. 탭별 멀티모달 파트 구성
     window.__ytMeta = null;
+    notices = [];
     if (activeInputTab === "text") {
       const rawText = document.getElementById("manualText").value.trim();
-      const cleaned = rawText.replace(/[음악]|[박수]|[웃음]/g, "").replace(/\s+/g, " ").trim();
+      const cleaned = rawText.replace(/\[(?:음악|박수|웃음)\]/g, "").replace(/\s+/g, " ").trim();
       if (cleaned.length < 300) {
         throw new Error(`입력된 설교 텍스트가 너무 짧습니다(${cleaned.length}자). 최소 300자 이상의 설교 원고나 스크립트를 입력해 주세요.`);
       }
-      userParts = [{ text: cleaned.slice(0, 35000) }];
+      userParts = [{ text: cut(cleaned) }];
       modeLabel = "설교문 분석";
       setProgress("설교 본문의 신학적 균형과 논리 구조를 정밀 판독 중입니다...", 45);
 
@@ -697,10 +707,11 @@ async function startSermonAnalysis() {
       const tr = await transcribeYoutube(watchUrl, geminiKey, currentAbortController.signal, setProgress, s0 != null ? { from: s0, to: e0, fixed: true } : ytKind === "sermon" ? { from: 0, to: 3 * 3600, fixed: true } : {});
       window.__ytLast = { url: rawUrl, ...tr };
       showYtRange();
+      if (tr.text.length < 300 && tr.missed) throw new Error("영상 일부를 듣지 못해 분석할 수 없습니다. 잠시 뒤 다시 시도해 주세요(이미 들은 부분은 다시 쓰지 않습니다).");
       if (tr.text.length < 300) throw new Error("이 구간에서 설교를 찾지 못했습니다. 아래 버튼으로 구간을 넓히거나 [설교문/스크립트] 탭을 이용해 주세요.");
       window.__ytMeta = await fetch("https://www.youtube.com/oembed?format=json&url=" + encodeURIComponent(watchUrl)).then(r => r.ok ? r.json() : null).catch(() => null);
       const info = window.__ytMeta ? `[영상 정보] 제목: ${window.__ytMeta.title} / 채널: ${window.__ytMeta.author_name}\n\n` : "";
-      userParts = [{ text: info + tr.text.slice(0, 60000) }];
+      userParts = [{ text: info + cut(tr.text) }];
       modeLabel = "유튜브 분석";
       setProgress("설교를 분석하는 중입니다...", 70);
 
@@ -744,14 +755,17 @@ async function startSermonAnalysis() {
     }
 
     const data = await res.json();
-    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    const rawText = (data?.candidates?.[0]?.content?.parts || []).filter(p => !p.thought).map(p => p.text || "").join("");
     const parsed = safeParseJson(rawText);
 
     if (parsed.error) {
       throw new Error(parsed.user_message || "설교 내용을 분석할 수 없습니다.");
     }
 
-    setProgress(`✅ 설교 분별 완료! (${modeLabel})`, 100);
+    // 판정이 없거나 모르는 값이면 🟢로 넘기지 않고 멈춘다
+    if (!/건강|주의|경고/.test(parsed.verdict?.level || "")) throw new Error("AI 응답에 판정이 빠져 결과를 보여 줄 수 없습니다. 다시 분석해 주세요.");
+
+    setProgress(notices.length ? `⚠️ 일부만 분석했습니다(${modeLabel}). 결과의 안내를 확인하세요.` : `✅ 설교 분별 완료! (${modeLabel})`, 100);
     renderReportDashboard(parsed, modeLabel);
 
   } catch (err) {
@@ -773,6 +787,14 @@ async function startSermonAnalysis() {
     stopBtn.style.display = "none";
     currentAbortController = null;
   }
+}
+
+let notices = [];   // 일부만 분석했을 때 결과에 함께 보여 줄 말
+const MAX_CHARS = 100000;   // shortcut: 약 4~5시간 분량, 이보다 긴 원고가 필요하면 나눠서 분석
+function cut(t) {
+  if (t.length <= MAX_CHARS) return t;
+  notices.push(`글이 길어 앞부분 ${MAX_CHARS.toLocaleString()}자만 분석했습니다(전체 ${t.length.toLocaleString()}자).`);
+  return t.slice(0, MAX_CHARS);
 }
 
 let ytKind = "full";
@@ -811,13 +833,13 @@ function renderReportDashboard(data, engineName) {
   const label = { ok: "🟢 특이 위험 신호 없음", caution: "🟡 주의가 필요한 부분이 있음", warn: "🔴 심각한 위험 신호가 발견됨" }[lv];
   const box = document.getElementById("resVerdict");
   box.className = "verdict " + lv;
-  box.innerHTML = `<strong>${label}</strong><p>${escapeHtml(v.reason || "")}</p>`;
+  box.innerHTML = `<strong>${label}</strong><p>${escapeHtml(v.reason || "")}</p>${notices.map(n => `<p>⚠️ ${escapeHtml(n)}</p>`).join("")}`;
   document.getElementById("resFlagsCard").style.display = flags.length ? "block" : "none";
   document.getElementById("resFlags").innerHTML = flags.map(f => `<div class="discern-box ${/경고/.test(f.level) ? "warn" : ""}">
       <div class="discern-title">${/경고/.test(f.level) ? "🔴" : "🟡"} ${escapeHtml(f.category)}${f.where ? ` · <span style="font-weight:400;color:var(--muted)">${escapeHtml(f.where)}</span>` : ""}</div>
       <div style="font-size:13px">“${escapeHtml(f.quote)}”</div>
       <p class="discern-bal">${escapeHtml(f.why)}</p></div>`).join("");
-  const mirror = data.mirror || {}, badge = l => /충실/.test(l) ? "🟢 충실" : /부족/.test(l) ? "🔴 부족" : "🟡 부분적";
+  const mirror = data.mirror || {}, badge = l => /충실/.test(l) ? "🟢 충실" : /부족/.test(l) ? "🔴 부족" : /부분적/.test(l) ? "🟡 부분적" : "⚪ 판단 없음";
   document.getElementById("resMirror").innerHTML = [["text", "본문 해석"], ["logic", "논리 구조"], ["personal", "개인적 주장과 말씀의 구별"]].map(([k, name]) => {
     const m = mirror[k] || {}, flow = Array.isArray(m.flow) ? m.flow : [];
     return `<div class="discern-box"><div class="discern-title">${escapeHtml(name)} · ${badge(m.level)}</div>

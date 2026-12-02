@@ -67,6 +67,16 @@ for (const s of jobs.sources) {
   if (s.status === 'off') continue;
   if (s.status !== 'ok') say(false, `출처 ${s.name}(${s.id}) ${s.status} — ${s.note || ''}`);
 }
+// 맥 파일로 채워져 ok로 보이는 실패, 지우기를 멈춘 출처, 이틀 사이 공고가 크게 준 출처(11/17 고려신대원 220→18을 놓친 일)
+for (const s of jobs.sources) {
+  if (s.failed) say(/서울 중계 실패/.test(s.failed) ? false : null, `출처 ${s.name}(${s.id}) GitHub 실패를 맥 파일로 채움 — ${s.failed}`);
+  if (s.held) say(false, `출처 ${s.name}(${s.id}) 목록에서 한꺼번에 ${s.held}건이 안 보임 — 게시판 개편인지 확인`);
+}
+try {
+  const old = JSON.parse(sh('git', ['show', `${sh('git', ['rev-list', '-1', '--before=2 days ago', 'origin/main', '--', 'data/jobs.json']).trim()}:data/jobs.json`]));
+  const count = (j, id) => j.items.filter(x => x.source === id).length;
+  for (const s of jobs.sources) { const a = count(old, s.id), b = count(jobs, s.id); if (s.status !== 'off' && a >= 10 && b < a * 0.7) say(false, `출처 ${s.name}(${s.id}) 공고가 이틀 사이 ${a}→${b}건`); }
+} catch (e) { say(null, `이틀 전 공고 수와 비교하지 못함: ${e.message.split('\n')[0]}`); }
 const relay = jobs.sources.filter(s => /서울 중계/.test(s.note || ''));
 say(relay.every(s => s.status === 'ok'), `서울 중계 출처: ${relay.map(s => `${s.name} ${s.status} ${s.count ?? 0}건`).join(', ') || '없음'}`);
 const off = jobs.sources.filter(s => s.status === 'off');

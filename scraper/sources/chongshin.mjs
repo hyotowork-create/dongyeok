@@ -23,8 +23,10 @@ export default {
       });
       // 본문까지 받으면 1쪽이 약 0.8MB라 해외 서버에서 끊길 수 있음 → 실패하면 본문 없이 목록만(사례비는 다음 기회에)
       let text, withBody = page <= 3;   // 깊게 읽는 4쪽부터는 목록만(본문까지 받으면 1쪽 약 0.8MB)
-      if (!withBody) text = await ask(false, 50);
-      else try { text = await ask(true, 50); } catch (e) { if (e.name === 'BlockedError' || e.name === 'RobotsError') throw e; text = await ask(false, 50); withBody = false; }
+      try {
+        if (!withBody) text = await ask(false, 50);
+        else try { text = await ask(true, 50); } catch (e) { if (e.name === 'BlockedError' || e.name === 'RobotsError') throw e; text = await ask(false, 50); withBody = false; }
+      } catch (e) { if (!out.length || e.name === 'BlockedError' || e.name === 'RobotsError') throw e; console.log(`총신대 ${page}쪽에서 끊김 — 앞쪽 ${out.length}건만 씀`); break; }
       const json = JSON.parse(text);
       const list = (json.body || json).list || [];
       for (const it of list) {

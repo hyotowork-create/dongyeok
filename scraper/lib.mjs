@@ -56,7 +56,13 @@ export class Http {
     const u = new URL(url);
     await this.throttle(u.host);
     this.count++;
-    if (this.relay && this.relay.hosts.has(u.host)) { this.relayCount++; return this.relay.fetch(url, { method, body, headers, timeoutMs: timeoutMs || this.timeoutMs }); }
+    if (this.relay && this.relay.hosts.has(u.host)) {
+      const go = () => { this.relayCount++; return this.relay.fetch(url, { method, body, headers, timeoutMs: timeoutMs || this.timeoutMs }); };
+      try { return await go(); } catch (e) {   // 총신대 새 서버가 HTTP/2 연결을 가끔 끊음(12/1~2) → 간격을 두고 한 번만 더. 모두 읽기 요청이라 되풀이해도 됨
+        if (!/사이트 접속 실패/.test(e.message)) throw e;
+        await this.throttle(u.host); return go();
+      }
+    }
     return fetch(url, { method, body, headers: { 'User-Agent': UA, 'Accept-Language': 'ko-KR,ko;q=0.9', ...headers }, redirect: 'follow', signal: AbortSignal.timeout(timeoutMs || this.timeoutMs) });
   }
   /** RFC 9309 기준: 4xx = 규칙 없음(허용), 5xx·연결 실패 = 전부 금지, 내용이 robots 형식이 아니면 규칙 없음으로 보고 기록만 남김 */
@@ -407,14 +413,22 @@ export function parseInfo(text) {
   return Object.keys(info).length ? info : null;
 }
 
-// 이번에 읽은 목록 기간(출처별 가장 오래된 날짜보다 뒤) 안인데 목록에 없는 옛 공고 = 원문에서 지워졌거나 초빙완료로 빠짐 → byId에서 지움.
-// liveOk 출처만. 가장 오래된 날짜와 같은 날 공고는 목록 끝에서 잘렸을 수 있어 남긴다. 반환: 출처별 지운 수
+// 원문 목록에서 사라진 공고(삭제·초빙완료)를 byId에서 지운다. liveOk 출처만, 이번에 읽은 목록 기간(가장 오래된 날짜보다 뒤) 안의 것만.
+// 12/2: 날짜순이 아닌 목록(고려신대원)에서 살아 있는 공고를 지운 일이 있어 세 가지를 지킨다
+//  ① 읽은 순서대로 날짜가 내려가는 목록만 ② 두 회차 이어서 안 보일 때만(miss) ③ 한 번에 너무 많으면(기간 안 공고의 10%, 최소 5건 초과) 지우지 않고 held에 남김
+// 반환: gone = 출처별 지운 수, held = 출처별 지우지 않고 멈춘 수
 export function dropVanished(byId, fresh, liveOk) {
-  const oldest = new Map(), ids = new Set(fresh.map(it => it.id)), gone = new Map();
-  for (const it of fresh) if (liveOk.has(it.source) && it.date && !(oldest.get(it.source) <= it.date)) oldest.set(it.source, it.date);
-  for (const [id, it] of byId) {
-    if (ids.has(id) || !oldest.has(it.source) || !(it.date > oldest.get(it.source))) continue;
-    byId.delete(id); gone.set(it.source, (gone.get(it.source) || 0) + 1);
+  const ids = new Set(fresh.map(it => it.id)), lists = new Map(), gone = new Map(), held = new Map();
+  for (const it of fresh) if (liveOk.has(it.source) && it.date) lists.set(it.source, [...(lists.get(it.source) || []), it.date]);
+  for (const [source, dates] of lists) {
+    if (dates.some((d, i) => i && d > dates[i - 1])) continue;
+    const oldest = dates.at(-1), inWindow = [...byId.values()].filter(it => it.source === source && it.date > oldest);
+    const missing = inWindow.filter(it => !ids.has(it.id));
+    if (missing.length > Math.max(5, inWindow.length * 0.1)) { held.set(source, missing.length); continue; }
+    for (const it of missing) {
+      if (!it.miss) { it.miss = 1; continue; }
+      byId.delete(it.id); gone.set(source, (gone.get(source) || 0) + 1);
+    }
   }
-  return gone;
+  return { gone, held };
 }

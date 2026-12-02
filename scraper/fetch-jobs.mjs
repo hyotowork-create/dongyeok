@@ -179,7 +179,7 @@ async function main() {
         if (!st || st.status === 'ok' || st.status === 'off') continue;
         const add = (local.items || []).filter(it => it.source === ls.id);
         fresh.push(...add);
-        Object.assign(st, { status: 'ok', count: add.length, note: `맥에서 보충 수집(${local.updatedAt.slice(0, 10)}) — 해외 접속 차단` });
+        Object.assign(st, { failed: `${st.status} ${st.note || ''}`.slice(0, 160), status: 'ok', count: add.length, note: `맥에서 보충 수집(${local.updatedAt.slice(0, 10)}) — 해외 접속 차단` });
         console.log(`↺ ${st.name}: 맥 보충 파일에서 ${add.length}건`);
       }
     }
@@ -198,7 +198,8 @@ async function main() {
   // 원문에서 지워지거나 목록에서 빠진(초빙완료 등) 공고: 이번에 읽은 목록 기간 안인데 목록에 없으면 뺀다.
   // 이번에 직접 모은 출처만(맥 보충 파일 제외). 목록의 가장 오래된 날짜와 같은 날 공고는 잘렸을 수 있어 남긴다
   const liveOk = new Set(statuses.filter(s => s.status === 'ok' && !/맥/.test(s.note || '')).map(s => s.id));
-  const gone = dropVanished(byId, fresh, liveOk);
+  const { gone, held } = dropVanished(byId, fresh, liveOk);
+  for (const s of statuses) { delete s.held; if (held.has(s.id)) { s.held = held.get(s.id); console.log(`${s.name}: 목록에서 한꺼번에 ${s.held}건이 안 보여 지우지 않음`); } }
   if (gone.size) console.log(`원문 목록에서 사라진 공고 뺌: ${[...gone].map(([k, n]) => `${k} ${n}`).join(', ')}`);
   const seenNow = new Set();
   for (const it of fresh) {
@@ -242,7 +243,7 @@ async function main() {
   await writeFile(OUT_JSON, JSON.stringify(data, null, 1) + '\n');
   // file://로 index.html을 바로 열어도 읽히도록 스크립트 형태로도 저장
   // 사이트가 받는 사본은 화면이 쓰지 않는 수집 기록 칸·빈 값을 뺌(11/5, 약 3분의 1 작아짐). jobs.json은 수집 상태라 그대로 둠
-  const slimItem = ({ payChecked, posHint, firstSeen, ...it }) => Object.fromEntries(Object.entries(it).filter(([, v]) => v != null && v !== false && !(Array.isArray(v) && !v.length)));
+  const slimItem = ({ payChecked, posHint, firstSeen, miss, ...it }) => Object.fromEntries(Object.entries(it).filter(([, v]) => v != null && v !== false && !(Array.isArray(v) && !v.length)));
   const recentFrom = new Date(Date.now() - RECENT_DAYS * 86400e3).toISOString().slice(0, 10);
   const head = '// 자동 생성 파일 — scraper/fetch-jobs.mjs가 덮어씁니다. 직접 고치지 마세요.\n';
   await writeFile(OUT_JS, head + 'window.JOBS_DATA = ' + JSON.stringify({ ...data, deepAt: undefined, items: items.filter(it => it.date >= recentFrom).map(slimItem) }) + ';\n');

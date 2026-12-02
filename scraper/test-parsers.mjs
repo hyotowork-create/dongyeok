@@ -3,7 +3,7 @@
 // 사이트 구조가 바뀌어 수집이 0건이 되면, 표본을 새로 저장하고 이 점검부터 맞춘다.
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import { isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, normRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished } from './lib.mjs';
+import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, normRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished } from './lib.mjs';
 import chongshin from './sources/chongshin.mjs';
 import mtu from './sources/mtu.mjs';
 import godpeople from './sources/godpeople.mjs';
@@ -163,11 +163,35 @@ await t('본문 주소·항목(지어낸 문장)', () => {
   assert.equal(parseInfo('교회 소개 글입니다'), null);
 });
 await t('원문 목록에서 사라진 공고 빼기', () => {
-  const j = (id, source, date) => [id, { id, source, date }];
+  const j = (id, source, date) => [id, { id, source, date }], f = (id, date, source = 'a') => ({ id, source, date });
   const byId = new Map([j('a1', 'a', '2026-11-16'), j('a2', 'a', '2026-11-15'), j('a3', 'a', '2026-11-14'), j('a4', 'a', '2026-11-01'), j('b1', 'b', '2026-11-15'), j('m1', 'm', '2026-11-15')]);
-  const fresh = [{ id: 'a1', source: 'a', date: '2026-11-16' }, { id: 'a9', source: 'a', date: '2026-11-14' }, { id: 'm2', source: 'm', date: '2026-11-10' }];
-  const gone = dropVanished(byId, fresh, new Set(['a', 'b']));
-  assert.deepEqual([...byId.keys()], ['a1', 'a3', 'a4', 'b1', 'm1']);   // a2만 빠짐: 목록 기간(11/14 뒤) 안인데 목록에 없음
-  assert.deepEqual([...gone], [['a', 1]]);   // a3(가장 오래된 날과 같은 날)·a4(기간 밖)·b(이번에 0건)·m(맥 보충 등 liveOk 아님)은 그대로
+  const fresh = [f('a1', '2026-11-16'), f('a9', '2026-11-14'), f('m2', '2026-11-10', 'm')], live = new Set(['a', 'b']);
+  assert.equal(dropVanished(byId, fresh, live).gone.size, 0);              // 첫 회차는 표시만
+  assert.deepEqual([...dropVanished(byId, fresh, live).gone], [['a', 1]]);  // 두 번째에 a2만: 가장 오래된 날·기간 밖·이번에 0건·맥 보충 출처는 그대로
+  assert.deepEqual([...byId.keys()], ['a1', 'a3', 'a4', 'b1', 'm1']);
+  const un = new Map([j('a2', 'a', '2026-11-15')]);                         // 날짜순이 아닌 목록(재공고가 옛 날짜로 위에 옴)은 손대지 않음
+  for (let i = 0; i < 3; i++) dropVanished(un, [f('x', '2026-10-01'), f('a1', '2026-11-16')], live);
+  assert.equal(un.size, 1);
+  const many = new Map(Array.from({ length: 20 }, (_, i) => j('a' + i, 'a', '2026-11-15')));   // 한꺼번에 많이 안 보이면 멈춤
+  for (let i = 0; i < 3; i++) assert.equal(dropVanished(many, [f('z', '2026-11-16'), f('y', '2026-11-01')], live).held.get('a'), 20);
+  assert.equal(many.size, 20);
+});
+await t('고려신대원: 노회 배지 대신 글 링크', async () => {
+  const kts = seminaries.find(s => s.id === 'kts');
+  const html = '<div id="bo_list"><table><tbody><tr class="even"><td class="td_subject"><div class="bo_tit"><span>재공고</span><a href="https://www.kts.ac.kr/home/pinvit?nh=x" class="inv2-nh">부산노회</a> <a href="https://www.kts.ac.kr/home/pinvit/34251?page=1">가나교회에서 교역자를 모십니다</a></div></td><td class="td_datetime">2026-11-17</td></tr></tbody></table></div>';
+  const [r] = await kts.collect({ http: fakeHttp(html) });
+  assert.equal(r.title, '가나교회에서 교역자를 모십니다'); assert.equal(r.url, 'https://www.kts.ac.kr/home/pinvit/34251');
+});
+await t('총신대: 뒤쪽에서 끊겨도 앞쪽 공고는 살림', async () => {
+  const page = JSON.stringify({ list: Array.from({ length: 50 }, (_, i) => ({ id: i, title: '가나교회 ' + i, registered_date: '2026-12-01' })) });
+  let n = 0;
+  const raws = await chongshin.collect({ http: { request: async () => { if (++n > 1) throw new Error('서울 중계 실패: 사이트 접속 실패'); return page; } } });
+  assert.equal(raws.length, 50);
+  await assert.rejects(chongshin.collect({ http: { request: async () => { throw new Error('끊김'); } } }));
+});
+await t('서울 중계: 사이트 접속 실패만 한 번 더', async () => {
+  const run = async msg => { let n = 0; const http = new Http({ delayMs: 0, relay: { hosts: new Set(['x.kr']), fetch: async () => { if (++n === 1) throw new Error(msg); return 'ok'; } } }); const r = await http.fetchRaw('https://x.kr/').catch(() => '실패'); return [r, n]; };
+  assert.deepEqual(await run('서울 중계 실패: 사이트 접속 실패: http2 error'), ['ok', 2]);
+  assert.deepEqual(await run('서울 중계 실패: 호출 권한 없음'), ['실패', 1]);
 });
 console.log(`\n${n}개 점검 통과`);

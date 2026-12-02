@@ -91,7 +91,7 @@ export async function transcribeChunk(chunk, { apiKey, model, hint, signal, part
     : { inline_data: { mime_type: chunk.audio.mimeType, data: chunk.audio.base64 } };
   const body = {
     contents: [{ role: 'user', parts: [media, { text: buildPrompt({ ...chunk, hint, parts }) }] }],
-    generationConfig: { responseMimeType: 'application/json', responseSchema: buildSchema(parts), temperature: 0, maxOutputTokens: 65536, ...(chunk.youtube ? { mediaResolution: 'MEDIA_RESOLUTION_LOW' } : {}) },
+    generationConfig: { responseMimeType: 'application/json', responseSchema: buildSchema(parts), maxOutputTokens: 65536, ...(chunk.youtube ? { mediaResolution: 'MEDIA_RESOLUTION_LOW' } : {}) },
   };
   let lastErr;
   for (let attempt = 1; attempt <= 4; attempt++) {
@@ -158,7 +158,7 @@ export async function describeSong(info, { apiKey, model, signal }) {
     '- difficulty: "쉬움 / 보통 / 어려움" 중 하나와 이유 한 문장.',
     '- tips: 피아노나 기타로 따라 치려는 초보자를 위한 실용 팁 2~3문장 (예: 왼손은 근음만, 코드 4개만 익히면 됨, 어느 구간이 어려운지).',
   ].join('\n');
-  const j = await post(model, apiKey, { contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: schema, temperature: 0.4 } }, signal);
+  const j = await post(model, apiKey, { contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json', responseSchema: schema } }, signal);
   const text = textOf(j);
   try { return JSON.parse(text); } catch { return { summary: text.slice(0, 500), structure: '', difficulty: '', tips: '' }; }
 }

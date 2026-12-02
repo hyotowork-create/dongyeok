@@ -32,7 +32,7 @@
     <button id="saveKey" class="btn">이 브라우저에 저장</button>
     <span id="keyBadge" class="badge">● 키 입력 필요</span>
   </div>
-  <p class="msg">키가 없으면 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>에서 무료로 만들 수 있습니다(구글 로그인 → Create API key). Sermon Insight와 같은 키를 씁니다.</p>
+  <p class="msg">키가 없으면 <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>에서 무료로 만들 수 있습니다(구글 로그인 → Create API key). Sermon Insight와 같은 키를 씁니다. 무료 키로 보낸 내용은 구글이 제품 개선에 쓸 수 있으니, 공개되지 않은 음원은 넣지 마세요.</p>
 </section>
 
 <section class="card" id="inputCard">
@@ -55,7 +55,7 @@
   <details class="opts">
     <summary>옵션</summary>
     <div class="grid">
-      <label>모델 <select id="model"><option value="gemini-3.6-flash">gemini-3.6-flash (기본)</option><option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (가장 빠름)</option><option value="gemini-3.8-flash">gemini-3.8-flash</option></select></label>
+      <label>모델 <select id="model"><option value="gemini-3.6-flash">gemini-3.6-flash (기본)</option><option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (가장 빠름)</option><option value="gemini-3.8-flash">gemini-3.8-flash</option><option value="gemini-4-hydrogen">gemini-4-hydrogen (새 모델, 느릴 수 있음)</option></select></label>
       <label>BPM 고정 <input type="number" id="bpm" min="40" max="240" placeholder="자동"></label>
       <label>조각 길이(초) <input type="number" id="chunkSec" min="10" max="60" value="30"></label>
       <label>양손 나누는 음 <input type="number" id="splitPitch" min="36" max="84" value="60" title="이 MIDI 번호 이상은 오른손 보표"></label>

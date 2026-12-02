@@ -283,6 +283,15 @@
           <input type="password" id="apiKey" placeholder="AIzaSy...">
         </label>
 
+        <label class="field">
+          <span>판정 모델</span>
+          <select id="model">
+            <option value="gemini-3.8-flash">gemini-3.8-flash (기본)</option>
+            <option value="gemini-4-hydrogen">gemini-4-hydrogen (새 모델, 시험)</option>
+          </select>
+        </label>
+        <p class="hint">모델이 다르면 같은 설교도 판정이 다를 수 있습니다. 무료 키로 보낸 내용은 구글이 제품 개선에 쓸 수 있으니, 개인정보나 공개되지 않은 설교는 넣지 마세요.</p>
+
         <button type="button" class="btn btn-ghost" onclick="saveKeyToLocal()">API 키 브라우저에 저장</button>
       </div>
     </div>
@@ -551,9 +560,11 @@ function parseHms(v) {
   return p.reduce((acc, x) => acc * 60 + x, 0) * (p.length === 1 ? 60 : 1);
 }
 const MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite"];
-async function callGemini(key, body, signal) {
+let usedModel = "";   // 마지막으로 답한 모델(요청이 몰려 예비 모델로 넘어갈 수 있어 결과에 표시)
+async function callGemini(key, body, signal, first = MODELS[0]) {
   let res;
-  for (const m of MODELS) {
+  for (const m of new Set([first, ...MODELS])) {
+    usedModel = m;
     for (let tryN = 0; tryN < 2; tryN++) {
       res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent`, {
         method: "POST", headers: { "Content-Type": "application/json", "x-goog-api-key": key }, signal, body: JSON.stringify(body)
@@ -582,7 +593,7 @@ async function transcribeYoutube(watchUrl, key, signal, onProgress, opt = {}) {
         { file_data: { file_uri: watchUrl, mime_type: "video/mp4" }, video_metadata: { fps: 0.05, start_offset: a + "s", end_offset: b + "s" } },
         { text: "첫 줄에 이 구간의 설교 상태를 하나만 쓰세요: 없음 / 전체(처음부터 끝까지 설교) / 시작(중간에 설교가 시작돼 끝까지 이어짐) / 끝(처음에 이미 설교 중이고 중간에 끝남) / 안(안에서 시작하고 끝남). 둘째 줄부터 설교(말씀 선포) 부분만 들리는 대로 한국어로 받아 적으세요. 찬양·기도·광고·봉독은 빼고 요약하지 마세요." }
       ] }],
-      generationConfig: { mediaResolution: "MEDIA_RESOLUTION_LOW", temperature: 0, maxOutputTokens: 8192 }
+      generationConfig: { mediaResolution: "MEDIA_RESOLUTION_LOW", maxOutputTokens: 65536 }
     }, ac.signal);
     clearTimeout(tm);
     const j = await res.json().catch(() => ({}));
@@ -681,7 +692,7 @@ async function startSermonAnalysis() {
   try {
     let userParts = [];
     let modeLabel = "";
-    const genConfig = { temperature: 0.2, responseMimeType: "application/json" };
+    const genConfig = { responseMimeType: "application/json" };
 
     // 1. 탭별 멀티모달 파트 구성
     window.__ytMeta = null;
@@ -733,13 +744,14 @@ async function startSermonAnalysis() {
     timeoutId = setTimeout(() => {
       isTimedOut = true;
       if (currentAbortController) currentAbortController.abort();
-    }, 180000);
+    }, 300000);
 
     const res = await callGemini(geminiKey, {
       system_instruction: { parts: [{ text: SERMON_SYSTEM_PROMPT }] },
       contents: [{ role: "user", parts: userParts }],
       generationConfig: genConfig
-    }, currentAbortController.signal);
+    }, currentAbortController.signal, document.getElementById("model").value || undefined);
+    modeLabel += ` · ${usedModel}`;
 
     if (!res.ok) {
       if (res.status === 400 && activeInputTab === "url") {
@@ -772,7 +784,7 @@ async function startSermonAnalysis() {
     if (err.name === "AbortError") {
       setProgress(
         isTimedOut
-          ? "⚠️ 응답 시간(180초)이 초과되었습니다. 유튜브는 설교 시작·끝을 적어 범위를 줄이거나 [설교문/스크립트] 탭으로 분석해 보세요."
+          ? "⚠️ 응답 시간(300초)이 초과되었습니다. 유튜브는 설교 시작·끝을 적어 범위를 줄이거나 [설교문/스크립트] 탭으로 분석해 보세요."
           : "⚠️ 사용자에 의해 설교 분석이 중단되었습니다.",
         100,
         true

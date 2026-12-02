@@ -5,15 +5,15 @@ const node = () => ({ value: '', style: { setProperty() {} }, dataset: {}, class
 const R = (o, s = 200) => ({ ok: s < 400, status: s, json: async () => o });
 const say = (t, x = {}) => R({ usageMetadata: { promptTokenCount: 99999 }, candidates: [{ content: { parts: [{ text: t }] }, ...x }] });
 const OK = { verdict: { level: '건강', reason: 'r' }, metadata: {}, flags: [], mirror: {} };
-async function sermon(tab, input, reply) {
+async function sermon(tab, input, reply, model = 'gemini-3.8-flash') {
   const h = read('tools/sermon.html'), i = h.indexOf('<script>') + 8, els = {}, el = id => els[id] ??= node(), sent = [];
   const c = vm.createContext({ document: { getElementById: el, querySelectorAll: () => [] }, window: { addEventListener() {} }, localStorage: { getItem: () => '', setItem() {} }, AbortController, clearTimeout, setInterval: () => 0, clearInterval() {}, console, encodeURIComponent,
     setTimeout: (f, t) => t >= 100000 ? 0 : setTimeout(f, 0),
-    fetch: async (u, o) => { if (/oembed/.test(u)) return R(null, 404); const p = JSON.parse(o.body).contents[0].parts; sent.push(p[0]); return reply(p[0]); } });
+    fetch: async (u, o) => { if (/oembed/.test(u)) return R(null, 404); const p = JSON.parse(o.body).contents[0].parts; sent.push({ ...p[0], model: u.match(/models\/([^:]+)/)[1], config: JSON.parse(o.body).generationConfig }); return reply(p[0], sent.at(-1).model); } });
   vm.runInContext(h.slice(i, h.indexOf('</script>', i)), c);
-  el('apiKey').value = 'x'; el('manualText').value = el('youtubeUrl').value = input;
+  el('apiKey').value = 'x'; el('model').value = model; el('manualText').value = el('youtubeUrl').value = input;
   vm.runInContext(`activeInputTab = '${tab}'`, c); await c.startSermonAnalysis();
-  return { msg: el('statusMsg').textContent, verdict: el('resVerdict').innerHTML, mirror: el('resMirror').innerHTML, sent };
+  return { engine: el('resEngine').textContent, msg: el('statusMsg').textContent, verdict: el('resVerdict').innerHTML, mirror: el('resMirror').innerHTML, sent };
 }
 const TEXT = '[음악] 예수님은 복음의 수고를 말씀하시고 악을 이기셨습니다. '.repeat(20), YT = 'https://youtu.be/abcdefghijk', part = '안\n' + '말씀'.repeat(200);
 const yt = f => sermon('url', YT, p => p.file_data ? f(p.video_metadata.start_offset) : say(JSON.stringify(OK)));
@@ -26,6 +26,15 @@ test('빠진·잘린·빈 구간을 결과에 알림', async () => {
   for (const f of [() => { throw new Error('network'); }, () => say(part, { finishReason: 'MAX_TOKENS' }), () => say('')]) { const r = await yt(s => s === '3000s' ? f() : say(part)); assert.match(r.msg, /일부만/); assert.match(r.verdict, /50:00~1:00:00/); }
   assert.match((await yt(() => say(part))).msg, /완료/);
   assert.match((await yt(() => { throw new Error('network'); })).msg, /일부를 듣지 못해/);
+});
+test('고른 모델로 판정, 받아쓰기는 기존 모델, 예비로 넘어가면 결과에 표시', async () => {
+  const H = 'gemini-4-hydrogen';
+  const r = await sermon('url', YT, p => p.file_data ? say(part) : say(JSON.stringify(OK)), H);
+  assert.deepEqual(new Set(r.sent.filter(x => x.file_data).map(x => x.model)), new Set(['gemini-3.8-flash'])); assert.equal(r.sent.at(-1).model, H); assert.match(r.engine, /hydrogen/);
+  assert.ok(r.sent.every(x => !('temperature' in x.config)));
+  const f = await sermon('text', TEXT, (p, m) => m === H ? R({ error: {} }, 429) : say(JSON.stringify(OK)), H);
+  assert.match(f.engine, /gemini-3\.8-flash/);
+  assert.match((await sermon('text', TEXT, () => say(JSON.stringify(OK)))).engine, /gemini-3\.8-flash/);
 });
 test('기도실: 끄면 예약된 소리도 멈추고, 오르간 없이도 종이 울림', () => {
   let now = 0, timers = [], oscs = [], date = 0, tick; const els = {}, el = id => els[id] ??= node();

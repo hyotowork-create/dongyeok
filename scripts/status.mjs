@@ -5,6 +5,7 @@
 // 클라우드 세션은 Actions 로그를 내려받지 못하므로, 워크플로가 남긴 annotation(수집 결과·상태 확인)을 API로 읽는다.
 // 맥 launchd 상태와 Supabase 이용 현황(SQL)은 여기서 보지 않는다 — CLAUDE.md 「상태 점검」 3·6번.
 import { execFileSync } from 'node:child_process';
+import { sourceAlerts } from '../scraper/lib.mjs';
 
 const R = 'hyotowork-create/dongyeok';
 const HEALTH = process.argv.includes('--health');
@@ -34,8 +35,9 @@ const wf = gh('api', `repos/${R}/actions/workflows`)?.workflows || [];
 for (const w of wf) say(w.state === 'active', `워크플로 「${w.name}」 ${w.state}`);
 const runs = gh('run', 'list', '-R', R, '--workflow', 'fetch-jobs.yml', '--limit', '30', '--json', 'event,status,conclusion,createdAt,databaseId') || [];
 const sched = runs.filter(r => r.event === 'schedule');
-if (!sched.length) say(false, '예약 실행이 최근 30회 안에 없음 — 예약이 안 도는지 조사(수동 실행으로 땜질하지 말 것)');
-else say(mins(sched[0].createdAt) < 13 * 60, `마지막 예약 실행 ${kst(sched[0].createdAt)}(${ago(sched[0].createdAt)}) ${sched[0].conclusion || sched[0].status} · 최근 30회 중 예약 ${sched.length}회`);
+// GitHub 예약은 원래 자주 늦음(12/3: 간격 최대 19.7시간) → 참고만. 빠진 회차는 아래 「이번 수집 시간대」가 판정
+if (!sched.length) say(null, '예약 실행이 최근 30회 안에 없음(수집은 외부 예약이 깨움)');
+else say(null, `마지막 예약 실행 ${kst(sched[0].createdAt)}(${ago(sched[0].createdAt)}) ${sched[0].conclusion || sched[0].status} · 최근 30회 중 예약 ${sched.length}회`);
 const failed = runs.filter(r => r.conclusion && !['success', 'skipped', 'cancelled'].includes(r.conclusion));
 if (failed.length) say(false, `실패한 실행 ${failed.length}회: ${failed.slice(0, 3).map(r => `${kst(r.createdAt)} ${r.event} #${r.databaseId}`).join(', ')}`);
 // 예약은 30분마다 깨어나 대부분 「건너뜀」으로 끝나므로, 실제로 수집한 최근 실행을 찾아 요약을 보여 준다
@@ -63,15 +65,8 @@ const slotName = `${kst(new Date(slotStart).toISOString())}~`;
 if (new Date(jobs.updatedAt) >= slotStart) say(true, `이번 수집 시간대(${slotName}) 수집됨`);
 else if (Date.now() - slotStart > 2 * 3600e3) say(false, `이번 수집 시간대(${slotName})가 시작되고 2시간이 지났는데 아직 수집 안 됨 — 예약이 빠지는 중. 원인 조사(수동 실행으로 땜질하지 말 것)`);
 else say(null, `이번 수집 시간대(${slotName}) 수집 대기 중 — 예약이 매시 17·47분에 깨어남`);
-for (const s of jobs.sources) {
-  if (s.status === 'off') continue;
-  if (s.status !== 'ok') say(false, `출처 ${s.name}(${s.id}) ${s.status} — ${s.note || ''}`);
-}
-// 맥 파일로 채워져 ok로 보이는 실패, 지우기를 멈춘 출처, 이틀 사이 공고가 크게 준 출처(11/17 고려신대원 220→18을 놓친 일)
-for (const s of jobs.sources) {
-  if (s.failed) say(/서울 중계 실패/.test(s.failed) ? false : null, `출처 ${s.name}(${s.id}) GitHub 실패를 맥 파일로 채움 — ${s.failed}`);
-  if (s.held) say(false, `출처 ${s.name}(${s.id}) 목록에서 한꺼번에 ${s.held}건이 안 보임 — 게시판 개편인지 확인`);
-}
+for (const s of jobs.sources) for (const a of sourceAlerts(s)) say(a.bad ? false : null, `출처 ${s.name}(${s.id}) ${a.text}`);
+// 이틀 사이 공고가 크게 준 출처(11/17 고려신대원 220→18을 놓친 일)
 try {
   const old = JSON.parse(sh('git', ['show', `${sh('git', ['rev-list', '-1', '--before=2 days ago', 'origin/main', '--', 'data/jobs.json']).trim()}:data/jobs.json`]));
   const count = (j, id) => j.items.filter(x => x.source === id).length;

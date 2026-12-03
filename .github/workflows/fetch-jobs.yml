@@ -89,10 +89,8 @@ jobs:
         env:
           ARGS: ${{ inputs.args }}
         run: |
-          s=$(jq -r '"공고 \(.items|length)건(갱신 \(.updatedAt)) · 문제 출처: "
-            + ([.sources[] | select(.status != "ok" and .status != "off") | "\(.id) \(.status) \((.note // "")[0:80])"] | join(" / ") | if . == "" then "없음" else . end)
-            + " · 서울 중계: " + ([.sources[] | select((.note // "") | test("서울 중계")) | "\(.id) \(.status) \(.count // 0)건"] | join(", "))' data/jobs.json)
-          echo "::notice title=수집 결과${ARGS:+ ($ARGS)}::${s//$'\n'/ }"
+          s=$(node --input-type=module -e "import { runSummary } from './scraper/lib.mjs'; import { readFileSync } from 'node:fs'; console.log(runSummary(JSON.parse(readFileSync('data/jobs.json', 'utf8'))))")
+          echo "::notice title=수집 결과${ARGS:+ ($ARGS)}::$s"
       - name: 바뀐 게 있으면 커밋
         if: steps.guard.outputs.skip != 'true'
         run: |

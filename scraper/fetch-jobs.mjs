@@ -145,11 +145,12 @@ async function main() {
       const items = raws.map(r => toItem(src, r, today)).filter(x => x && /^https?:\/\//.test(x.url) && !isNotJob(x.title, src.id));   // 청빙 아닌 글은 처음부터 받지 않음(본문도 안 읽음)
       fresh.push(...items);
       Object.assign(st, { status: 'ok', count: items.length });
+      if (raws.partial) st.partial = raws.partial;   // 일부만 모은 출처 — 상태 점검·요약이 알 수 있게 남김(12/3)
       const robots = http.robots.get(new URL(src.home).origin);
       if (robots && robots.status === 'unreadable') st.note = 'robots.txt 내용 확인 불가(규칙 없음으로 처리) — 기관에 허락 받기 권장';
       if (src.permission) st.note = '허락: ' + src.permission;
       if (src.viaKR && http.relay) st.note = '서울 중계 서버 경유(해외 접속 차단 출처)';
-      console.log(`✓ ${src.name}: ${items.length}건`);
+      console.log(`${st.partial ? '△' : '✓'} ${src.name}: ${items.length}건${st.partial ? ` (${st.partial})` : ''}`);
     } catch (e) {
       const kind = e instanceof RobotsError ? 'robots' : e instanceof BlockedError ? 'blocked' : 'error';
       const why = e.message + (e.cause && (e.cause.code || e.cause.message) ? ` (${e.cause.code || e.cause.message})` : '');
@@ -234,7 +235,7 @@ async function main() {
   let links = [];
   try { links = (JSON.parse(await readFile(join(ROOT, 'scraper', 'link-only.json'), 'utf8')).links || []).filter(l => /^https?:\/\//.test(l.url)); } catch { /* 없으면 생략 */ }
   const data = { updatedAt: new Date().toISOString(), deepAt: deep ? today : prev.deepAt, sources: statuses.map(({ checkedAt, ...s }) => s), links, items };
-  console.log(`합계 ${items.length}건 (이번 수집 ${fresh.length}건, 요청 ${http.count}회${http.relay ? `, 그중 서울 중계 ${http.relayCount}회` : ''})`);
+  console.log(`합계 ${items.length}건 (이번 수집 ${fresh.length}건, 요청 ${http.count}회${http.relay ? `, 그중 서울 중계 ${http.relayCount}회(접속 실패로 다시 시도 ${http.relayRetry}회)` : ''})`);
   if (args.dry) { console.log(JSON.stringify(items.slice(0, 5), null, 2)); return; }
   // 켜진 출처가 모두 실패하면 파일을 건드리지 않고 실패로 끝냄 → GitHub Actions가 저장소 주인에게 실패 메일을 보냄
   const tried = statuses.filter(s => s.status !== 'off' && (!ONLY || ONLY.has(s.id)));

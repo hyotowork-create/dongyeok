@@ -3,7 +3,7 @@
 // 사이트 구조가 바뀌어 수집이 0건이 되면, 표본을 새로 저장하고 이 점검부터 맞춘다.
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, normRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished } from './lib.mjs';
+import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, normRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, runSummary } from './lib.mjs';
 import chongshin from './sources/chongshin.mjs';
 import mtu from './sources/mtu.mjs';
 import godpeople from './sources/godpeople.mjs';
@@ -182,16 +182,24 @@ await t('고려신대원: 노회 배지 대신 글 링크', async () => {
   const [r] = await kts.collect({ http: fakeHttp(html) });
   assert.equal(r.title, '가나교회에서 교역자를 모십니다'); assert.equal(r.url, 'https://www.kts.ac.kr/home/pinvit/34251');
 });
-await t('총신대: 뒤쪽에서 끊겨도 앞쪽 공고는 살림', async () => {
+await t('[시험] 총신대 뒤쪽이 끊기면 앞쪽은 살리고 일부만 모았다고 남김', async () => {
   const page = JSON.stringify({ list: Array.from({ length: 50 }, (_, i) => ({ id: i, title: '가나교회 ' + i, registered_date: '2026-12-01' })) });
   let n = 0;
   const raws = await chongshin.collect({ http: { request: async () => { if (++n > 1) throw new Error('서울 중계 실패: 사이트 접속 실패'); return page; } } });
-  assert.equal(raws.length, 50);
+  assert.equal(raws.length, 50); assert.match(raws.partial, /^2쪽에서 끊김/);
   await assert.rejects(chongshin.collect({ http: { request: async () => { throw new Error('끊김'); } } }));
 });
 await t('서울 중계: 사이트 접속 실패만 한 번 더', async () => {
-  const run = async msg => { let n = 0; const http = new Http({ delayMs: 0, relay: { hosts: new Set(['x.kr']), fetch: async () => { if (++n === 1) throw new Error(msg); return 'ok'; } } }); const r = await http.fetchRaw('https://x.kr/').catch(() => '실패'); return [r, n]; };
-  assert.deepEqual(await run('서울 중계 실패: 사이트 접속 실패: http2 error'), ['ok', 2]);
-  assert.deepEqual(await run('서울 중계 실패: 호출 권한 없음'), ['실패', 1]);
+  const run = async msg => { let n = 0; const http = new Http({ delayMs: 0, relay: { hosts: new Set(['x.kr']), fetch: async () => { if (++n === 1) throw new Error(msg); return 'ok'; } } }); const r = await http.fetchRaw('https://x.kr/').catch(() => '실패'); return [r, n, http.relayRetry]; };
+  assert.deepEqual(await run('서울 중계 실패: 사이트 접속 실패: http2 error'), ['ok', 2, 1]);
+  assert.deepEqual(await run('서울 중계 실패: 호출 권한 없음'), ['실패', 1, 0]);
+});
+await t('출처 알림·요약: 일부 수집·지우기 멈춤·가려진 실패를 숨기지 않음', async () => {
+  assert.deepEqual(sourceAlerts({ status: 'ok' }), []); assert.deepEqual(sourceAlerts({ status: 'off', note: 'x' }), []);
+  const s = runSummary({ updatedAt: 'T', items: [], sources: [{ id: 'a', status: 'ok', partial: '2쪽에서 끊김' }, { id: 'b', status: 'ok', held: 7 }, { id: 'c', status: 'ok', failed: 'error ECONNRESET' }, { id: 'd', status: 'ok', failed: 'error 서울 중계 실패: x' }, { id: 'e', status: 'blocked', note: '403\n' }] });
+  const [bad, info] = s.split(' · 참고: ');
+  for (const w of ['a 일부만', 'b 목록', 'd GitHub', 'e blocked']) assert.ok(bad.includes(w), w);
+  assert.ok(info.startsWith('c GitHub') && !bad.includes('c GitHub') && !s.includes('\n'));
+  assert.match(runSummary({ updatedAt: 'T', items: [], sources: [{ id: 'a', status: 'ok' }] }), /문제 출처: 없음 · 참고: 없음/);
 });
 console.log(`\n${n}개 점검 통과`);

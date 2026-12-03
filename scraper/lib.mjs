@@ -45,7 +45,7 @@ export class Http {
   constructor({ delayMs = 3000, timeoutMs = 20000, log = console.log, relay = null } = {}) {
     this.delayMs = delayMs; this.timeoutMs = timeoutMs; this.log = log;
     this.lastAt = new Map(); this.robots = new Map(); this.count = 0;
-    this.relay = relay; this.relayCount = 0;      // 서울 중계(KrRelay) — 정해 둔 호스트만 거쳐 감
+    this.relay = relay; this.relayCount = 0; this.relayRetry = 0;      // 서울 중계(KrRelay) — 정해 둔 호스트만 거쳐 감
   }
   async throttle(host) {
     const wait = (this.lastAt.get(host) || 0) + this.delayMs - Date.now();
@@ -60,7 +60,7 @@ export class Http {
       const go = () => { this.relayCount++; return this.relay.fetch(url, { method, body, headers, timeoutMs: timeoutMs || this.timeoutMs }); };
       try { return await go(); } catch (e) {   // 총신대 새 서버가 HTTP/2 연결을 가끔 끊음(12/1~2) → 간격을 두고 한 번만 더. 모두 읽기 요청이라 되풀이해도 됨
         if (!/사이트 접속 실패/.test(e.message)) throw e;
-        await this.throttle(u.host); return go();
+        this.relayRetry++; await this.throttle(u.host); return go();
       }
     }
     return fetch(url, { method, body, headers: { 'User-Agent': UA, 'Accept-Language': 'ko-KR,ko;q=0.9', ...headers }, redirect: 'follow', signal: AbortSignal.timeout(timeoutMs || this.timeoutMs) });
@@ -431,4 +431,21 @@ export function dropVanished(byId, fresh, liveOk) {
     }
   }
   return { gone, held };
+}
+
+/** 출처 상태에서 알릴 것 — scripts/status.mjs와 수집 워크플로 요약이 함께 씀. bad=false는 참고(평소에도 맥이 맡는 곳) */
+export function sourceAlerts(s) {
+  const out = [];
+  if (s.status === 'off') return out;
+  if (s.status !== 'ok') out.push({ bad: true, text: `${s.status} — ${s.note || ''}` });
+  if (s.partial) out.push({ bad: true, text: `일부만 모음 — ${s.partial}` });
+  if (s.held) out.push({ bad: true, text: `목록에서 한꺼번에 ${s.held}건이 안 보임 — 게시판 개편인지 확인` });
+  if (s.failed) out.push({ bad: /서울 중계 실패/.test(s.failed), text: `GitHub 실패를 맥 파일로 채움 — ${s.failed}` });
+  return out;
+}
+/** 수집 워크플로가 annotation으로 남기는 한 줄 */
+export function runSummary(data) {
+  const pick = bad => data.sources.flatMap(s => sourceAlerts(s).filter(a => a.bad === bad).map(a => `${s.id} ${a.text.slice(0, 90)}`)).join(' / ') || '없음';
+  const relay = data.sources.filter(s => /서울 중계/.test(s.note || '')).map(s => `${s.id} ${s.status} ${s.count ?? 0}건`).join(', ');
+  return `공고 ${data.items.length}건(갱신 ${data.updatedAt}) · 문제 출처: ${pick(true)} · 참고: ${pick(false)} · 서울 중계: ${relay}`.replace(/\s+/g, ' ');
 }

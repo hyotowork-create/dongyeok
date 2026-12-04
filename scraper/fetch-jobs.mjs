@@ -202,14 +202,14 @@ async function main() {
   const { gone, held } = dropVanished(byId, fresh, liveOk);
   for (const s of statuses) { delete s.held; if (held.has(s.id)) { s.held = held.get(s.id); console.log(`${s.name}: 목록에서 한꺼번에 ${s.held}건이 안 보여 지우지 않음`); } }
   if (gone.size) console.log(`원문 목록에서 사라진 공고 뺌: ${[...gone].map(([k, n]) => `${k} ${n}`).join(', ')}`);
-  const seenNow = new Set();
+  const seenNow = new Set(), firstDate = new Set(SOURCES.filter(s => s.firstDate).map(s => s.id));
   for (const it of fresh) {
     const old = byId.get(it.id);
-    if (seenNow.has(it.id)) { if (it.date > byId.get(it.id).date) byId.set(it.id, { ...it, firstSeen: byId.get(it.id).firstSeen }); continue; }
+    if (seenNow.has(it.id)) { const cur = byId.get(it.id).date; if (firstDate.has(it.source) ? it.date < cur : it.date > cur) byId.set(it.id, { ...it, firstSeen: byId.get(it.id).firstSeen }); continue; }
     seenNow.add(it.id);
     const keepPay = !it.payChecked && old && old.payChecked ? { pay: old.pay, payChecked: true, posHint: old.posHint } : {};   // 본문에서 읽어 둔 사례비는 유지
     const keepInfo = old && it.info === undefined && old.info !== undefined ? { addr: it.addr || old.addr, info: old.info } : {};   // 본문에서 뽑아 둔 주소·항목도 유지
-    byId.set(it.id, { ...it, ...keepPay, ...keepInfo, firstSeen: old ? old.firstSeen : new Date().toISOString(), date: old && old.date > it.date ? old.date : it.date });
+    byId.set(it.id, { ...it, ...keepPay, ...keepInfo, firstSeen: old ? old.firstSeen : new Date().toISOString(), date: !old ? it.date : firstDate.has(it.source) ? (old.date < it.date ? old.date : it.date) : old.date > it.date ? old.date : it.date });
   }
   const cutoff = new Date(Date.now() - KEEP_DAYS * 86400e3).toISOString().slice(0, 10);
   const enabledIds = new Set(SOURCES.filter(s => s.enabled).map(s => s.id));

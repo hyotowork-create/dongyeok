@@ -8,6 +8,7 @@ export default {
   home: 'https://recruit.godpeople.com/?GO=recruit_find&rc_tab=1',
   enabled: true,
   pages: 2,          // 1쪽 = 100건
+  firstDate: true,   // 끌어올린 글은 목록에 오늘 시각으로 다시 나옴 → 처음 올린 날을 유지(12/4 운영자 결정)
   async collect({ http }) {
     const out = [];
     for (let page = 1; page <= this.pages; page++) {

@@ -267,7 +267,7 @@ export function parseDate(s, today = kstToday()) {
   let m;
   if ((m = t.match(/(\d{4})[-./](\d{1,2})[-./](\d{1,2})/))) return `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
   if ((m = t.match(/^(\d{2})[-./](\d{1,2})[-./](\d{1,2})$/))) return `20${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`;
-  if ((m = t.match(/^(\d{1,2})[-./](\d{1,2})$/))) {
+  if ((m = t.match(/^(\d{1,2})[-./](\d{1,2})(?:\s*\(.\))?$/))) {   // 갓피플은 12/2부터 「12-03(목)」
     const y = Number(today.slice(0, 4)); let d = `${y}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}`;
     if (d > today) d = `${y - 1}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}`;
     return d;

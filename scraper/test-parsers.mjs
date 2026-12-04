@@ -53,6 +53,8 @@ await t('교회명·직책·제목', () => {
   assert.equal(parseDate('15:05', '2026-10-07'), '2026-10-07');
   assert.equal(parseDate('2026.10.05'), '2026-10-05');
   assert.equal(parseDate('12-30', '2026-10-07'), '2025-12-30');
+  assert.equal(parseDate('12-03(목)', '2026-12-04'), '2026-12-03');   // 요일이 붙어도 오늘로 읽지 않음
+  assert.equal(parseDate('15:34', '2026-12-04'), '2026-12-04');
 });
 await t('총신대 파서 — 개인정보 필드 없음', async () => {
   const items = await chongshin.collect({ http: fakeHttp(await fx('chongshin.json')) });

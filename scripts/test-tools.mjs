@@ -13,7 +13,7 @@ async function sermon(tab, input, reply, model = 'gemini-3.8-flash') {
   vm.runInContext(h.slice(i, h.indexOf('</script>', i)), c);
   el('apiKey').value = 'x'; el('model').value = model; el('manualText').value = el('youtubeUrl').value = input;
   vm.runInContext(`activeInputTab = '${tab}'`, c); await c.startSermonAnalysis();
-  return { engine: el('resEngine').textContent, msg: el('statusMsg').textContent, verdict: el('resVerdict').innerHTML, mirror: el('resMirror').innerHTML, sent };
+  return { engine: el('resEngine').textContent, msg: el('statusMsg').textContent, verdict: el('resVerdict').innerHTML, mirror: el('resMirror').innerHTML, sent, c, el };
 }
 const TEXT = '[음악] 예수님은 복음의 수고를 말씀하시고 악을 이기셨습니다. '.repeat(20), YT = 'https://youtu.be/abcdefghijk', part = '안\n' + '말씀'.repeat(200);
 const yt = f => sermon('url', YT, p => p.file_data ? f(p.video_metadata.start_offset) : say(JSON.stringify(OK)));
@@ -35,6 +35,21 @@ test('고른 모델로 판정, 받아쓰기는 기존 모델, 예비로 넘어�
   const f = await sermon('text', TEXT, (p, m) => m === H ? R({ error: {} }, 429) : say(JSON.stringify(OK)), H);
   assert.match(f.engine, /gemini-3\.8-flash/);
   assert.match((await sermon('text', TEXT, () => say(JSON.stringify(OK)))).engine, /gemini-3\.8-flash/);
+});
+test('짧은 영상(25분 뒤가 없음)은 처음부터 듣고, 비공개 영상은 그렇게 알림', async () => {
+  const r = await yt(s => parseInt(s) >= 900 ? R({ error: {} }, 400) : say(part));
+  assert.match(r.msg, /완료/); assert.ok(r.sent.some(x => x.video_metadata?.start_offset === '0s'));
+  assert.match((await yt(() => R({ error: {} }, 400))).msg, /비공개/);
+});
+test('유튜브: 잘린 구간은 다시 듣고, 단추로 맞춘 구간은 다른 영상에 쓰지 않음', async () => {
+  const r = await yt(s => s === '3000s' ? say(part, { finishReason: 'MAX_TOKENS' }) : say(part)), n = r.sent.length;
+  await r.c.startSermonAnalysis();
+  assert.deepEqual(r.sent.slice(n).filter(x => x.video_metadata).map(x => x.video_metadata.start_offset), ['3000s']);
+  r.c.adjustYt(-600, 600); while (vm.runInContext('currentAbortController', r.c)) await new Promise(f => setTimeout(f, 1));
+  const [a, b] = [r.el('ytStart').value, r.el('ytEnd').value]; assert.ok(a && b);
+  await r.c.startSermonAnalysis(); assert.equal(r.el('ytStart').value, a);   // 같은 영상이면 유지
+  r.el('youtubeUrl').value = 'https://youtu.be/zzzzzzzzzzz'; await r.c.startSermonAnalysis(); assert.equal(r.el('ytStart').value + r.el('ytEnd').value, '');
+  r.el('ytStart').value = '5:00'; r.el('youtubeUrl').value = 'https://youtu.be/yyyyyyyyyyy'; await r.c.startSermonAnalysis(); assert.equal(r.el('ytStart').value, '5:00');   // 직접 적은 값은 유지
 });
 test('기도실: 끄면 예약된 소리도 멈추고, 오르간 없이도 종이 울림', () => {
   let now = 0, timers = [], oscs = [], date = 0, tick; const els = {}, el = id => els[id] ??= node();

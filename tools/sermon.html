@@ -581,7 +581,8 @@ const mmss = t => { t = Math.round(t); const h = Math.floor(t / 3600), m = Math.
 async function transcribeYoutube(watchUrl, key, signal, onProgress, opt = {}) {
   const CH = 600, MAX = 3 * 3600, PAR = 2;
   const cache = YT_CACHE[watchUrl] = YT_CACHE[watchUrl] || {};
-  let ended = false, endAt = MAX;
+  for (const a in cache) if (cache[a].partial) delete cache[a];   // 잘린 구간은 다시 들음
+  let endAt = MAX;
   const ask = async a => {
     if (cache[a]) return cache[a];
     if (a >= endAt) return { st: "없음", text: "" };
@@ -622,7 +623,8 @@ async function transcribeYoutube(watchUrl, key, signal, onProgress, opt = {}) {
   await fetchAll(list());
   if (auto) {
     for (let k = 0; k < 8; k++) {   // 설교가 구간 밖으로 이어지면 넓힘
-      const l = list(); if (!l.length) break;
+      const l = list();
+      if (!l.length) { if (from === 0) break; from = 0; to = Math.min(endAt, MAX); await fetchAll(list()); continue; }   // 25분보다 짧은 영상
       const f = cache[l[0]] || {}, z = cache[l[l.length - 1]] || {};
       const any = l.some(a => cache[a] && cache[a].st !== "없음" && cache[a].st !== "실패");
       let grew = false;
@@ -714,6 +716,8 @@ async function startSermonAnalysis() {
         throw new Error("유효한 유튜브 영상 링크를 입력해 주세요.");
       }
       setProgress("유튜브 영상에서 설교를 살펴보는 중입니다...", 15);
+      const set = window.__ytSet, sEl = document.getElementById("ytStart"), eEl = document.getElementById("ytEnd");
+      if (set && set.url !== watchUrl && sEl.value === set.s && eEl.value === set.e) sEl.value = eEl.value = "";   // 앞 영상에서 단추로 맞춘 구간은 새 영상에 쓰지 않음
       const s0 = parseHms(document.getElementById("ytStart").value), e0 = parseHms(document.getElementById("ytEnd").value);
       const tr = await transcribeYoutube(watchUrl, geminiKey, currentAbortController.signal, setProgress, s0 != null ? { from: s0, to: e0, fixed: true } : ytKind === "sermon" ? { from: 0, to: 3 * 3600, fixed: true } : {});
       window.__ytLast = { url: rawUrl, ...tr };
@@ -820,6 +824,7 @@ function adjustYt(df, dt) {
   const r = window.__ytLast; if (!r || (currentAbortController)) return;
   const from = Math.max(0, r.from + df), to = Math.max(from + 600, r.to + dt);
   document.getElementById("ytStart").value = mmss(from); document.getElementById("ytEnd").value = mmss(to);
+  window.__ytSet = { url: normalizeYoutubeWatchUrl(r.url), s: mmss(from), e: mmss(to) };
   switchInputTab("url"); startSermonAnalysis();
 }
 

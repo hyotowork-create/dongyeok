@@ -2468,7 +2468,7 @@ function renderHeroLive() {
   const nToday = JOBS.filter(j => j.date === today).length;
   const kd = new Date(Date.now() + 9 * 3600e3), dl = `${kd.getUTCMonth() + 1}월 ${kd.getUTCDate()}일(${'일월화수목금토'[kd.getUTCDay()]})`;   // 오늘 날짜(한국 시간)를 알림 띠 앞에
   $('#live-text').textContent = !JOBS.length ? '청빙 공고 보기' : nToday ? `${dl} 새로 올라오거나 갱신된 청빙 공고 ${nToday.toLocaleString()}건` : `${dl} · 최근 70일 청빙 공고 ${JOBS.length.toLocaleString()}건`;
-  // 숫자 줄: data/hero-stats.json(수집 작업이 2일에 한 번 갱신 — scripts/hero-stats.mjs). 없거나 못 읽으면 숨김
+  // 숫자 줄: data/hero-stats.json(수집할 때마다 갱신 — scripts/hero-stats.mjs). 없거나 못 읽으면 숨김
   const hs = $('#hero-stats'), stat = (n, label) => n == null ? '' : `<div><b>${Number(n).toLocaleString()}${label[0]}</b><span>${label[1]}</span></div>`;
   fetch('data/hero-stats.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
     if (!d || !d.jobs) return;

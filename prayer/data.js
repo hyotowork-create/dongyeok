@@ -21,10 +21,10 @@ window.PRAYER = {
   ],
   // 추천 설교(운영자 선정 설교자, 2026-11-09). 주 1회 수동 교체(마지막 2026-12-03). id = 유튜브 영상 번호, channel = 올린 채널(가능하면 교회·본인 공식)
   sermons: [
-    { id: 'UMSBTL-2qz8', title: '힘을 다스릴 줄 아는 믿음', passage: '마가복음 6:17-20 · 날마다 기막힌 새벽 #2336', preacher: '김동호 목사', channel: '김동호 목사 아카이브' },
-    { id: 'hvszj2-jFy0', title: '믿음으로 믿음에 이르게 하는 복음', passage: '로마서 강해 (4)', preacher: '조현삼 목사', channel: '서울광염교회' },
+    { id: '-FNNST_aNJk', title: '말씀대로 행하다 예수님을 만나면', passage: '마가복음 6:45-46 · 날마다 기막힌 새벽 #2339', preacher: '김동호 목사', channel: '김동호 목사 아카이브' },
+    { id: 'b9pc9jDA3hQ', title: '풀고 기도하라', passage: '야고보서 5:16 · 주일 저녁 예배', preacher: '조현삼 목사', channel: '서울광염교회' },
     { id: 'abaIGjkkKR8', title: '타고난 것보다 인생을 더 크게 결정짓는 두 가지 성품', passage: '출애굽기 34장 · 잘잘법 292회(강의)', preacher: '김기석 목사', channel: '잘잘법' },
-    { id: '3dvZlbRBffo', title: '마음을 받으십니다', passage: '출애굽기 35:1-35', preacher: '반세호 목사', channel: '성서대학교회' },
+    { id: 'qc-sc55MajY', title: '보이지 않는 그러나 값진 자리', passage: '출애굽기 36:1-38', preacher: '반세호 목사', channel: '성서대학교회' },
     { id: 'GlrUk12Pf4c', title: '역전의 은혜를 누리라', passage: '누가복음 5:1-6', preacher: '전혁 목사(예람워십 대표)', channel: '호산나교회' },
   ],
   // 성경공부: 본문 + 묵상 질문 + 확인 퀴즈(본문에서 답을 찾는 문제)

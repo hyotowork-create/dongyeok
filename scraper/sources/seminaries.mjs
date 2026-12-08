@@ -16,6 +16,7 @@ const k2web = host => ($, r) => {
 export default [
   board({
     id: 'kts', short: 'kt', name: '고려신학대학원', home: 'https://www.kts.ac.kr/home/pinvit',
+    enabled: false, disabledReason: '운영자 결정으로 수집 중단·링크만(2026-12-13). 12/7 학교가 robots.txt로 목록 뒤쪽(?page=)을 막고 Crawl-delay 5초를 정함(DB 부하) — 다시 켜면 첫 화면 1쪽만',
     // 12/7 학교 robots.txt가 ?page= 목록(깊은 쪽)을 금지하고 Crawl-delay 5초 → 쪽 번호 없는 첫 화면만, 깊게 읽기도 1쪽
     listUrl: () => 'https://www.kts.ac.kr/home/pinvit', deepPages: 1,
     row: '#bo_list tbody tr:not(.bo_notice)',

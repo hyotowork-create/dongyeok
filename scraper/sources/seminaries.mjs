@@ -16,6 +16,7 @@ const k2web = host => ($, r) => {
 export default [
   board({
     id: 'kts', short: 'kt', name: '고려신학대학원', home: 'https://www.kts.ac.kr/home/pinvit',
+    enabled: false, disabledReason: 'robots.txt가 청빙 게시판(/home/pinvit) 수집을 금지(2026-12-07 저녁부터) — 링크만. 학교 허락 받으면 다시 켬',
     listUrl: p => `https://www.kts.ac.kr/home/pinvit?page=${p}`,
     row: '#bo_list tbody tr:not(.bo_notice)',
     // 제목 칸 앞에 노회 배지 링크(?nh=…)가 있어 글 번호가 있는 링크만(11/19 게시판 개편)

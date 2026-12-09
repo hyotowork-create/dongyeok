@@ -16,7 +16,8 @@ const k2web = host => ($, r) => {
 export default [
   board({
     id: 'kts', short: 'kt', name: '고려신학대학원', home: 'https://www.kts.ac.kr/home/pinvit',
-    listUrl: p => `https://www.kts.ac.kr/home/pinvit?page=${p}`,
+    // 12/7 학교 robots.txt가 ?page= 목록(깊은 쪽)을 금지하고 Crawl-delay 5초 → 쪽 번호 없는 첫 화면만, 깊게 읽기도 1쪽
+    listUrl: () => 'https://www.kts.ac.kr/home/pinvit', deepPages: 1,
     row: '#bo_list tbody tr:not(.bo_notice)',
     // 제목 칸 앞에 노회 배지 링크(?nh=…)가 있어 글 번호가 있는 링크만(11/19 게시판 개편)
     parse: ($, r, base) => { const a = r.find('td.td_subject .bo_tit a').filter((_, x) => /\/pinvit\/\d+/.test($(x).attr('href') || '')).first(); return a.length ? { title: linkText($, a), url: abs(a.attr('href'), base).replace(/\?.*$/, ''), date: r.find('td.td_datetime').text().trim() } : null; }

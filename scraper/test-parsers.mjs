@@ -3,7 +3,7 @@
 // 사이트 구조가 바뀌어 수집이 0건이 되면, 표본을 새로 저장하고 이 점검부터 맞춘다.
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, normRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, runSummary } from './lib.mjs';
+import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, robotsDelayMs, normRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, runSummary } from './lib.mjs';
 import chongshin from './sources/chongshin.mjs';
 import mtu from './sources/mtu.mjs';
 import godpeople from './sources/godpeople.mjs';
@@ -28,6 +28,13 @@ await t('robots: 일부 금지·빈 Disallow·공백 콜론', () => {
   assert.equal(robotsAllows(parseRobots('User-agent: *\nDisallow:'), '/a'), true);
   assert.equal(robotsAllows(parseRobots('User-agent : *\nDisallow : /'), '/a'), false);
   assert.equal(robotsAllows(parseRobots('User-agent: *\nDisallow: /*.pdf$'), '/a/b.pdf'), false);
+  // 고려신대원(12/7): 쪽 번호 목록만 금지, 첫 화면·글은 허용, Crawl-delay 5초(Baidu 전용 규칙은 무시)
+  const kts = parseRobots('User-agent: *\nDisallow: /*?*page=\nDisallow: /*&page=\nCrawl-delay: 5\n\nUser-agent: Baiduspider\nDisallow: /');
+  assert.equal(robotsAllows(kts, '/home/pinvit?page=1'), false);
+  assert.equal(robotsAllows(kts, '/home/pinvit'), true);
+  assert.equal(robotsAllows(kts, '/home/pinvit/1234'), true);
+  assert.equal(robotsDelayMs(kts), 5000);
+  assert.equal(robotsDelayMs(parseRobots('User-agent: *\nDisallow: /x')), 0);
   assert.equal(robotsAllows(parseRobots('User-agent: *\nDisallow: /*.pdf$'), '/a/b.pdf?x=1'), true);
 });
 await t('지역 정규화', () => {

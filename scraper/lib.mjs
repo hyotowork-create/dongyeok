@@ -21,6 +21,7 @@ export function parseRobots(text) {
     }
     lastWasUA = false;
     if (cur && (key === 'allow' || key === 'disallow')) cur.rules.push({ allow: key === 'allow', path: val });
+    if (cur && key === 'crawl-delay' && Number(val) > 0) cur.delay = Number(val);   // 초 단위(12/9 고려신대원 5초)
   }
   return groups;
 }
@@ -28,9 +29,16 @@ function ruleMatches(rule, path) {
   const re = '^' + rule.split('*').map(s => s.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('.*').replace(/\\\$$/, '$');
   return new RegExp(re).test(path);
 }
+function robotsGroups(groups, token) {
+  const g = groups.filter(x => x.agents.some(a => a !== '*' && token.toLowerCase().includes(a)));
+  return g.length ? g : groups.filter(x => x.agents.includes('*'));
+}
+/** 우리 봇에 적용되는 Crawl-delay(밀리초, 없으면 0) */
+export function robotsDelayMs(groups, token = BOT_TOKEN) {
+  return Math.max(0, ...robotsGroups(groups, token).map(x => (x.delay || 0) * 1000));
+}
 export function robotsAllows(groups, pathWithQuery, token = BOT_TOKEN) {
-  let g = groups.filter(x => x.agents.some(a => a !== '*' && token.toLowerCase().includes(a)));
-  if (!g.length) g = groups.filter(x => x.agents.includes('*'));
+  const g = robotsGroups(groups, token);
   let best = null;
   for (const r of g.flatMap(x => x.rules)) {
     if (r.path === '') continue;                       // "Disallow:" (빈 값) = 막는 것 없음
@@ -44,11 +52,11 @@ export function robotsAllows(groups, pathWithQuery, token = BOT_TOKEN) {
 export class Http {
   constructor({ delayMs = 3000, timeoutMs = 20000, log = console.log, relay = null } = {}) {
     this.delayMs = delayMs; this.timeoutMs = timeoutMs; this.log = log;
-    this.lastAt = new Map(); this.robots = new Map(); this.count = 0;
+    this.lastAt = new Map(); this.robots = new Map(); this.hostDelay = new Map(); this.count = 0;
     this.relay = relay; this.relayCount = 0; this.relayRetry = 0;      // 서울 중계(KrRelay) — 정해 둔 호스트만 거쳐 감
   }
   async throttle(host) {
-    const wait = (this.lastAt.get(host) || 0) + this.delayMs - Date.now();
+    const wait = (this.lastAt.get(host) || 0) + Math.max(this.delayMs, this.hostDelay.get(host) || 0) - Date.now();   // robots.txt Crawl-delay가 더 길면 그것을 따름
     if (wait > 0) await sleep(wait);
     this.lastAt.set(host, Date.now());
   }
@@ -76,7 +84,7 @@ export class Http {
       else {
         const text = await res.text();
         if (/<html|<body|<br|차단/i.test(text) && !/user-agent\s*:/i.test(text)) info = { status: 'unreadable', groups: [], sample: text.replace(/\s+/g, ' ').slice(0, 80) };
-        else info = { status: 'ok', groups: parseRobots(text) };
+        else { info = { status: 'ok', groups: parseRobots(text) }; this.hostDelay.set(new URL(origin).host, robotsDelayMs(info.groups)); }
       }
     } catch (e) { info = { status: 'unreachable', groups: null, error: e.message }; }
     this.robots.set(origin, info);

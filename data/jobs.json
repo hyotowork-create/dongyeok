@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T21:24:46.848Z",
+ "updatedAt": "2026-12-15T03:20:08.491Z",
  "deepAt": "2026-12-15",
  "sources": [
   {
@@ -8,7 +8,7 @@
    "group": "신학교",
    "home": "https://dept.csu.ac.kr/?m1=page&menu_id=1110",
    "status": "ok",
-   "count": 994,
+   "count": 147,
    "note": "서울 중계 서버 경유(해외 접속 차단 출처)"
   },
   {
@@ -25,7 +25,7 @@
    "group": "신학교",
    "home": "https://www.mtu.ac.kr/mtu/board/list.do?mId=162",
    "status": "ok",
-   "count": 99,
+   "count": 40,
    "note": "robots.txt 내용 확인 불가(규칙 없음으로 처리) — 기관에 허락 받기 권장"
   },
   {
@@ -34,7 +34,7 @@
    "group": "구인 사이트",
    "home": "https://recruit.godpeople.com/?GO=recruit_find&rc_tab=1",
    "status": "ok",
-   "count": 497
+   "count": 198
   },
   {
    "id": "kts",
@@ -50,7 +50,7 @@
    "group": "신학교",
    "home": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03",
    "status": "ok",
-   "count": 74
+   "count": 15
   },
   {
    "id": "daeshin",
@@ -58,7 +58,7 @@
    "group": "신학교",
    "home": "https://www.daeshin.ac.kr/html/05_community/03.php",
    "status": "ok",
-   "count": 72,
+   "count": 14,
    "note": "서울 중계 서버 경유(해외 접속 차단 출처)"
   },
   {
@@ -66,8 +66,10 @@
    "name": "광신대",
    "group": "신학교",
    "home": "https://www.kwangshin.ac.kr/front/boardList.do?brd_mgrno=184&menu_no=467",
-   "status": "robots",
-   "note": "robots.txt에 접근할 수 없어 수집하지 않음 (www.kwangshin.ac.kr: fetch failed)"
+   "status": "ok",
+   "note": "맥에서 보충 수집(2026-12-15) — 해외 접속 차단",
+   "failed": "robots robots.txt에 접근할 수 없어 수집하지 않음 (www.kwangshin.ac.kr: fetch failed)",
+   "count": 10
   },
   {
    "id": "wgst",
@@ -75,7 +77,7 @@
    "group": "신학교",
    "home": "http://www.wgst.ac.kr/wgst_renew/board/board.asp?key=6131",
    "status": "ok",
-   "count": 56
+   "count": 10
   },
   {
    "id": "hanil",
@@ -83,7 +85,7 @@
    "group": "신학교",
    "home": "https://www.hanil.ac.kr/portal/default/bbs/list.do?menuId=M0004000500000000",
    "status": "ok",
-   "count": 72
+   "count": 14
   },
   {
    "id": "ytus",
@@ -99,7 +101,7 @@
    "group": "신학교",
    "home": "https://www.bpu.ac.kr/Board/BoardList.aspx?CategoryNo=1&PageNo=1&KeyWord=&KeyField=&BoardMstNo=6",
    "status": "ok",
-   "count": 47,
+   "count": 8,
    "note": "robots.txt 내용 확인 불가(규칙 없음으로 처리) — 기관에 허락 받기 권장"
   },
   {
@@ -108,7 +110,7 @@
    "group": "신학교",
    "home": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php",
    "status": "ok",
-   "count": 72
+   "count": 12
   },
   {
    "id": "bu",
@@ -116,7 +118,7 @@
    "group": "신학교",
    "home": "https://community.bu.ac.kr/graduateschool/3938/subview.do",
    "status": "ok",
-   "count": 50
+   "count": 10
   },
   {
    "id": "ttgu",
@@ -124,7 +126,7 @@
    "group": "신학교",
    "home": "https://www.ttgu.ac.kr/index.php?mid=ttgu_board_03",
    "status": "ok",
-   "count": 47
+   "count": 10
   },
   {
    "id": "mokwon",
@@ -132,7 +134,7 @@
    "group": "신학교",
    "home": "https://www.mokwon.ac.kr/theo/html/sub04/0404.html",
    "status": "ok",
-   "count": 74,
+   "count": 14,
    "note": "서울 중계 서버 경유(해외 접속 차단 출처)"
   },
   {
@@ -141,7 +143,7 @@
    "group": "신학교",
    "home": "https://www.uhs.ac.kr/gsthe/2386/subview.do",
    "status": "ok",
-   "count": 50
+   "count": 10
   },
   {
    "id": "hansei",
@@ -149,7 +151,7 @@
    "group": "신학교",
    "home": "http://graduate.hansei.ac.kr/view.do?no=12624",
    "status": "ok",
-   "count": 34
+   "count": 10
   },
   {
    "id": "acts",
@@ -157,7 +159,7 @@
    "group": "신학교",
    "home": "https://www.acts.ac.kr/modules/board/bd_list.asp?id=acts_csrd_guide&ca_no=1&left=unilife3_12",
    "status": "ok",
-   "note": "맥에서 보충 수집(2026-12-14) — 해외 접속 차단",
+   "note": "맥에서 보충 수집(2026-12-15) — 해외 접속 차단",
    "failed": "error fetch failed (ECONNRESET)",
    "count": 10
   },
@@ -167,7 +169,7 @@
    "group": "교단",
    "home": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05",
    "status": "ok",
-   "count": 79
+   "count": 14
   },
   {
    "id": "prok",
@@ -175,7 +177,7 @@
    "group": "교단",
    "home": "https://www.prok.org/Board/Index/176244",
    "status": "ok",
-   "count": 62
+   "count": 11
   },
   {
    "id": "kbaptist",
@@ -183,7 +185,7 @@
    "group": "교단",
    "home": "https://www.koreabaptist.or.kr/Board/Index/21317",
    "status": "ok",
-   "count": 64
+   "count": 15
   },
   {
    "id": "kehc",
@@ -191,7 +193,7 @@
    "group": "교단",
    "home": "https://www.kehc.org/home/recruit/view_list/page/0",
    "status": "ok",
-   "count": 247
+   "count": 48
   },
   {
    "id": "cjob",
@@ -208,7 +210,7 @@
    "group": "기독교 언론",
    "home": "https://www.pckworld.com/adsearch/",
    "status": "ok",
-   "count": 55
+   "count": 11
   },
   {
    "id": "repress",
@@ -224,7 +226,7 @@
    "group": "기독교 언론",
    "home": "https://bbs.kr.christianitydaily.com/?bo_table=minister",
    "status": "ok",
-   "count": 67,
+   "count": 14,
    "note": "robots.txt 내용 확인 불가(규칙 없음으로 처리) — 기관에 허락 받기 권장"
   },
   {
@@ -233,7 +235,7 @@
    "group": "구인 사이트",
    "home": "https://minitries.co.kr/",
    "status": "ok",
-   "count": 68
+   "count": 14
   }
  ],
  "links": [
@@ -330,6 +332,487 @@
  ],
  "items": [
   {
+   "id": "hi-jcke8b",
+   "dk": "jcke8b",
+   "source": "hanil",
+   "title": "옥과교회 부목사님 정중히 보십니다.",
+   "church": "옥과교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105671",
+   "firstSeen": "2026-12-15T03:19:14.830Z"
+  },
+  {
+   "id": "hi-1qnq50m",
+   "dk": "1qnq50m",
+   "source": "hanil",
+   "title": "전임교역자 청빙 - 사랑의빛교회",
+   "church": "사랑의빛교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "전임 전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105666",
+   "firstSeen": "2026-12-15T03:19:14.830Z"
+  },
+  {
+   "id": "mw-15cl1yf",
+   "dk": "15cl1yf",
+   "source": "mokwon",
+   "title": "[계룡] 육·해·공군 본부교회 찬양사역자 청빙 공고",
+   "church": "본부교회",
+   "region": "충남",
+   "area": null,
+   "positions": [
+    "찬양인도자"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 80,
+    "max": 80,
+    "label": "월 80만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.mokwon.ac.kr/theo/html/sub04/0404.html?mode=V&no=f13cc6dbe0c5fd4a51990e9d0f0fb71d",
+   "firstSeen": "2026-12-15T03:19:14.830Z"
+  },
+  {
+   "id": "ke-1j4xdh3",
+   "dk": "1j4xdh3",
+   "source": "kehc",
+   "title": "<끌어올림> 신광교회 담임 목사님을 모십니다",
+   "church": "신광교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "담임목사"
+   ],
+   "dept": null,
+   "tags": [
+    "목사"
+   ],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.kehc.org/home/recruit/read_post/28396/page/0",
+   "firstSeen": "2026-12-15T03:19:14.830Z"
+  },
+  {
+   "id": "ac-1eehazy",
+   "dk": "1eehazy",
+   "source": "acts",
+   "title": "창원중앙교회 청빙 공고",
+   "church": "창원중앙교회",
+   "region": "경남",
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 120,
+    "max": 120,
+    "label": "월 120만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": {
+    "perks": [
+     "교통비"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2548&id=acts_csrd_guide&ca_no=1",
+   "firstSeen": "2026-12-15T03:19:14.830Z"
+  },
+  {
+   "id": "ac-1vfwioz",
+   "dk": "1vfwioz",
+   "source": "acts",
+   "title": "예수로교회(남양주) 청빙 공고",
+   "church": "예수로교회",
+   "region": "경기",
+   "area": null,
+   "positions": [
+    "준전임 전도사",
+    "전임 부목사",
+    "강도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "준전임 전도사",
+    "전임 부목사",
+    "강도사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "설교(영상·원고)"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2547&id=acts_csrd_guide&ca_no=1",
+   "firstSeen": "2026-12-15T03:19:14.830Z"
+  },
+  {
+   "id": "cs-feob5z",
+   "dk": "feob5z",
+   "source": "chongshin",
+   "title": "법원중앙교회에서 함께 사역할 사역자(전임/파트)를 청빙합니다. (청소년부, 사택제공)",
+   "church": "법원중앙교회",
+   "region": "경기",
+   "area": "경기 파주시",
+   "positions": [
+    "파트 교육전도사",
+    "사찰·관리집사"
+   ],
+   "dept": "청소년부, 행정",
+   "tags": [],
+   "pay": {
+    "min": 90,
+    "max": 90,
+    "label": "월 90만원",
+    "roles": [
+     {
+      "role": "재학생",
+      "v": 90
+     }
+    ]
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "준전임 전도사",
+    "강도사"
+   ],
+   "addr": "경기 파주시 대능리",
+   "info": {
+    "perks": [
+     "사택",
+     "퇴직금"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)"
+    ],
+    "maxAge": 42
+   },
+   "denomination": "합동",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129841",
+   "firstSeen": "2026-12-15T03:19:14.829Z"
+  },
+  {
+   "id": "gp-8rdmql",
+   "dk": "8rdmql",
+   "source": "godpeople",
+   "title": "평택 한소망교회 주일학교 사역자를 모십니다(주1회 출근)",
+   "church": "한소망교회",
+   "region": "경기",
+   "area": "경기 평택시",
+   "positions": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [
+    "교육목사",
+    "부목사",
+    "교육전도사"
+   ],
+   "pay": {
+    "min": 90,
+    "max": 100,
+    "label": "월 90~100만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 부목사"
+   ],
+   "addr": "경기 평택시 용죽2로 32-51",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "신앙고백·간증"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": "채용시까지",
+   "closed": false,
+   "truncated": false,
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2qAkPS0MBe",
+   "firstSeen": "2026-12-15T03:19:14.829Z"
+  },
+  {
+   "id": "gp-8ra543",
+   "dk": "8ra543",
+   "source": "godpeople",
+   "title": "[계룡] 육·해·공군 본부교회 찬양사역자 청빙 공고",
+   "church": "해군본부교회",
+   "region": "충남",
+   "area": "충남 계룡시",
+   "positions": [
+    "찬양인도자"
+   ],
+   "dept": null,
+   "tags": [
+    "찬양사역"
+   ],
+   "pay": {
+    "min": 80,
+    "max": 80,
+    "label": "월 80만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": "충남 계룡시 신도안면",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": "2026-12-26",
+   "closed": false,
+   "truncated": false,
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3VOOSN1DpL",
+   "firstSeen": "2026-12-15T03:19:14.829Z"
+  },
+  {
+   "id": "gp-1otlgd9",
+   "dk": "1otlgd9",
+   "source": "godpeople",
+   "title": "명문교회에서 교구 사역자를 모십니다",
+   "church": "명문교회",
+   "region": "서울",
+   "area": "서울 금천구",
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [
+    "부목사"
+   ],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사",
+    "심방전도사"
+   ],
+   "addr": "서울 금천구 남부순환로 1406",
+   "info": {
+    "perks": [
+     "사택",
+     "식대"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": "채용시까지",
+   "closed": false,
+   "truncated": false,
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6O0rKKWVZS",
+   "firstSeen": "2026-12-15T03:19:14.829Z"
+  },
+  {
+   "id": "gp-16rwqk8",
+   "dk": "16rwqk8",
+   "source": "godpeople",
+   "title": "[전임] 찬양 사역자 (예배자)를 모십니다 35세 이상 45세 이하",
+   "church": "오삼능력교회",
+   "region": "경기",
+   "area": "경기 안양시",
+   "positions": [
+    "파트 목사",
+    "전임 전도사",
+    "전임 부목사",
+    "찬양인도자"
+   ],
+   "dept": null,
+   "tags": [
+    "교육목사",
+    "전임전도사",
+    "찬양사역"
+   ],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 목사",
+    "전임 전도사"
+   ],
+   "addr": "경기 안양시 동안구 관악대로 223번길",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "신앙고백·간증",
+     "설교(영상·원고)"
+    ],
+    "maxAge": 45
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": "채용시까지",
+   "closed": false,
+   "truncated": false,
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3j8H8TZ4DK",
+   "firstSeen": "2026-12-15T03:19:14.829Z"
+  },
+  {
+   "id": "hs-fbyy7u",
+   "dk": "fbyy7u",
+   "source": "hapdong",
+   "title": "[서울시 송파구] 성은교회 전임교역자를 모십니다.",
+   "church": "성은교회",
+   "region": "서울",
+   "area": "서울 송파구",
+   "positions": [
+    "전임 전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 350,
+    "max": 350,
+    "label": "월 350만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": "서울 송파구 오금로22길 14",
+   "info": {
+    "perks": [
+     "사택 보조",
+     "4대보험"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "추천서",
+     "설교(영상·원고)",
+     "목회·사역계획서"
+    ],
+    "maxAge": 40
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16603&page=1",
+   "firstSeen": "2026-12-15T03:19:14.829Z"
+  },
+  {
    "id": "gp-1h9f6nl",
    "dk": "1h9f6nl",
    "source": "godpeople",
@@ -363,8 +846,382 @@
    "deadline": "2026-12-31",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4bO4c0AJVK",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2qAkPS7TjS",
    "firstSeen": "2026-12-14T21:24:01.919Z"
+  },
+  {
+   "id": "sj-j4o1j7",
+   "dk": "j4o1j7",
+   "source": "sjs",
+   "title": "수색교회 아동2부[4-6학년] 교육 전도사님(교육 목사님)을 청빙합니다.",
+   "church": "수색교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 100,
+    "max": 120,
+    "label": "월 100~120만원",
+    "roles": [
+     {
+      "role": "재학생",
+      "v": 100
+     },
+     {
+      "role": "졸업생",
+      "v": 120
+     },
+     {
+      "role": "재학생",
+      "v": 100
+     },
+     {
+      "role": "졸업생",
+      "v": 120
+     }
+    ]
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51520&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-12-10T03:19:24.828Z"
+  },
+  {
+   "id": "sj-1r0fxsi",
+   "dk": "1r0fxsi",
+   "source": "sjs",
+   "title": "서울 시온의빛교회 교육부 파트 교역자를 모십니다",
+   "church": "시온의빛교회",
+   "region": "서울",
+   "area": "서울 노원구",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 100,
+    "max": 100,
+    "label": "월 100만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [],
+   "addr": "서울 노원구 노원로 183",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51519&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-12-08T09:19:19.832Z"
+  },
+  {
+   "id": "bp-1bclncb",
+   "dk": "1bclncb",
+   "source": "bpu",
+   "title": "(부산 초읍) 성광교회 청년부 준전임 사역자를 청빙합니다.",
+   "church": "성광교회",
+   "region": "부산",
+   "area": "부산 부산진구",
+   "positions": [
+    "준전임 전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 36,
+    "max": 180,
+    "label": "월 36~180만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "준전임 전도사"
+   ],
+   "addr": "부산 부산진구 성지로153번길 123",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102697&BoardMstNo=6",
+   "firstSeen": "2026-12-07T09:19:14.678Z"
+  },
+  {
+   "id": "cs-toibxj",
+   "dk": "toibxj",
+   "source": "chongshin",
+   "title": "-청천교회에서 함께 동역할 파트 사역자를 모십니다(유년부)",
+   "church": "청천교회",
+   "region": "인천",
+   "area": "인천 부평구",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "아래참고",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": "인천 부평구 산곡동",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": "예장합동",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129842",
+   "firstSeen": "2026-12-07T03:19:25.100Z"
+  },
+  {
+   "id": "cs-1gdrq8v",
+   "dk": "1gdrq8v",
+   "source": "chongshin",
+   "title": "반월제일교회에서 함께 동역할 파트 사역자를 모십니다.",
+   "church": "반월제일교회",
+   "region": "경기",
+   "area": "경기 안산시",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "아래 참조",
+   "tags": [],
+   "pay": {
+    "min": 140,
+    "max": 140,
+    "label": "월 140만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": "경기 안산시 상록구 건건동",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "신앙고백·간증",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": "대한예수교장로회 합동",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129837",
+   "firstSeen": "2026-12-05T09:19:22.346Z"
+  },
+  {
+   "id": "cs-mn9y4w",
+   "dk": "mn9y4w",
+   "source": "chongshin",
+   "title": "성덕교회에서 유치부 파트사역자와 관리집사님을 모십니다.",
+   "church": "성덕교회",
+   "region": "서울",
+   "area": "서울 동작구",
+   "positions": [
+    "파트 교육전도사",
+    "사찰·관리집사"
+   ],
+   "dept": "아래참조",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": "서울 동작구 상도동",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ],
+    "maxAge": 65
+   },
+   "denomination": "합동",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129853",
+   "firstSeen": "2026-12-04T09:19:20.354Z"
+  },
+  {
+   "id": "hs-19h25rw",
+   "dk": "19h25rw",
+   "source": "hapdong",
+   "title": "산울교회에서 전임 1명을 청빙합니다.",
+   "church": "산울교회",
+   "region": "경기",
+   "area": "경기 군포시",
+   "positions": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 350,
+    "max": 350,
+    "label": "월 350만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 전도사"
+   ],
+   "addr": "경기 군포시 산본로 329",
+   "info": {
+    "perks": [
+     "사택 보조",
+     "4대보험",
+     "퇴직금"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16604&page=1",
+   "firstSeen": "2026-12-04T03:19:20.141Z"
+  },
+  {
+   "id": "bp-1s6kle1",
+   "dk": "1s6kle1",
+   "source": "bpu",
+   "title": "청소년부 교육목사님 청빙합니다.",
+   "church": null,
+   "region": null,
+   "area": null,
+   "positions": [
+    "파트 목사",
+    "사찰·관리집사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 목사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102701&BoardMstNo=6",
+   "firstSeen": "2026-11-30T21:23:56.206Z"
+  },
+  {
+   "id": "cs-16v6ygg",
+   "dk": "16v6ygg",
+   "source": "chongshin",
+   "title": "오금제일교회 동역자 모집(전임 또는 파트)",
+   "church": "오금제일교회",
+   "region": "서울",
+   "area": "서울 송파구",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "아래 참조",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 전도사",
+    "강도사"
+   ],
+   "addr": "서울 송파구 오금동",
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ],
+    "maxAge": 40
+   },
+   "denomination": "합동",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129843",
+   "firstSeen": "2026-11-28T09:19:09.166Z"
   },
   {
    "id": "bp-1rqk57o",
@@ -401,6 +1258,591 @@
    "truncated": false,
    "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102696&BoardMstNo=6",
    "firstSeen": "2026-11-26T21:23:56.467Z"
+  },
+  {
+   "id": "ke-bs7es2",
+   "dk": "bs7es2",
+   "source": "kehc",
+   "title": "■ (수정) 서울중앙지방 동일교회에서 부교역자(전도사 or 부목사)를 모십니다 ■",
+   "church": "동일교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [
+    "목사"
+   ],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ],
+    "maxAge": 40
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.kehc.org/home/recruit/read_post/28398/page/0",
+   "firstSeen": "2026-11-26T09:19:17.164Z"
+  },
+  {
+   "id": "cs-1f8w55y",
+   "dk": "1f8w55y",
+   "source": "chongshin",
+   "title": "서울 종로구 동인교회에서 전임사역자를 정중히 모십니다",
+   "church": "동인교회",
+   "region": "서울",
+   "area": "서울 종로구",
+   "positions": [
+    "전임 전도사"
+   ],
+   "dept": "아래 참조",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "addr": "서울 종로구",
+   "info": {
+    "perks": [
+     "사택 보조"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "추천서",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ],
+    "maxAge": 49
+   },
+   "denomination": "예장 합동",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129840",
+   "firstSeen": "2026-11-24T03:19:15.269Z"
+  },
+  {
+   "id": "cs-eczcum",
+   "dk": "eczcum",
+   "source": "chongshin",
+   "title": "[대전/계룡] 나눔의교회에서 파트,전임사역자를 모십니다.",
+   "church": "나눔의교회",
+   "region": "충남",
+   "area": "충남 계룡시",
+   "positions": [
+    "파트 교육전도사",
+    "전임 전도사"
+   ],
+   "dept": "교육부",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "강도사"
+   ],
+   "addr": "충남 계룡시 금암동",
+   "info": {
+    "perks": [
+     "사택"
+    ]
+   },
+   "denomination": "합동",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129839",
+   "firstSeen": "2026-11-14T03:19:22.504Z"
+  },
+  {
+   "id": "hi-6zwbb9",
+   "dk": "6zwbb9",
+   "source": "hanil",
+   "title": "재공고-해평교회(자립대상) 담임목사님을 청빙합니다.",
+   "church": "해평교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "담임목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105675",
+   "firstSeen": "2026-11-03T09:19:27.018Z"
+  },
+  {
+   "id": "bp-6zwbb9",
+   "dk": "6zwbb9",
+   "source": "bpu",
+   "title": "재공고-해평교회(자립대상) 담임목사님을 청빙합니다.",
+   "church": "해평교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "담임목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ],
+    "maxAge": 62
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102704&BoardMstNo=6",
+   "firstSeen": "2026-11-03T09:19:27.018Z"
+  },
+  {
+   "id": "sj-6zwbb9",
+   "dk": "6zwbb9",
+   "source": "sjs",
+   "title": "재공고-해평교회(자립대상) 담임목사님을 청빙합니다.",
+   "church": "해평교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "담임목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ],
+    "maxAge": 62
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51522&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-11-03T09:19:27.018Z"
+  },
+  {
+   "id": "pk-6zwbb9",
+   "dk": "6zwbb9",
+   "source": "pck",
+   "title": "재공고-해평교회(자립대상) 담임목사님을 청빙합니다.",
+   "church": "해평교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "담임목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ],
+    "maxAge": 62
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=5965",
+   "firstSeen": "2026-11-03T09:19:27.018Z"
+  },
+  {
+   "id": "hi-elnz93",
+   "dk": "elnz93",
+   "source": "hanil",
+   "title": "군산중부교회에서 부목사(또는 전임전도사)를 청빙합니다.",
+   "church": "군산중부교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105667",
+   "firstSeen": "2026-11-03T03:19:20.388Z"
+  },
+  {
+   "id": "cs-18h6hsk",
+   "dk": "18h6hsk",
+   "source": "chongshin",
+   "title": "송파동교회에서 유초등부 사역자(파트) 모십니다",
+   "church": "송파동교회",
+   "region": "서울",
+   "area": "서울 송파구",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "유초등부(파트)",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "심방전도사"
+   ],
+   "addr": "서울 송파구 가락로21길 25",
+   "info": {
+    "perks": [
+     "식대"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)"
+    ]
+   },
+   "denomination": "예장합동",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129838",
+   "firstSeen": "2026-10-23T03:19:28.699Z"
+  },
+  {
+   "id": "bp-elnz93",
+   "dk": "elnz93",
+   "source": "bpu",
+   "title": "군산중부교회에서 부목사(또는 전임전도사)를 청빙합니다.",
+   "church": "군산중부교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102698&BoardMstNo=6",
+   "firstSeen": "2026-10-21T03:19:19.661Z"
+  },
+  {
+   "id": "pk-elnz93",
+   "dk": "elnz93",
+   "source": "pck",
+   "title": "군산중부교회에서 부목사(또는 전임전도사)를 청빙합니다.",
+   "church": "군산중부교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=5963",
+   "firstSeen": "2026-10-21T03:19:19.661Z"
+  },
+  {
+   "id": "sj-elnz93",
+   "dk": "elnz93",
+   "source": "sjs",
+   "title": "군산중부교회에서 부목사(또는 전임전도사)를 청빙합니다.",
+   "church": "군산중부교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51518&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-10-21T03:19:19.661Z"
+  },
+  {
+   "id": "hi-1hsi0pp",
+   "dk": "1hsi0pp",
+   "source": "hanil",
+   "title": "전주신일교회에서 교육전도사님(유년부, 소년부)을 청빙합니다",
+   "church": "전주신일교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105670",
+   "firstSeen": "2026-10-13T03:14:56.486Z"
+  },
+  {
+   "id": "bp-18i6izn",
+   "dk": "18i6izn",
+   "source": "bpu",
+   "title": "울산세계로교회에서 부목사님(전임전도사님)을 모십니다.",
+   "church": "울산세계로교회",
+   "region": "울산",
+   "area": "울산 북구",
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": "울산 북구",
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102702&BoardMstNo=6",
+   "firstSeen": "2026-10-12T05:26:53.699Z"
+  },
+  {
+   "id": "cs-oo6r1p",
+   "dk": "oo6r1p",
+   "source": "chongshin",
+   "title": "대전새미래교회에서 부교역자(부목사)로 섬겨주실 사역자를 모십니다.",
+   "church": "대전새미래교회",
+   "region": "대전",
+   "area": "대전 유성구",
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": "하단 참고",
+   "tags": [],
+   "pay": {
+    "min": 240,
+    "max": 240,
+    "label": "월 240만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사",
+    "심방전도사"
+   ],
+   "addr": "대전 유성구 지족동로 165",
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "추천서",
+     "목회·사역계획서"
+    ],
+    "maxAge": 44
+   },
+   "denomination": "대한예수교장로회(합동)",
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129836",
+   "firstSeen": "2026-10-07T06:34:51.990Z"
+  },
+  {
+   "id": "ds-z3y1rt",
+   "dk": "z3y1rt",
+   "source": "daeshin",
+   "title": "자인교회에서 함께 할 교육목사 또는 교육 전도사(남)를 정중히 모십니다....",
+   "church": "자인교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "강도사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-14",
+   "deadline": null,
+   "closed": false,
+   "truncated": true,
+   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001616199999999",
+   "firstSeen": "2026-12-15T03:19:14.829Z"
   },
   {
    "id": "cj-c47lyg",
@@ -500,7 +1942,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5vpMhpmBk0",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5inDHQI1Bz",
    "firstSeen": "2026-12-14T21:24:01.919Z"
   },
   {
@@ -835,7 +2277,7 @@
    "deadline": "2026-12-31",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=33Ctpij6QT",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=lvqhnA8xi",
    "firstSeen": "2026-12-14T09:19:18.074Z"
   },
   {
@@ -866,7 +2308,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2NzFmwjCQm",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1xDDgEIqik",
    "firstSeen": "2026-12-14T09:19:18.074Z"
   },
   {
@@ -911,7 +2353,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3GwmWASXro",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2lamqgOIdh",
    "firstSeen": "2026-12-14T09:19:18.074Z"
   },
   {
@@ -956,7 +2398,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=po50o8iSz",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1MZXC56s4k",
    "firstSeen": "2026-12-14T09:19:18.074Z"
   },
   {
@@ -1001,7 +2443,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4EUGo9pfc9",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7LYLcKOezX",
    "firstSeen": "2026-12-14T09:19:18.074Z"
   },
   {
@@ -1050,7 +2492,8 @@
    "closed": false,
    "truncated": false,
    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5vpMhpfTH2",
-   "firstSeen": "2026-12-14T09:19:18.074Z"
+   "firstSeen": "2026-12-14T09:19:18.074Z",
+   "miss": 1
   },
   {
    "id": "ds-hhlesn",
@@ -1792,7 +3235,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2pT19YWjWo",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=73EVNFm3fX",
    "firstSeen": "2026-12-14T03:19:18.279Z"
   },
   {
@@ -1903,48 +3346,6 @@
    "firstSeen": "2026-12-08T09:19:19.832Z"
   },
   {
-   "id": "ds-kdscgf",
-   "dk": "kdscgf",
-   "source": "daeshin",
-   "title": "자인교회에서 함께 할 사역자(남)를 정중히 모십니다.",
-   "church": "자인교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "준전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "준전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": null,
-   "info": {
-    "perks": [
-     "4대보험",
-     "퇴직금"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-14",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001616199999999",
-   "firstSeen": "2026-12-06T21:24:05.146Z"
-  },
-  {
    "id": "cs-1i3vt0z",
    "dk": "1i3vt0z",
    "source": "chongshin",
@@ -1973,51 +3374,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129829",
    "firstSeen": "2026-12-06T21:24:05.143Z"
-  },
-  {
-   "id": "cs-16v6ygg",
-   "dk": "16v6ygg",
-   "source": "chongshin",
-   "title": "오금제일교회 동역자 모집(전임 또는 파트)",
-   "church": "오금제일교회",
-   "region": "서울",
-   "area": "서울 송파구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래 참조",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "강도사"
-   ],
-   "addr": "서울 송파구 오금동",
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ],
-    "maxAge": 40
-   },
-   "denomination": "합동",
-   "date": "2026-12-14",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129834",
-   "firstSeen": "2026-11-28T09:19:09.166Z"
   },
   {
    "id": "cs-1o4v74d",
@@ -2506,46 +3862,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129820",
    "firstSeen": "2026-10-27T21:19:28.256Z"
-  },
-  {
-   "id": "cs-18h6hsk",
-   "dk": "18h6hsk",
-   "source": "chongshin",
-   "title": "송파동교회에서 유초등부 사역자(파트) 모십니다",
-   "church": "송파동교회",
-   "region": "서울",
-   "area": "서울 송파구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "유초등부(파트)",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "심방전도사"
-   ],
-   "addr": "서울 송파구 가락로21길 25",
-   "info": {
-    "perks": [
-     "식대"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "설교(영상·원고)"
-    ]
-   },
-   "denomination": "예장합동",
-   "date": "2026-12-14",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129833",
-   "firstSeen": "2026-10-23T03:19:28.699Z"
   },
   {
    "id": "bu-1pd69c2",
@@ -3139,7 +4455,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3UgfCTJbDb",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1HzZdJOXOz",
    "firstSeen": "2026-12-14T03:19:18.279Z"
   },
   {
@@ -3182,7 +4498,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5i5U1Wf3Zz",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=589WnGwq3d",
    "firstSeen": "2026-12-14T03:19:18.279Z"
   },
   {
@@ -3417,7 +4733,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=po50o2ymN",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4gflQf4CUd",
    "firstSeen": "2026-12-13T21:24:01.235Z"
   },
   {
@@ -3461,7 +4777,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3UgfCTHjIV",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2TGwbbgyeX",
    "firstSeen": "2026-12-13T21:24:01.235Z"
   },
   {
@@ -3758,7 +5074,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4NeBveOPqd",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1MZXC2NBpu",
    "firstSeen": "2026-12-13T09:09:42.879Z"
   },
   {
@@ -3803,7 +5119,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5i5U1WdWyT",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2h0pHucPBE",
    "firstSeen": "2026-12-13T09:09:42.879Z"
   },
   {
@@ -3840,7 +5156,7 @@
    "deadline": "2026-12-30",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=po50o1Crr",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2Ax6MX5qCP",
    "firstSeen": "2026-12-13T09:09:42.879Z"
   },
   {
@@ -3884,7 +5200,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3n0VRXpGjD",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5CjUM2XTb8",
    "firstSeen": "2026-12-13T03:19:22.841Z"
   },
   {
@@ -3935,7 +5251,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5PldmS1GZF",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5QTN2LTJm9",
    "firstSeen": "2026-12-13T03:19:22.841Z"
   },
   {
@@ -3985,7 +5301,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4fy2Akow8l",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2qAkPR82GM",
    "firstSeen": "2026-12-13T03:19:22.841Z"
   },
   {
@@ -4153,7 +5469,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4yHsPq800V",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=v5lpT4BhE",
    "firstSeen": "2026-12-12T21:24:05.980Z"
   },
   {
@@ -4190,48 +5506,6 @@
    "truncated": false,
    "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102685&BoardMstNo=6",
    "firstSeen": "2026-12-08T09:19:19.832Z"
-  },
-  {
-   "id": "cs-1gdrq8v",
-   "dk": "1gdrq8v",
-   "source": "chongshin",
-   "title": "반월제일교회에서 함께 동역할 파트 사역자를 모십니다.",
-   "church": "반월제일교회",
-   "region": "경기",
-   "area": "경기 안산시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래 참조",
-   "tags": [],
-   "pay": {
-    "min": 140,
-    "max": 140,
-    "label": "월 140만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": "경기 안산시 상록구 건건동",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "신앙고백·간증",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": "대한예수교장로회 합동",
-   "date": "2026-12-13",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129806",
-   "firstSeen": "2026-12-05T09:19:22.346Z"
   },
   {
    "id": "cs-ky6rmb",
@@ -4340,43 +5614,6 @@
    "truncated": false,
    "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51505&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
    "firstSeen": "2026-11-17T09:19:20.709Z"
-  },
-  {
-   "id": "cs-eczcum",
-   "dk": "eczcum",
-   "source": "chongshin",
-   "title": "[대전/계룡] 나눔의교회에서 파트,전임사역자를 모십니다.",
-   "church": "나눔의교회",
-   "region": "충남",
-   "area": "충남 계룡시",
-   "positions": [
-    "파트 교육전도사",
-    "전임 전도사"
-   ],
-   "dept": "교육부",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "강도사"
-   ],
-   "addr": "충남 계룡시 금암동",
-   "info": {
-    "perks": [
-     "사택"
-    ]
-   },
-   "denomination": "합동",
-   "date": "2026-12-13",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129811",
-   "firstSeen": "2026-11-14T03:19:22.504Z"
   },
   {
    "id": "ke-1mbs9cu",
@@ -4668,7 +5905,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3UgfCTCqJ1",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2ukhyDUXXr",
    "firstSeen": "2026-12-12T21:24:05.980Z"
   },
   {
@@ -4712,7 +5949,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2X9AuTneEE",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=qVoGhOqaJ",
    "firstSeen": "2026-12-12T21:24:05.980Z"
   },
   {
@@ -4759,7 +5996,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5mfRaIDS58",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4uPe6xuxQU",
    "firstSeen": "2026-12-12T21:24:05.980Z"
   },
   {
@@ -4802,7 +6039,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6NJ84RMpFq",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1DPc4Xclnc",
    "firstSeen": "2026-12-12T21:24:05.980Z"
   },
   {
@@ -4843,7 +6080,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3wAQZ4eDub",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7COQUmVFZJ",
    "firstSeen": "2026-12-12T21:24:05.980Z"
   },
   {
@@ -5414,7 +6651,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6tMqzosZAX",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=26N8nlMfBU",
    "firstSeen": "2026-12-12T09:19:25.323Z"
   },
   {
@@ -5455,7 +6692,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5GbieufCY3",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2FX3vIdjBi",
    "firstSeen": "2026-12-12T09:19:25.323Z"
   },
   {
@@ -5971,43 +7208,6 @@
    "firstSeen": "2026-12-08T03:19:21.237Z"
   },
   {
-   "id": "cs-toibxj",
-   "dk": "toibxj",
-   "source": "chongshin",
-   "title": "-청천교회에서 함께 동역할 파트 사역자를 모십니다(유년부)",
-   "church": "청천교회",
-   "region": "인천",
-   "area": "인천 부평구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래참고",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": "인천 부평구 산곡동",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": "예장합동",
-   "date": "2026-12-12",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129785",
-   "firstSeen": "2026-12-07T03:19:25.100Z"
-  },
-  {
    "id": "ke-15sibct",
    "dk": "15sibct",
    "source": "kehc",
@@ -6252,48 +7452,6 @@
    "firstSeen": "2026-11-28T09:19:09.169Z"
   },
   {
-   "id": "ke-bs7es2",
-   "dk": "bs7es2",
-   "source": "kehc",
-   "title": "■ (수정) 서울중앙지방 동일교회에서 부교역자(전도사 or 부목사)를 모십니다 ■",
-   "church": "동일교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [
-    "목사"
-   ],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "전임 부목사"
-   ],
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ],
-    "maxAge": 40
-   },
-   "denomination": null,
-   "date": "2026-12-12",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kehc.org/home/recruit/read_post/28386/page/0",
-   "firstSeen": "2026-11-26T09:19:17.164Z"
-  },
-  {
    "id": "hi-1koyw5l",
    "dk": "1koyw5l",
    "source": "hanil",
@@ -6318,45 +7476,6 @@
    "truncated": false,
    "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105644",
    "firstSeen": "2026-11-24T09:19:26.606Z"
-  },
-  {
-   "id": "cs-1f8w55y",
-   "dk": "1f8w55y",
-   "source": "chongshin",
-   "title": "서울 종로구 동인교회에서 전임사역자를 정중히 모십니다",
-   "church": "동인교회",
-   "region": "서울",
-   "area": "서울 종로구",
-   "positions": [
-    "전임 전도사"
-   ],
-   "dept": "아래 참조",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "addr": "서울 종로구",
-   "info": {
-    "perks": [
-     "사택 보조"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "추천서",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ],
-    "maxAge": 49
-   },
-   "denomination": "예장 합동",
-   "date": "2026-12-12",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129784",
-   "firstSeen": "2026-11-24T03:19:15.269Z"
   },
   {
    "id": "bp-17ekol2",
@@ -6953,7 +8072,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=215Rz39zrb",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6gKmqp19Bm",
    "firstSeen": "2026-12-11T21:24:13.170Z"
   },
   {
@@ -6999,7 +8118,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2ycwH5a6BM",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7LYLcK7Xsp",
    "firstSeen": "2026-12-11T21:24:13.170Z"
   },
   {
@@ -7044,7 +8163,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3iQdAEm1ly",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=18pjnEczcV",
    "firstSeen": "2026-12-11T21:24:13.170Z"
   },
   {
@@ -7794,7 +8913,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6WT8TRIQC8",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=77oYDTuQyC",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -7832,7 +8951,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=72WrOooBSh",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Jm2uHMzIs",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -7873,7 +8992,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6IjFn2eRaj",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=53ZeVs88xA",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -7919,7 +9038,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1eBjSiSuqA",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4c5t9Ljd0Q",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -7967,7 +9086,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5ULbL2iVWY",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=65h155KPVe",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -8029,7 +9148,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4kXzjQ5aDk",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2zKfWs2pEe",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -8071,7 +9190,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1HHvesQ42v",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5rxDgPtJ7D",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -8101,7 +9220,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5C1qNbZf26",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1xDDgESk90",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -8148,7 +9267,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=72Wm7LyWrx",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6u4aFi8J6r",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -8189,7 +9308,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6NJDLtrhEQ",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3niJytiOP5",
    "firstSeen": "2026-12-11T09:19:25.297Z"
   },
   {
@@ -9037,7 +10156,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1nLeaCF0gW",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4OM0SzHzmh",
    "firstSeen": "2026-12-11T03:19:25.749Z"
   },
   {
@@ -9085,7 +10204,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4J4EMoQ9fm",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2Ogz2j58B6",
    "firstSeen": "2026-12-11T03:19:25.749Z"
   },
   {
@@ -9126,7 +10245,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7KqhdtFQcd",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1aJV9qL8ov",
    "firstSeen": "2026-12-11T03:19:25.749Z"
   },
   {
@@ -9167,7 +10286,8 @@
    "closed": false,
    "truncated": false,
    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6b362Ck9Y9",
-   "firstSeen": "2026-12-11T03:19:25.749Z"
+   "firstSeen": "2026-12-11T03:19:25.749Z",
+   "miss": 1
   },
   {
    "id": "hs-1v0qatj",
@@ -9317,7 +10437,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=69ZKfarcvn",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Jm2uHAp8o",
    "firstSeen": "2026-12-10T21:24:13.310Z"
   },
   {
@@ -9392,83 +10512,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129773",
    "firstSeen": "2026-12-10T09:19:36.648Z"
-  },
-  {
-   "id": "bp-1bclncb",
-   "dk": "1bclncb",
-   "source": "bpu",
-   "title": "(부산 초읍) 성광교회 청년부 준전임 사역자를 청빙합니다.",
-   "church": "성광교회",
-   "region": "부산",
-   "area": "부산 부산진구",
-   "positions": [
-    "준전임 전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 36,
-    "max": 180,
-    "label": "월 36~180만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "준전임 전도사"
-   ],
-   "addr": "부산 부산진구 성지로153번길 123",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-11",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102672&BoardMstNo=6",
-   "firstSeen": "2026-12-07T09:19:14.678Z"
-  },
-  {
-   "id": "cs-mn9y4w",
-   "dk": "mn9y4w",
-   "source": "chongshin",
-   "title": "성덕교회에서 유치부 파트사역자와 관리집사님을 모십니다.",
-   "church": "성덕교회",
-   "region": "서울",
-   "area": "서울 동작구",
-   "positions": [
-    "파트 교육전도사",
-    "사찰·관리집사"
-   ],
-   "dept": "아래참조",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": "서울 동작구 상도동",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ],
-    "maxAge": 65
-   },
-   "denomination": "합동",
-   "date": "2026-12-11",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129777",
-   "firstSeen": "2026-12-04T09:19:20.354Z"
   },
   {
    "id": "cs-1v9z8d",
@@ -10108,7 +11151,8 @@
    "closed": false,
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129763",
-   "firstSeen": "2026-11-17T09:19:20.708Z"
+   "firstSeen": "2026-11-17T09:19:20.708Z",
+   "miss": 1
   },
   {
    "id": "pr-vjuley",
@@ -10613,48 +11657,6 @@
    "truncated": false,
    "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001614999999999",
    "firstSeen": "2026-10-19T03:19:22.829Z"
-  },
-  {
-   "id": "bp-18i6izn",
-   "dk": "18i6izn",
-   "source": "bpu",
-   "title": "울산세계로교회에서 부목사님(전임전도사님)을 모십니다.",
-   "church": "울산세계로교회",
-   "region": "울산",
-   "area": "울산 북구",
-   "positions": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "울산 북구",
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-11",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102668&BoardMstNo=6",
-   "firstSeen": "2026-10-12T05:26:53.699Z"
   },
   {
    "id": "hi-1pe972b",
@@ -11355,7 +12357,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2bjDkhrxoR",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5CjZdUuavi",
    "firstSeen": "2026-12-10T21:24:13.310Z"
   },
   {
@@ -11400,7 +12402,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=40kTPJ84gs",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1o3Nq9DDBA",
    "firstSeen": "2026-12-10T21:24:13.310Z"
   },
   {
@@ -12102,7 +13104,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=64zN6pBLco",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=589c4jFCe1",
    "firstSeen": "2026-12-10T09:19:36.648Z"
   },
   {
@@ -12140,7 +13142,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=lE7S1wudy",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=qVoGh2gBP",
    "firstSeen": "2026-12-10T09:19:36.648Z"
   },
   {
@@ -12173,7 +13175,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3wAQZ3E4ux",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2Ogz2o7Qoy",
    "firstSeen": "2026-12-10T09:19:36.648Z"
   },
   {
@@ -12213,7 +13215,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6fd3ayH1dS",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3MEYcHftD7",
    "firstSeen": "2026-12-10T09:19:36.648Z"
   },
   {
@@ -12355,7 +13357,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2JPNVdAk7b",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4lFoGsvRPY",
    "firstSeen": "2026-12-10T03:19:24.828Z"
   },
   {
@@ -12659,58 +13661,6 @@
    "firstSeen": "2026-12-10T03:19:24.828Z"
   },
   {
-   "id": "sj-j4o1j7",
-   "dk": "j4o1j7",
-   "source": "sjs",
-   "title": "수색교회 아동2부[4-6학년] 교육 전도사님(교육 목사님)을 청빙합니다.",
-   "church": "수색교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 120,
-    "label": "월 100~120만원",
-    "roles": [
-     {
-      "role": "재학생",
-      "v": 100
-     },
-     {
-      "role": "졸업생",
-      "v": 120
-     },
-     {
-      "role": "재학생",
-      "v": 100
-     },
-     {
-      "role": "졸업생",
-      "v": 120
-     }
-    ]
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": null,
-   "info": null,
-   "denomination": null,
-   "date": "2026-12-10",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51460&pageno=3&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=3|*bbsid=main4600",
-   "firstSeen": "2026-12-10T03:19:24.828Z"
-  },
-  {
    "id": "mt-1llunvk",
    "dk": "1llunvk",
    "source": "mtu",
@@ -12825,7 +13775,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2bjDkhmb71",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2FX9Cl0DUw",
    "firstSeen": "2026-12-10T03:19:24.827Z"
   },
   {
@@ -12875,7 +13825,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7GGk57Rr9m",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3j8MQ7uIgE",
    "firstSeen": "2026-12-10T03:19:24.827Z"
   },
   {
@@ -14443,7 +15393,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4J4JeNZ8k6",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=14FmESc3cI",
    "firstSeen": "2026-12-10T09:19:36.648Z"
   },
   {
@@ -14744,7 +15694,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3dqfbSmhsD",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7COVmFE50x",
    "firstSeen": "2026-12-09T21:24:07.533Z"
   },
   {
@@ -14785,7 +15735,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1nLeaFdIXI",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7LYQtmV68l",
    "firstSeen": "2026-12-09T21:24:07.533Z"
   },
   {
@@ -14829,7 +15779,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1rvc91GrYP",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5QTSJni5pl",
    "firstSeen": "2026-12-09T21:24:07.533Z"
   },
   {
@@ -14877,7 +15827,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1ZbltweSM1",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3sIHXf7VYe",
    "firstSeen": "2026-12-09T21:24:07.533Z"
   },
   {
@@ -14915,7 +15865,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5vpRzHj89c",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=26NE5DbGI4",
    "firstSeen": "2026-12-09T21:24:07.533Z"
   },
   {
@@ -15528,7 +16478,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4ti08WcLeo",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7LYQtmNIv5",
    "firstSeen": "2026-12-09T09:19:18.549Z"
   },
   {
@@ -16167,7 +17117,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=37mrOcPKnO",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=26N8nkoWvQ",
    "firstSeen": "2026-12-09T03:19:09.587Z"
   },
   {
@@ -16214,7 +17164,8 @@
    "closed": false,
    "truncated": false,
    "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1QRlUuJh4x",
-   "firstSeen": "2026-12-09T03:19:09.587Z"
+   "firstSeen": "2026-12-09T03:19:09.587Z",
+   "miss": 1
   },
   {
    "id": "cd-43k4h5",
@@ -16304,7 +17255,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2gJBJTDj5I",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6JQz31JBsL",
    "firstSeen": "2026-12-08T21:23:59.986Z"
   },
   {
@@ -18128,7 +19079,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3LWpMO1Pbh",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6178nwi4UL",
    "firstSeen": "2026-12-08T21:23:59.986Z"
   },
   {
@@ -18806,7 +19757,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3dqaK0cXqT",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6u4aFiTWCL",
    "firstSeen": "2026-12-08T09:19:19.832Z"
   },
   {
@@ -18851,7 +19802,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=uO7r1gd28",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Svy1o7yrE",
    "firstSeen": "2026-12-08T09:19:19.832Z"
   },
   {
@@ -18901,7 +19852,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3GwmVx0m0S",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5wX5xVhpps",
    "firstSeen": "2026-12-08T09:19:19.832Z"
   },
   {
@@ -18987,7 +19938,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3GwmW89A2S",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=lvvzMNgYA",
    "firstSeen": "2026-12-08T09:19:19.832Z"
   },
   {
@@ -19491,42 +20442,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51439&pageno=4&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=4|*bbsid=main4600",
-   "firstSeen": "2026-12-08T09:19:19.832Z"
-  },
-  {
-   "id": "sj-1r0fxsi",
-   "dk": "1r0fxsi",
-   "source": "sjs",
-   "title": "서울 시온의빛교회 교육부 파트 교역자를 모십니다",
-   "church": "시온의빛교회",
-   "region": "서울",
-   "area": "서울 노원구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 100,
-    "label": "월 100만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [],
-   "addr": "서울 노원구 노원로 183",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-08",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51437&pageno=4&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=4|*bbsid=main4600",
    "firstSeen": "2026-12-08T09:19:19.832Z"
   },
   {
@@ -20683,7 +21598,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4SEEluvWGy",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2las88WwbB",
    "firstSeen": "2026-12-08T03:19:21.236Z"
   },
   {
@@ -20723,7 +21638,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2JPIEA6XXH",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6AGye17tEh",
    "firstSeen": "2026-12-08T03:19:21.236Z"
   },
   {
@@ -20764,7 +21679,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=33CtpqZPLv",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4ppgYBVrAL",
    "firstSeen": "2026-12-08T03:19:21.236Z"
   },
   {
@@ -20809,7 +21724,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3ZGi2gSXCq",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=zfofgJMGD",
    "firstSeen": "2026-12-08T03:19:21.236Z"
   },
   {
@@ -20849,7 +21764,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5rFUQWJF55",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2uknFfw28B",
    "firstSeen": "2026-12-08T03:19:21.236Z"
   },
   {
@@ -21817,33 +22732,6 @@
    "firstSeen": "2026-11-03T09:19:27.017Z"
   },
   {
-   "id": "hi-elnz93",
-   "dk": "elnz93",
-   "source": "hanil",
-   "title": "군산중부교회에서 부목사(또는 전임전도사)를 청빙합니다.",
-   "church": "군산중부교회",
-   "region": "전북",
-   "area": null,
-   "positions": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "addr": null,
-   "info": null,
-   "denomination": null,
-   "date": "2026-12-08",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105587",
-   "firstSeen": "2026-11-03T03:19:20.388Z"
-  },
-  {
    "id": "hn-su51ti",
    "dk": "su51ti",
    "source": "hansei",
@@ -22215,128 +23103,6 @@
    "truncated": false,
    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16579&page=2",
    "firstSeen": "2026-10-21T21:19:37.558Z"
-  },
-  {
-   "id": "bp-elnz93",
-   "dk": "elnz93",
-   "source": "bpu",
-   "title": "군산중부교회에서 부목사(또는 전임전도사)를 청빙합니다.",
-   "church": "군산중부교회",
-   "region": "전북",
-   "area": null,
-   "positions": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-08",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102601&BoardMstNo=6",
-   "firstSeen": "2026-10-21T03:19:19.661Z"
-  },
-  {
-   "id": "pk-elnz93",
-   "dk": "elnz93",
-   "source": "pck",
-   "title": "군산중부교회에서 부목사(또는 전임전도사)를 청빙합니다.",
-   "church": "군산중부교회",
-   "region": "전북",
-   "area": null,
-   "positions": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-08",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=5932&page=2",
-   "firstSeen": "2026-10-21T03:19:19.661Z"
-  },
-  {
-   "id": "sj-elnz93",
-   "dk": "elnz93",
-   "source": "sjs",
-   "title": "군산중부교회에서 부목사(또는 전임전도사)를 청빙합니다.",
-   "church": "군산중부교회",
-   "region": "전북",
-   "area": null,
-   "positions": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사"
-   ],
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-08",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51418&pageno=5&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=5|*bbsid=main4600",
-   "firstSeen": "2026-10-21T03:19:19.661Z"
   },
   {
    "id": "mt-1fl92du",
@@ -22913,7 +23679,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=52rvG3eF1g",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=38UfvyJJPW",
    "firstSeen": "2026-12-07T21:23:58.952Z"
   },
   {
@@ -24237,49 +25003,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129582",
    "firstSeen": "2026-10-12T05:26:53.698Z"
-  },
-  {
-   "id": "gp-1hzu769",
-   "dk": "1hzu769",
-   "source": "godpeople",
-   "title": "교육전도사님을 모십니다.",
-   "church": "포천영광교회",
-   "region": "경기",
-   "area": "경기 포천시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육전도사"
-   ],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "전임 전도사",
-    "전임 부목사",
-    "심방전도사"
-   ],
-   "addr": "경기 포천시 호국로 904",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "신앙고백·간증"
-    ],
-    "maxAge": 44
-   },
-   "denomination": null,
-   "date": "2026-12-06",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6WTBzaXilQ",
-   "firstSeen": "2026-12-14T21:24:01.920Z"
   },
   {
    "id": "hi-1tw7gx1",
@@ -25943,7 +26666,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2kt3alept7",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3j8MQ7ETzS",
    "firstSeen": "2026-12-07T03:19:25.101Z"
   },
   {
@@ -26828,7 +27551,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=52rpyadt7k",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1DPc4WWTE4",
    "firstSeen": "2026-12-05T03:19:13.227Z"
   },
   {
@@ -27601,48 +28324,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129524",
    "firstSeen": "2026-10-24T09:11:10.577Z"
-  },
-  {
-   "id": "cs-oo6r1p",
-   "dk": "oo6r1p",
-   "source": "chongshin",
-   "title": "대전새미래교회에서 부교역자(부목사)로 섬겨주실 사역자를 모십니다.",
-   "church": "대전새미래교회",
-   "region": "대전",
-   "area": "대전 유성구",
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": "하단 참고",
-   "tags": [],
-   "pay": {
-    "min": 240,
-    "max": 240,
-    "label": "월 240만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "대전 유성구 지족동",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "추천서",
-     "목회·사역계획서"
-    ],
-    "maxAge": 44
-   },
-   "denomination": "대한예수교장로회",
-   "date": "2026-12-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129531",
-   "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
    "id": "ke-1v1xwk7",
@@ -28591,7 +29272,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1Chy5ukZlA",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5inIYgaJLh",
    "firstSeen": "2026-12-04T09:19:20.355Z"
   },
   {
@@ -28779,7 +29460,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4bO9tRHqFS",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=73Eaeh2K0h",
    "firstSeen": "2026-12-04T03:19:20.141Z"
   },
   {
@@ -28870,7 +29551,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1ZbgcT3Bs9",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1R9UkpCmGZ",
    "firstSeen": "2026-12-04T03:19:20.141Z"
   },
   {
@@ -28923,54 +29604,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16555&page=3",
-   "firstSeen": "2026-12-04T03:19:20.141Z"
-  },
-  {
-   "id": "hs-19h25rw",
-   "dk": "19h25rw",
-   "source": "hapdong",
-   "title": "산울교회에서 전임 1명을 청빙합니다.",
-   "church": "산울교회",
-   "region": "경기",
-   "area": "경기 군포시",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 350,
-    "max": 350,
-    "label": "월 350만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사"
-   ],
-   "addr": "경기 군포시 산본로 329",
-   "info": {
-    "perks": [
-     "사택 보조",
-     "4대보험",
-     "퇴직금"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "설교(영상·원고)"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-04",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16554&page=3",
    "firstSeen": "2026-12-04T03:19:20.141Z"
   },
   {
@@ -29497,43 +30130,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129483",
    "firstSeen": "2026-12-04T03:19:20.140Z"
-  },
-  {
-   "id": "bp-1s6kle1",
-   "dk": "1s6kle1",
-   "source": "bpu",
-   "title": "청소년부 교육목사님 청빙합니다.",
-   "church": null,
-   "region": null,
-   "area": null,
-   "positions": [
-    "파트 목사",
-    "사찰·관리집사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 목사"
-   ],
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-04",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102562&BoardMstNo=6",
-   "firstSeen": "2026-11-30T21:23:56.206Z"
   },
   {
    "id": "cs-adz7bz",
@@ -31168,7 +31764,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6Rt5dBWRcd",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2TGwba6hsv",
    "firstSeen": "2026-12-03T09:19:21.039Z"
   },
   {
@@ -31263,7 +31859,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=57RsooTe9t",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2XqzRoKcgM",
    "firstSeen": "2026-12-03T09:19:21.039Z"
   },
   {
@@ -32235,7 +32831,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5YveBJVSLx",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2las80PzVZ",
    "firstSeen": "2026-12-03T03:19:24.567Z"
   },
   {
@@ -34952,7 +35548,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6omyiUEhm8",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3eYOrKvGNN",
    "firstSeen": "2026-12-02T21:24:22.776Z"
   },
   {
@@ -34994,7 +35590,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=60PPY25OjN",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6SauAXP935",
    "firstSeen": "2026-12-02T21:24:22.776Z"
   },
   {
@@ -35609,7 +36205,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5YvYtuVCx9",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6Saot1hOwl",
    "firstSeen": "2026-12-02T09:19:24.008Z"
   },
   {
@@ -35655,7 +36251,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2JPNVd0zJD",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6gKmqrYXqs",
    "firstSeen": "2026-12-02T09:19:24.008Z"
   },
   {
@@ -35741,7 +36337,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1wVUQIuFLS",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1sdG7Qi6Vt",
    "firstSeen": "2026-12-02T09:19:24.008Z"
   },
   {
@@ -36007,7 +36603,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4J4EMtOv5i",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4uPe6w1CSo",
    "firstSeen": "2026-12-02T09:19:24.008Z"
   },
   {
@@ -39034,7 +39630,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1eBjSbXlru",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3niJymicj1",
    "firstSeen": "2026-12-02T09:19:24.008Z"
   },
   {
@@ -39541,7 +40137,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6b362Aw47d",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=77oYDRuKms",
    "firstSeen": "2026-12-01T09:19:15.070Z"
   },
   {
@@ -39655,7 +40251,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3wAQZ2v6dv",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1MZXC2m0ck",
    "firstSeen": "2026-12-01T09:19:15.070Z"
   },
   {
@@ -42112,7 +42708,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1ilh1Rvn9j",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2h0uZKlwO4",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -42155,7 +42751,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=13Xxh3tlkA",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6XAmRp7T0O",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -42272,7 +42868,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=187vFpYnA7",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=53ZZESDp2C",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -42356,7 +42952,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3LWk4tUJ6x",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1R9Uko9XUl",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -42454,7 +43050,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=yy08ImRVF",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=v5lpQaKBE",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -44288,7 +44884,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=776jg5d00G",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5LtPTXaMNc",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -46681,7 +47277,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4bO9tQJFdm",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4yzgx9zQ9z",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -46755,7 +47351,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4NeBve6hUF",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5LtPTWwrZo",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -48330,7 +48926,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2EpKfPUH1W",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=33ud5l2SN7",
    "firstSeen": "2026-11-30T21:23:56.208Z"
   },
   {
@@ -54330,52 +54926,6 @@
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
-   "id": "gp-1rv1069",
-   "dk": "1rv1069",
-   "source": "godpeople",
-   "title": "아동부 사역자를 모십니다.",
-   "church": "장자교회",
-   "region": "경기",
-   "area": "경기 구리시",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육목사",
-    "교육전도사"
-   ],
-   "pay": {
-    "min": 120,
-    "max": 130,
-    "label": "월 120~130만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "경기 구리시 장자대로86번길 38",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-11-26",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2JPY4VdzN1",
-   "firstSeen": "2026-12-14T21:24:01.920Z"
-  },
-  {
    "id": "gp-cuu2kv",
    "dk": "cuu2kv",
    "source": "godpeople",
@@ -54462,7 +55012,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2X9GBwCWLy",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4FC043Q5mr",
    "firstSeen": "2026-11-30T21:23:56.209Z"
   },
   {
@@ -55706,7 +56256,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3Gwrna3mPQ",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=33uiNAZbHv",
    "firstSeen": "2026-11-26T03:19:09.794Z"
   },
   {
@@ -55821,7 +56371,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=215Rz36KzT",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5nNAq8ToJm",
    "firstSeen": "2026-11-26T03:19:09.794Z"
   },
   {
@@ -55850,7 +56400,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4WoCKdwHCD",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2Oh4KFfHHE",
    "firstSeen": "2026-11-26T03:19:09.794Z"
   },
   {
@@ -55879,7 +56429,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=40kTPIvgte",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1o3IYh5aNo",
    "firstSeen": "2026-11-26T03:19:09.793Z"
   },
   {
@@ -55908,7 +56458,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2u2yiGG0XP",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5wX5xfBEsW",
    "firstSeen": "2026-11-26T03:19:09.793Z"
   },
   {
@@ -57661,7 +58211,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6Rt5d8Ufjr",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=38UfvucTNS",
    "firstSeen": "2026-11-26T03:19:09.794Z"
   },
   {
@@ -60023,7 +60573,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=215RytcU0Z",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6bkk0R6ARd",
    "firstSeen": "2026-11-25T03:19:43.990Z"
   },
   {
@@ -61579,47 +62129,6 @@
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
-   "id": "gp-s68ta6",
-   "dk": "s68ta6",
-   "source": "godpeople",
-   "title": "교육전도사님을 모십니다.",
-   "church": "동심교회",
-   "region": "인천",
-   "area": "인천 연수구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육전도사",
-    "유초등부"
-   ],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": "인천 연수구 먼우금로 126",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서"
-    ],
-    "maxAge": 35
-   },
-   "denomination": null,
-   "date": "2026-11-24",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2ydHOtPFA8",
-   "firstSeen": "2026-12-14T21:24:01.920Z"
-  },
-  {
    "id": "ke-q9p053",
    "dk": "q9p053",
    "source": "kehc",
@@ -62316,7 +62825,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5LBlV8X4J2",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=41SCfCMYiY",
    "firstSeen": "2026-11-24T09:19:26.606Z"
   },
   {
@@ -62365,7 +62874,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6omyiQpiYe",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5nNG7ZFCiQ",
    "firstSeen": "2026-11-24T09:19:26.606Z"
   },
   {
@@ -63926,7 +64435,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6b3629e3Ux",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1aJV9nCEk1",
    "firstSeen": "2026-11-24T03:19:15.270Z"
   },
   {
@@ -63976,7 +64485,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4SE9UOLzo0",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4gflQajlkd",
    "firstSeen": "2026-11-24T03:19:15.270Z"
   },
   {
@@ -64023,7 +64532,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4NeHD9HoJ1",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4XVvaa1xE9",
    "firstSeen": "2026-11-24T03:19:15.270Z"
   },
   {
@@ -66380,7 +66889,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1eBeBCZ1CU",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7COQUjQzLB",
    "firstSeen": "2026-11-23T09:19:21.086Z"
   },
   {
@@ -68125,7 +68634,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5C1qNY1Nao",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5LtUkylGB2",
    "firstSeen": "2026-11-23T03:19:18.259Z"
   },
   {
@@ -69168,7 +69677,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2AFSO2hhtl",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1DPhLwlTAW",
    "firstSeen": "2026-11-22T03:19:09.953Z"
   },
   {
@@ -69848,7 +70357,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=13Xxh79F9u",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3sICGD88Ho",
    "firstSeen": "2026-11-21T09:19:19.967Z"
   },
   {
@@ -70334,7 +70843,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3wAVqU6LL7",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2qApgqrY6A",
    "firstSeen": "2026-11-21T03:19:19.577Z"
   },
   {
@@ -74474,32 +74983,6 @@
    "firstSeen": "2026-10-13T05:58:35.920Z"
   },
   {
-   "id": "hi-1hsi0pp",
-   "dk": "1hsi0pp",
-   "source": "hanil",
-   "title": "전주신일교회에서 교육전도사님(유년부, 소년부)을 청빙합니다",
-   "church": "전주신일교회",
-   "region": "전북",
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "addr": null,
-   "info": null,
-   "denomination": null,
-   "date": "2026-11-20",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105446",
-   "firstSeen": "2026-10-13T03:14:56.486Z"
-  },
-  {
    "id": "bu-1ojbzc8",
    "dk": "1ojbzc8",
    "source": "bu",
@@ -75582,7 +76065,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2X9GBoy3MI",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6Er1U8hU40",
    "firstSeen": "2026-11-19T09:19:28.447Z"
   },
   {
@@ -75628,7 +76111,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7BgmWIGLib",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Ac7mgFDCC",
    "firstSeen": "2026-11-19T09:19:28.447Z"
   },
   {
@@ -76700,7 +77183,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2SZDLe6v9N",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=lvqhriEYY",
    "firstSeen": "2026-11-19T03:19:25.800Z"
   },
   {
@@ -76749,7 +77232,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5mfRa9Kp0Y",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6pUcgnp9l6",
    "firstSeen": "2026-11-19T03:19:25.800Z"
   },
   {
@@ -79780,7 +80263,7 @@
    "deadline": "2026-12-18",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=37mrOYmy86",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2Ax6MSqUuT",
    "firstSeen": "2026-11-18T03:19:40.429Z"
   },
   {
@@ -80311,7 +80794,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4NeBvcdvuZ",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2Ax6MSjAxJ",
    "firstSeen": "2026-11-17T21:24:16.691Z"
   },
   {
@@ -80342,7 +80825,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2EpPwneI0g",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1o3Nq5Dtiy",
    "firstSeen": "2026-11-17T21:24:16.691Z"
   },
   {
@@ -81798,34 +82281,6 @@
    "truncated": false,
    "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1127767",
    "firstSeen": "2026-10-07T06:34:51.990Z"
-  },
-  {
-   "id": "gp-dbgt9b",
-   "dk": "dbgt9b",
-   "source": "godpeople",
-   "title": "교육전도사 청빙",
-   "church": "가능중앙교회",
-   "region": "경기",
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육전도사"
-   ],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "addr": null,
-   "info": null,
-   "denomination": null,
-   "date": "2026-11-17",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4fyNIY83Hx",
-   "firstSeen": "2026-12-14T21:24:01.920Z"
   },
   {
    "id": "mw-aiq46a",
@@ -83707,7 +84162,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2NzL4KubEu",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1MZXC0agqc",
    "firstSeen": "2026-11-17T09:19:20.708Z"
   },
   {
@@ -85363,7 +85818,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1QRlUkDHqt",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=41S7NXG7H4",
    "firstSeen": "2026-11-17T03:19:25.026Z"
   },
   {
@@ -88268,7 +88723,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4p7xIEDZvV",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1etNR4uZWw",
    "firstSeen": "2026-11-16T09:24:26.757Z"
   },
   {
@@ -88312,7 +88767,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=776jg3EvpI",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2zKfWuXLuG",
    "firstSeen": "2026-11-16T09:24:26.757Z"
   },
   {
@@ -92332,7 +92787,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1V1oL6eYMG",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6178nsTyir",
    "firstSeen": "2026-11-16T03:19:23.708Z"
   },
   {
@@ -97950,7 +98405,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6NJDLjrGFC",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Ac7mZwWie",
    "firstSeen": "2026-11-12T13:08:32.453Z"
   },
   {
@@ -111697,7 +112152,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6tMqzjCr2t",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4OLvBUhhVf",
    "firstSeen": "2026-11-09T09:19:33.094Z"
   },
   {
@@ -111727,7 +112182,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4thuqymbVC",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1jTKzpTNiz",
    "firstSeen": "2026-11-09T09:19:33.094Z"
   },
   {
@@ -112897,7 +113352,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6b30keZKi1",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2Ax6MRHqf7",
    "firstSeen": "2026-11-08T21:19:17.041Z"
   },
   {
@@ -113942,7 +114397,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6E9IEH0yVM",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5HJXCB4dqN",
    "firstSeen": "2026-11-08T09:19:28.023Z"
   },
   {
@@ -114301,7 +114756,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=52rpySM2Se",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=77oSvrsNcw",
    "firstSeen": "2026-11-08T03:19:29.618Z"
   },
   {
@@ -115829,7 +116284,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2AFN6Uo0tV",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2XquAETj8U",
    "firstSeen": "2026-11-07T03:19:28.956Z"
   },
   {
@@ -116084,7 +116539,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1LrtDYGiWy",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2zKkoLvFFE",
    "firstSeen": "2026-11-06T21:19:20.165Z"
   },
   {
@@ -117610,7 +118065,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6IjFn8JFhB",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2uknFg3nn5",
    "firstSeen": "2026-11-06T09:19:20.717Z"
   },
   {
@@ -119523,7 +119978,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6b3624oAAT",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2las80gMBF",
    "firstSeen": "2026-11-05T21:19:23.714Z"
   },
   {
@@ -121595,7 +122050,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=25fUpETLtE",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6Er1UA53LQ",
    "firstSeen": "2026-11-05T09:19:27.676Z"
   },
   {
@@ -123204,7 +123659,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3raT0D8H5Y",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2las82dJa9",
    "firstSeen": "2026-11-05T03:19:24.955Z"
   },
   {
@@ -126169,7 +126624,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=yy08LPwjJ",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7LYLcKOOLH",
    "firstSeen": "2026-11-04T09:19:26.869Z"
   },
   {
@@ -128382,7 +128837,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=33Cz7Da1QL",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Svy1iI3ea",
    "firstSeen": "2026-11-04T03:19:21.305Z"
   },
   {
@@ -129169,7 +129624,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3LWpMHZtLF",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6178nqGZTJ",
    "firstSeen": "2026-11-03T21:19:32.349Z"
   },
   {
@@ -131626,7 +132081,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2ycwGywnAS",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6AGydvA2lz",
    "firstSeen": "2026-11-03T09:19:27.018Z"
   },
   {
@@ -132437,32 +132892,6 @@
    "firstSeen": "2026-11-03T09:19:27.018Z"
   },
   {
-   "id": "hi-6zwbb9",
-   "dk": "6zwbb9",
-   "source": "hanil",
-   "title": "해평교회(자립대상) 담임목사님을 청빙합니다.",
-   "church": "해평교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "담임목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "addr": null,
-   "info": null,
-   "denomination": null,
-   "date": "2026-11-03",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105246",
-   "firstSeen": "2026-11-03T09:19:27.018Z"
-  },
-  {
    "id": "hi-10zok0x",
    "dk": "10zok0x",
    "source": "hanil",
@@ -132591,39 +133020,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105235",
-   "firstSeen": "2026-11-03T09:19:27.018Z"
-  },
-  {
-   "id": "bp-6zwbb9",
-   "dk": "6zwbb9",
-   "source": "bpu",
-   "title": "해평교회(자립대상) 담임목사님을 청빙합니다.",
-   "church": "해평교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "담임목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ],
-    "maxAge": 62
-   },
-   "denomination": null,
-   "date": "2026-11-03",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102136&BoardMstNo=6",
    "firstSeen": "2026-11-03T09:19:27.018Z"
   },
   {
@@ -132790,39 +133186,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50936&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
-   "firstSeen": "2026-11-03T09:19:27.018Z"
-  },
-  {
-   "id": "sj-6zwbb9",
-   "dk": "6zwbb9",
-   "source": "sjs",
-   "title": "해평교회(자립대상) 담임목사님을 청빙합니다.",
-   "church": "해평교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "담임목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ],
-    "maxAge": 62
-   },
-   "denomination": null,
-   "date": "2026-11-03",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50934&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
    "firstSeen": "2026-11-03T09:19:27.018Z"
   },
   {
@@ -133102,39 +133465,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=5774&page=5",
-   "firstSeen": "2026-11-03T09:19:27.018Z"
-  },
-  {
-   "id": "pk-6zwbb9",
-   "dk": "6zwbb9",
-   "source": "pck",
-   "title": "해평교회(자립대상) 담임목사님을 청빙합니다.",
-   "church": "해평교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "담임목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ],
-    "maxAge": 62
-   },
-   "denomination": null,
-   "date": "2026-11-03",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=5772&page=5",
    "firstSeen": "2026-11-03T09:19:27.018Z"
   },
   {
@@ -134101,7 +134431,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4p82ZibyNN",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4pplpc3iPZ",
    "firstSeen": "2026-11-03T03:19:20.387Z"
   },
   {
@@ -142696,7 +143026,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5dVWSgqFLA",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Ac2VDNfL6",
    "firstSeen": "2026-10-30T21:19:26.711Z"
   },
   {
@@ -142735,7 +143065,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5mfRaB6Yha",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3METKiFF6r",
    "firstSeen": "2026-10-30T21:19:26.711Z"
   },
   {
@@ -145034,7 +145364,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2SZDLi8PuH",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2ukhyDSci7",
    "firstSeen": "2026-10-30T03:19:19.265Z"
   },
   {
@@ -149679,7 +150009,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7KqcMNeUIJ",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6AH3vRVTXb",
    "firstSeen": "2026-10-28T21:19:20.720Z"
   },
   {
@@ -152190,7 +152520,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3dqaJsva7h",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6gKhZHqSfC",
    "firstSeen": "2026-10-28T09:19:30.070Z"
   },
   {
@@ -152272,7 +152602,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1wVZhfq3fa",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2FX9Cds5aE",
    "firstSeen": "2026-10-28T09:19:30.070Z"
   },
   {
@@ -160569,7 +160899,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6E9IEEox4m",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4pplpX0V8P",
    "firstSeen": "2026-10-26T03:19:32.053Z"
   },
   {
@@ -164411,7 +164741,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3iQdA6eEhm",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5rxDgHowUz",
    "firstSeen": "2026-10-24T03:19:26.092Z"
   },
   {
@@ -167774,7 +168104,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3iQdA7lTOY",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Svy1hflxE",
    "firstSeen": "2026-10-23T03:19:28.700Z"
   },
   {
@@ -179205,7 +179535,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7BghEtjg1V",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2TGwbbs8HB",
    "firstSeen": "2026-10-20T09:19:24.099Z"
   },
   {
@@ -188267,7 +188597,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4SE9UJE97U",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3VOOSDHcuN",
    "firstSeen": "2026-10-17T09:19:22.443Z"
   },
   {
@@ -192937,7 +193267,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6fcyJULqqA",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7LYLcIbpwh",
    "firstSeen": "2026-10-15T21:19:41.632Z"
   },
   {
@@ -195315,7 +195645,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1ZbgcIyMVp",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1jTKzji9rr",
    "firstSeen": "2026-10-15T03:19:26.862Z"
   },
   {
@@ -195700,7 +196030,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4J4JeEHfv0",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4FC5LM5Y6L",
    "firstSeen": "2026-10-14T21:19:31.834Z"
   },
   {
@@ -199861,7 +200191,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4J4EMsN9je",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5eDFibRO92",
    "firstSeen": "2026-10-13T21:19:27.748Z"
   },
   {
@@ -206192,7 +206522,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1ilbjrKIfL",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4SvskBf0FQ",
    "firstSeen": "2026-10-12T06:07:59.970Z"
   },
   {
@@ -206481,7 +206811,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2pT6QqWpgs",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3Heb3LqkZQ",
    "firstSeen": "2026-10-12T05:26:53.699Z"
   },
   {
@@ -209291,7 +209621,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1LrtDTpFow",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Jm2u7663C",
    "firstSeen": "2026-10-12T05:26:53.698Z"
   },
   {
@@ -209361,7 +209691,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=13Y2yW9amo",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=v5r6sJ7Vo",
    "firstSeen": "2026-10-12T05:26:53.698Z"
   },
   {
@@ -209571,7 +209901,7 @@
    "deadline": "2026-12-18",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6xwtq267y2",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=53ZeVwlKHo",
    "firstSeen": "2026-10-12T05:26:53.698Z"
   },
   {
@@ -218080,7 +218410,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3wAQZ157Ij",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5eDFiaNifm",
    "firstSeen": "2026-10-07T07:28:05.757Z"
   },
   {
@@ -218519,7 +218849,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5dVbkBUjGa",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4Jm2uFKJ8o",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -218561,7 +218891,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2ycwGxDSp6",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3HeVlvFF1Y",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -218635,7 +218965,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1ilh1KeFbX",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2K71TuWmQ3",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -218723,7 +219053,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4p7xIDsGz7",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1o3IYbr8hE",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -218767,7 +219097,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=37mrOY4flu",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5rx8OsPfE3",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -218796,7 +219126,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6WT3BychVU",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5ZdI9sgGt9",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -218866,7 +219196,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4NeHD9XfDL",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3ZyRIaszOS",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -218915,7 +219245,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6RtAuUnN8p",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6SauAOFIoz",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -218946,7 +219276,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1880XKzlR5",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5LtUl2FKH6",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -219153,7 +219483,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6RtAuXYCOt",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1Hzeudo6Bh",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -219284,7 +219614,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1HHqNFOFl7",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5eDFiTvpwO",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -219993,7 +220323,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2bjDkbd4aN",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3wsF6KhKlR",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -220897,7 +221227,7 @@
    "deadline": "채용시까지",
    "closed": false,
    "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1ilh1QLsN1",
+   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5QTSJk4zyr",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   },
   {
@@ -228863,300 +229193,6 @@
    "truncated": false,
    "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=5&brdIdx=20774",
    "firstSeen": "2026-10-07T06:34:51.990Z"
-  },
-  {
-   "id": "pr-tj1tk5",
-   "dk": "tj1tk5",
-   "source": "prok",
-   "title": "남원살림교회가 담임목사님을 청빙합니다.",
-   "church": "남원살림교회",
-   "region": "전북",
-   "area": null,
-   "positions": [
-    "담임목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.prok.org/Board/Detail/176244/556550",
-   "firstSeen": "2026-10-07T07:28:05.758Z",
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "심방전도사"
-   ],
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "cs-1cmmu8k",
-   "dk": "1cmmu8k",
-   "source": "chongshin",
-   "title": "번성교회에서 파트 사역자를 초빙합니다.",
-   "church": "번성교회",
-   "region": "경기",
-   "area": "경기 성남시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121689",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-a9jyhc",
-   "source": "chongshin",
-   "title": "동역자 초빙(대전평안교회)",
-   "church": "대전평안교회",
-   "region": "대전",
-   "area": "대전 서구",
-   "positions": [
-    "교역자(직책 미상)"
-   ],
-   "denomination": "대한예수교장로회(합동)",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121675",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "dk": "a9jyhc",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-1ojx352",
-   "dk": "1ojx352",
-   "source": "chongshin",
-   "title": "권선제일교회에서 영유아부 사역자를 모십니다",
-   "church": "권선제일교회",
-   "region": "경기",
-   "area": "경기 수원시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121658",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-1nt5xk8",
-   "dk": "1nt5xk8",
-   "source": "chongshin",
-   "title": "[베들레헴교회] 교구목사, 교구여전도사, 교육전도사 청빙 공고",
-   "church": "베들레헴교회",
-   "region": "경기",
-   "area": "경기 화성시",
-   "positions": [
-    "파트 교육전도사",
-    "전임 부목사",
-    "심방전도사"
-   ],
-   "denomination": "대한예수교 장로회 합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121654",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-bkayn2",
-   "dk": "bkayn2",
-   "source": "chongshin",
-   "title": "[경남 사천] 전임 부목사님 청빙합니다",
-   "church": "사천교회",
-   "region": "경남",
-   "area": "경남 사천시",
-   "positions": [
-    "전임 부목사"
-   ],
-   "denomination": "예장 합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121653",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-8c3z33",
-   "dk": "8c3z33",
-   "source": "chongshin",
-   "title": "섬김의교회에서 정중히 교역자분들을 모십니다",
-   "church": "섬김의교회",
-   "region": "인천",
-   "area": "인천 계양구",
-   "positions": [
-    "교역자(직책 미상)"
-   ],
-   "denomination": "대한예수교장로회 합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121652",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-1guxxrn",
-   "dk": "1guxxrn",
-   "source": "chongshin",
-   "title": "빛소금광염교회에서 파트사역자 또는 간사님을 모습니다",
-   "church": "빛소금광염교회",
-   "region": "서울",
-   "area": "서울 노원구",
-   "positions": [
-    "파트 교육전도사",
-    "기타 간사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121648",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-1glfq5t",
-   "dk": "1glfq5t",
-   "source": "chongshin",
-   "title": "[구리중앙교회] 전임부목사 1명, 중고등부 교육(준전임) 전(강)도사 1명 청빙 공고",
-   "church": "구리중앙교회",
-   "region": "경기",
-   "area": "경기 구리시",
-   "positions": [
-    "준전임 전도사",
-    "전임 부목사"
-   ],
-   "denomination": "예장 합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121645",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-1xses3y",
-   "source": "chongshin",
-   "title": "안산사랑샘교회에서 동역자(전임 또는 파트)를 모십니다",
-   "church": "사랑샘교회",
-   "region": "경기",
-   "area": "경기 안산시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121643",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "dk": "1xses3y",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-1p5wu5m",
-   "source": "chongshin",
-   "title": "부산사랑의교회 전임교역자(남성, 여성) 청빙",
-   "church": "부산사랑의교회",
-   "region": "부산",
-   "area": "부산 사하구",
-   "positions": [
-    "전임 전도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121641",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "dk": "1p5wu5m",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-5xdn2x",
-   "source": "chongshin",
-   "title": "구미옥계교회에서 전임 사역자를 모십니다.",
-   "church": "구미옥계교회",
-   "region": "경북",
-   "area": "경북 구미시",
-   "positions": [
-    "전임 전도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121638",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "dk": "5xdn2x",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
-  },
-  {
-   "id": "cs-v45yl9",
-   "source": "chongshin",
-   "title": "진흥교회에서 전임사역자를 모십니다",
-   "church": "진흥교회",
-   "region": "경기",
-   "area": "경기 수원시",
-   "positions": [
-    "전임 전도사"
-   ],
-   "denomination": "예장합동",
-   "date": "2026-10-05",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1121637",
-   "firstSeen": "2026-10-07T06:34:51.990Z",
-   "dk": "v45yl9",
-   "pay": null,
-   "payChecked": true,
-   "posHint": []
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T04:18:06.071Z",
+ "updatedAt": "2026-12-16T23:44:08.660Z",
  "sources": [
   {
    "id": "kwangshin",
@@ -9,9 +9,56 @@
    "status": "ok",
    "count": 10,
    "note": "맥에서 보충 수집"
+  },
+  {
+   "id": "acts",
+   "name": "아신대",
+   "group": "신학교",
+   "home": "https://www.acts.ac.kr/modules/board/bd_list.asp?id=acts_csrd_guide&ca_no=1&left=unilife3_12",
+   "status": "ok",
+   "count": 10,
+   "note": "맥에서 보충 수집"
   }
  ],
  "items": [
+  {
+   "id": "ks-169h58v",
+   "dk": "169h58v",
+   "source": "kwangshin",
+   "title": "남평교회에서 함께 사역할 귀한 동역자를 모십니다.",
+   "church": "남평교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "교역자(직책 미상)"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "준전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-16",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43363"
+  },
   {
    "id": "ks-17i3rri",
    "dk": "17i3rri",
@@ -52,10 +99,6 @@
    "tags": [],
    "pay": null,
    "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
    "addr": null,
    "info": {
     "perks": [
@@ -86,12 +129,6 @@
     "note": "내규·협의"
    },
    "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "전임 부목사"
-   ],
    "addr": null,
    "info": {
     "docs": [
@@ -205,12 +242,6 @@
    "tags": [],
    "pay": null,
    "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "전임 전도사",
-    "전임 부목사",
-    "강도사"
-   ],
    "addr": null,
    "info": {
     "docs": [
@@ -279,8 +310,28 @@
    ],
    "dept": null,
    "tags": [],
-   "pay": null,
-   "payChecked": false,
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택 보조",
+     "식대",
+     "교통비"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ]
+   },
    "denomination": null,
    "date": "2026-12-16",
    "deadline": null,
@@ -308,11 +359,6 @@
     "roles": []
    },
    "payChecked": true,
-   "posHint": [
-    "파트 목사",
-    "전임 부목사",
-    "강도사"
-   ],
    "addr": null,
    "info": {
     "perks": [
@@ -334,12 +380,228 @@
    "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43348"
   },
   {
-   "id": "ks-pja13s",
-   "dk": "pja13s",
-   "source": "kwangshin",
-   "title": "광주서현교회 구인 공고",
-   "church": "광주서현교회",
-   "region": "광주",
+   "id": "ac-gg2fo",
+   "dk": "gg2fo",
+   "source": "acts",
+   "title": "미금중앙교회 청빙 공고",
+   "church": "미금중앙교회",
+   "region": null,
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-16",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2549&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-1eehazy",
+   "dk": "1eehazy",
+   "source": "acts",
+   "title": "창원중앙교회 청빙 공고",
+   "church": "창원중앙교회",
+   "region": "경남",
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 120,
+    "max": 120,
+    "label": "월 120만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": {
+    "perks": [
+     "교통비"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2548&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-1vfwioz",
+   "dk": "1vfwioz",
+   "source": "acts",
+   "title": "예수로교회(남양주) 청빙 공고",
+   "church": "예수로교회",
+   "region": "경기",
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "준전임 전도사",
+    "전임 부목사",
+    "강도사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "설교(영상·원고)"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-15",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2547&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-5nyse4",
+   "dk": "5nyse4",
+   "source": "acts",
+   "title": "새금성교회 청빙 공고",
+   "church": "새금성교회",
+   "region": null,
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 140,
+    "max": 140,
+    "label": "월 140만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-14",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2546&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-1afz3d9",
+   "dk": "1afz3d9",
+   "source": "acts",
+   "title": "한국누가회CMF 청빙 공고",
+   "church": null,
+   "region": null,
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": {
+    "work": [
+     "토·주일"
+    ],
+    "perks": [
+     "사택",
+     "4대보험",
+     "퇴직금",
+     "교통비"
+    ],
+    "docs": [
+     "이력서",
+     "추천서",
+     "신앙고백·간증"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-14",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2545&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-1fbk282",
+   "dk": "1fbk282",
+   "source": "acts",
+   "title": "동고교회 청빙 공고",
+   "church": "동고교회",
+   "region": null,
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-14",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2544&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-96i1p8",
+   "dk": "96i1p8",
+   "source": "acts",
+   "title": "혜천교회 청빙 공고",
+   "church": "혜천교회",
+   "region": null,
    "area": null,
    "positions": [],
    "dept": null,
@@ -352,18 +614,52 @@
    },
    "payChecked": true,
    "posHint": [
-    "파트 교육전도사",
-    "강도사"
+    "전임 부목사"
    ],
    "addr": null,
    "info": {
     "perks": [
-     "사택"
+     "사택",
+     "퇴직금"
     ],
     "docs": [
      "이력서",
      "자기소개서",
-     "설교(영상·원고)"
+     "졸업·재학증명서",
+     "신앙고백·간증",
+     "가족관계증명서"
+    ],
+    "maxAge": 49
+   },
+   "denomination": null,
+   "date": "2026-12-10",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2543&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-1bsbo5o",
+   "dk": "1bsbo5o",
+   "source": "acts",
+   "title": "서울대치순복음교회 청빙 공고",
+   "church": "서울대치순복음교회",
+   "region": "서울",
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "신앙고백·간증"
     ]
    },
    "denomination": null,
@@ -371,7 +667,98 @@
    "deadline": null,
    "closed": false,
    "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43343"
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2542&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-16jwlw",
+   "dk": "16jwlw",
+   "source": "acts",
+   "title": "다산로교회 청빙 공고",
+   "church": "다산로교회",
+   "region": null,
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 90,
+    "max": 150,
+    "label": "월 90~150만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "가족관계증명서"
+    ],
+    "maxAge": 44
+   },
+   "denomination": null,
+   "date": "2026-12-10",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2541&id=acts_csrd_guide&ca_no=1"
+  },
+  {
+   "id": "ac-1nr9jx8",
+   "dk": "1nr9jx8",
+   "source": "acts",
+   "title": "예수가온교회 청빙 공고",
+   "church": "예수가온교회",
+   "region": null,
+   "area": null,
+   "positions": [],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 130,
+    "max": 350,
+    "label": "월 130~350만원",
+    "roles": [
+     {
+      "role": "전임",
+      "v": 350
+     },
+     {
+      "role": "준전임",
+      "v": 240
+     },
+     {
+      "role": "파트",
+      "v": 130
+     }
+    ]
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "식대"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)",
+     "목회·사역계획서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-09",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2540&id=acts_csrd_guide&ca_no=1"
   }
  ]
 }

@@ -42,7 +42,7 @@ description: 동역 사이트의 청빙 공고 수집기(scraper/)를 고치거�
 1. robots.txt(`https://호스트/robots.txt`)의 `User-agent: *` 규칙과 게시판 경로를 확인하고, 이용약관에 수집 금지 조항이 있는지 본다.
 2. 서버 HTML 게시판은 `seminaries.mjs`/`denominations.mjs`에 `board({...})` 항목 하나를 추가한다(그누보드·K2Web·XE·Dimode 예시가 있음). JSON API는 `chongshin.mjs`·한일장신대 항목, RSS는 `readRss`(denominations.mjs), EUC-KR은 `encoding: 'euc-kr'`.
    - `UNABLE_TO_VERIFY_LEAF_SIGNATURE` 오류면 서버가 중간 인증서를 빠뜨린 것이다. `openssl s_client -showcerts`로 발급자를 확인하고, 발급 CA의 공식 주소에서 중간 인증서를 받아 검증(`openssl verify`)한 뒤 `certs/extra-ca.pem`에 덧붙인다. 검증 끄기(`rejectUnauthorized:false`)는 쓰지 않는다.
-   - 그 출처가 서울 중계(`viaKR`)도 쓰면 `kr-relay/index.ts`의 `EXTRA_CA`에도 같은 인증서를 넣고 그 호스트에 `extraCa: true`를 달아 재배포한다. 대신대 인증서(RapidSSL TLS RSA CA G1)는 2027-11-02 만료 — 두 곳을 함께 교체한다.
+   - 그 출처가 서울 중계(`viaKR`)도 쓰면 `kr-relay/index.ts`의 `EXTRA_CA`에도 같은 인증서를 넣고 그 호스트에 `extraCa: true`를 달아 재배포한다. 대신대 인증서(12/17부터 RapidSSL G5 TLS RSA4096 SHA384 2022 CA1)는 2032-06-01 만료 — 두 곳을 함께 교체한다. 서울 중계 오류 「invalid peer certificate: UnknownIssuer」도 같은 원인이다.
 3. `fetch-jobs.mjs`의 `SOURCES`에 넣고, 표본과 점검(`test-parsers.mjs`)을 추가한다.
 4. 링크만 걸 곳(수집 금지·로그인)은 `scraper/link-only.json`에 넣는다. 사이트의 「다른 청빙 게시판」 목록에 표시된다.
 5. `docs/운영가이드.md` 6-1 출처 현황표와 사이트 이용 안내(`#pg-guide`) 표를 함께 고친다.

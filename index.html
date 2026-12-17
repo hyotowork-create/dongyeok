@@ -1879,7 +1879,7 @@ function churchRow(s) {
 }
 // 교회 평가 화면: 검색하지 않아도 최근 평가와 평가된 교회 전체를 볼 수 있게(10/21 이용자 요청)
 let CHURCH_SHOW = 20;
-const churchArea = s => regionKey(s.region) || String(s.region || '').trim().split(/\s+/)[0] || '';   // 경기도·서울시·인천광역시 등을 한 이름으로(12/14)
+const churchArea = s => regionKey(s.region);   // 경기도·서울시·인천광역시 등을 한 이름으로(12/14). 시·도가 아닌 첫 낱말(예: 강남)은 지역 거르기 항목으로 만들지 않음(12/17)
 function renderChurchAll() {
   const st = STATS || [], area = $('#church-area').value, sort = $('#church-sort').value;
   const by = { recent: (a, b) => String(b.last_at).localeCompare(String(a.last_at)), many: (a, b) => b.n - a.n || String(b.last_at).localeCompare(String(a.last_at)), score: (a, b) => b.overall - a.overall || b.n - a.n, name: (a, b) => a.church_name.localeCompare(b.church_name, 'ko') }[sort];

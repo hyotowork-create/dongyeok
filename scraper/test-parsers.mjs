@@ -3,7 +3,7 @@
 // 사이트 구조가 바뀌어 수집이 0건이 되면, 표본을 새로 저장하고 이 점검부터 맞춘다.
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, robotsDelayMs, normRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, runSummary } from './lib.mjs';
+import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, robotsDelayMs, normRegion, overseasTitle, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, runSummary } from './lib.mjs';
 import chongshin from './sources/chongshin.mjs';
 import mtu from './sources/mtu.mjs';
 import godpeople from './sources/godpeople.mjs';
@@ -46,6 +46,10 @@ await t('지역 정규화', () => {
   assert.equal(normRegion('서울남/강남'), '서울');
   assert.equal(normRegion('남양주 주평강교회에서'), '경기');
   assert.equal(normRegion('초교파'), null);
+  for (const x of ['해외남미파라과이) 남, 여 교역자를 청빙합니다.', '[해외] 칠레소망교회 사역자를 모십니다.', '[인도네시아 반둥한인반석교회] 사역자(파트) 청빙 공고', '미국라스베가스 안디옥교회에서 담임목사님을 청빙합니다', '캐나다 캘거리 벧엘장로교회 2027년 동역자 청빙'])
+    assert.equal(overseasTitle(x), true, x);
+  for (const x of ['[경기도 부천시] 부천열방교회', '남양주 주평강교회에서', '해외선교부 담당 전도사 모집'.replace('해외선교부', '선교부')])
+    assert.equal(overseasTitle(x), false, x);
   assert.equal(areaOf('경기 성남시 분당구 금곡동'), '경기 성남시');
 });
 await t('교회명·직책·제목', () => {
@@ -144,9 +148,9 @@ await t('사례비 읽기 — 수당 제외·연봉 환산·전화번호 무시'
   assert.equal(parseSalary('제출서류 2부, 모집 3명, 2027년'), null);
 });
 await t('청빙 아닌 글 거르기', () => {
-  for (const x of ['죽고싶은 심정으로 마지막 도움청합니다..제발도와주세요', '노숙중인데 제발 도와주세요', '[WILSHIRE JAY PARK 종합보험] 메디케어 보험', '서초이혼전문변호사 선택의 중요성', '3040 이렇게 목회하라! 세미나 안내_10월 16일(금) 오후 2시', '갓피플 테스트', 'TEST3', '테스트삭제예정', '사회복지사 모집 30대 에서 50대 여성 환영', '제발 도와주실분 계실까요....', '희년교회 부교역자 청빙이 완료되었습니다.', '(청빙완료) 정동교회 부교역자 청빙이 완료되었습니다.', "[M&B] 사역자 청빙 플랫폼 '청빙' 서비스 안내", '제4기 성경필사 장학생 모집 - 남가주지역', '해외 파송 선교, 사역자를 위한 제 4기 영어 설교 훈련학교', "장충렬 목사 초청 ‘5배가 전도 세미나’", '[청빙완료] 전주강림교회 유치부 파트 교역자님(교육전도사, 교육목사)을 모십니다.', '서대문 러쉬 텔그 xxxs550 구입 은평 텔 좀비담배 넴뷰탈 텔레그램 텔레 신용딜러 러쉬파퍼', '은평 러쉬파퍼 텔레 xxxs550 구매 노원 텔레그램 좀비담배 우주오일 텔그 텔 제휴딜러 좀비담배 넴뷰탈', '[민잡] 흩어진 청빙 공고를 한곳에 모았습니다', '[민잡] 여러 게시판의 청빙 공고를 한곳에 모아 두었습니다'])
+  for (const x of ['죽고싶은 심정으로 마지막 도움청합니다..제발도와주세요', '노숙중인데 제발 도와주세요', '[WILSHIRE JAY PARK 종합보험] 메디케어 보험', '서초이혼전문변호사 선택의 중요성', '3040 이렇게 목회하라! 세미나 안내_10월 16일(금) 오후 2시', '갓피플 테스트', 'TEST3', '테스트삭제예정', '사회복지사 모집 30대 에서 50대 여성 환영', '제발 도와주실분 계실까요....', '희년교회 부교역자 청빙이 완료되었습니다.', '(청빙완료) 정동교회 부교역자 청빙이 완료되었습니다.', "[M&B] 사역자 청빙 플랫폼 '청빙' 서비스 안내", '제4기 성경필사 장학생 모집 - 남가주지역', '해외 파송 선교, 사역자를 위한 제 4기 영어 설교 훈련학교', "장충렬 목사 초청 ‘5배가 전도 세미나’", '[청빙완료] 전주강림교회 유치부 파트 교역자님(교육전도사, 교육목사)을 모십니다.', '서대문 러쉬 텔그 xxxs550 구입 은평 텔 좀비담배 넴뷰탈 텔레그램 텔레 신용딜러 러쉬파퍼', '은평 러쉬파퍼 텔레 xxxs550 구매 노원 텔레그램 좀비담배 우주오일 텔그 텔 제휴딜러 좀비담배 넴뷰탈', '[민잡] 흩어진 청빙 공고를 한곳에 모았습니다', '[민잡] 여러 게시판의 청빙 공고를 한곳에 모아 두었습니다', '대학원시설관리처 야간경비 계약직 직원 모집 공고', '계약직원(환경미화) 모집 공고'])
     assert.equal(isNotJob(x), true, x);
-  for (const x of ['[경기도 부천시] 부천열방교회', '테스트 기간 후 정식 임용되는 전도사 청빙', '사회복지사 자격 있는 전도사 청빙', '성광교회, 복지목회 사역자 청빙 공고', '부목사 청빙 (4대보험 가입)', 'Kindergarten Pastor (Part-time, Los Angeles)', '찬양사역 및 교육', '영진교회에서 함께 동역할 동역자를 모습니다', '수원제일교회 영어예배부 사역자 청빙공고', '[전북동노회] 전주안디옥교회에서 교육부담당(1명) 목사님을 모십니다 *교구담당청빙은 완료되었습니다', '교회를 함께 도와줄 전도사님을 구합니다', '에덴교회에서 동역자를 모십니다!(준전임 or 파트) *전임청빙완료*'])
+  for (const x of ['[경기도 부천시] 부천열방교회', '테스트 기간 후 정식 임용되는 전도사 청빙', '사회복지사 자격 있는 전도사 청빙', '성광교회, 복지목회 사역자 청빙 공고', '부목사 청빙 (4대보험 가입)', 'Kindergarten Pastor (Part-time, Los Angeles)', '찬양사역 및 교육', '영진교회에서 함께 동역할 동역자를 모습니다', '수원제일교회 영어예배부 사역자 청빙공고', '[전북동노회] 전주안디옥교회에서 교육부담당(1명) 목사님을 모십니다 *교구담당청빙은 완료되었습니다', '교회를 함께 도와줄 전도사님을 구합니다', '에덴교회에서 동역자를 모십니다!(준전임 or 파트) *전임청빙완료*', '사랑의교회 관리집사(경비) 모집'])
     assert.equal(isNotJob(x), false, x);
   for (const x of ['의정부운전연수를 선택한 나의 이유', '[텔로유스] 장수 혁명은 이미 시작되었습니다', '[주성교회] 2026추계 5배가 전도축제'])
     assert.equal(isNotJob(x, 'cdaily'), true, x);

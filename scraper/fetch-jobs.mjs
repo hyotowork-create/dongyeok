@@ -12,7 +12,7 @@ import { spawnSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
-import { Http, KrRelay, BlockedError, RobotsError, isNotJob, CLERGY, classifyPositions, parseSalary, cleanTitle, cleanChurch, extractChurch, churchKey, titleKey, normRegion, areaOf, regionFromTitle, parseAddress, parseInfo, PERK_NAMES, extractPositions, parseDate, kstToday, fnv, dropVanished } from './lib.mjs';
+import { Http, KrRelay, BlockedError, RobotsError, isNotJob, CLERGY, classifyPositions, parseSalary, cleanTitle, cleanChurch, extractChurch, churchKey, titleKey, normRegion, areaOf, regionFromTitle, overseasTitle, parseAddress, parseInfo, PERK_NAMES, extractPositions, parseDate, kstToday, fnv, dropVanished } from './lib.mjs';
 import chongshin from './sources/chongshin.mjs';
 import puts from './sources/puts.mjs';
 import mtu from './sources/mtu.mjs';
@@ -230,6 +230,7 @@ async function main() {
       if (!it.info.perks.length) delete it.info.perks;
       if (!Object.keys(it.info).length) it.info = null;
     }
+    if (overseasTitle(it.title)) { it.region = '해외'; it.area = null; if (it.addr && normRegion(it.addr) !== '해외') it.addr = null; }   // 해외 공고에 적힌 국내 주소(글쓴이 주소)는 버림(12/17)
     if (it.addr) { it.region = it.region || normRegion(it.addr); if (!it.area && /^\S+ \S+[시군구]( |$)/.test(it.addr)) it.area = areaOf(it.addr); }   // 세종(시·군·구 없음)은 시·도까지만
   }
   let links = [];

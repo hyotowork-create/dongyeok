@@ -222,6 +222,8 @@ async function main() {
   const okNow = new Set(statuses.filter(s => s.status === 'ok' && !/맥/.test(s.note || '')).map(s => s.id));
   if (DETAIL_MAX > 0 && !args.dry && !args.offline) await fillPay(http, items, okNow);
   for (const it of items) {   // 분류 규칙이 바뀌면 예전 공고도 다시 분류. 제목으로 모르면 본문 힌트 사용
+    const ct = cleanTitle(it.title);   // 제목 정리 규칙이 바뀌면 예전 공고 제목도 다시 정리(12/21 글쓴이 이름 제거)
+    if (ct && ct !== it.title) { it.title = ct; it.church = it.church || extractChurch(ct); }
     const p = classifyPositions(it.title, it.dept, (it.tags || []).join(' '));
     const hint = (it.posHint || []).filter(x => CLERGY.includes(x));
     it.positions = (!p.length || (p.length === 1 && p[0] === '교역자(직책 미상)')) && hint.length ? hint : p;

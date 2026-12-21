@@ -60,6 +60,11 @@ await t('교회명·직책·제목', () => {
   assert.ok(extractPositions('유치부, 아동2부 교역자 청빙').includes('교육전도사'));
   assert.ok(extractPositions('부목사님 또는 전임전도사님을 청빙합니다').includes('부목사'));
   assert.equal(cleanTitle('(끌어올림) 양문교회 청빙'), '양문교회 청빙');
+  // 제목 끝에 붙어 온 「글쓴이 이름 날짜 …」는 잘라 냄(12/21) — 이름은 가짜
+  assert.equal(cleanTitle('함께 동역할 전임사역자를 모십니다. 글쓴이 홍길동 날짜 2026-12-10…'), '함께 동역할 전임사역자를 모십니다.');
+  assert.equal(cleanTitle('가나교회 부목사 청빙 작성자: 홍길동 작성일 2026.12.10 11:39'), '가나교회 부목사 청빙');
+  assert.equal(cleanTitle('가나교회 부목사 청빙 글쓴이 홍길동…'), '가나교회 부목사 청빙');
+  assert.equal(cleanTitle('글쓴이 교회에서 부목사 청빙합니다'), '글쓴이 교회에서 부목사 청빙합니다');
   assert.equal(titleKey('[끌어올림] 양문교회 청빙'), titleKey('양문교회  청빙'));
   assert.equal(parseDate('15:05', '2026-10-07'), '2026-10-07');
   assert.equal(parseDate('2026.10.05'), '2026-10-05');

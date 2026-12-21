@@ -209,8 +209,10 @@ export function regionFromTitle(title) {
 /** 제목이 해외 교회 공고인지(제목 맨 앞 또는 앞 괄호의 나라·「해외」) — 글쓴이가 국내 주소를 적어도 해외로 봄(12/17 총신대 파라과이 공고가 경기 남양주시로 나옴) */
 export const overseasTitle = title => regionFromTitle(title) === '해외';
 const BUMP = /[\[\(]\s*(끌어\s*올림|끌올|재공고|재게시|수정|up)\s*[\]\)]|끌어\s*올림|끌올|재공고/gi;
+// 제목 끝에 붙어 온 게시판의 「글쓴이 ○○ 날짜 …」(본문 화면 머리글) — 작성자 실명이 드러나므로 잘라 냄(12/21, 예장통합 총회 12/17 공고)
+const WRITER_TAIL = /\s+(?:글쓴이|작성자)\s*[:：]?\s*\S{1,20}(?:\s+(?:날짜|작성일|등록일)(?=\s|[:：]|\d).*)?\s*(?:…|\.\.\.)?$/;
 export function cleanTitle(t) {
-  return String(t || '').replace(/\s+/g, ' ').replace(/^\s*[\[\(]\s*(끌어\s*올림|끌올)\s*[\]\)]\s*/i, '').replace(/^\s*(끌어\s*올림|끌올)\s*/i, '').trim().slice(0, 160);
+  return String(t || '').replace(/\s+/g, ' ').replace(/^\s*[\[\(]\s*(끌어\s*올림|끌올)\s*[\]\)]\s*/i, '').replace(/^\s*(끌어\s*올림|끌올)\s*/i, '').replace(WRITER_TAIL, '').trim().slice(0, 160);
 }
 export function titleKey(t) { return cleanTitle(t).replace(BUMP, '').replace(/[^가-힣a-zA-Z0-9]/g, '').toLowerCase(); }
 const NOT_CHURCH = /^(본|우리|저희|지역|개척|한국|섬기는|건강한|작은|모든|이)교회$/;

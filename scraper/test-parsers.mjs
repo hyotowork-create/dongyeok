@@ -3,7 +3,7 @@
 // 사이트 구조가 바뀌어 수집이 0건이 되면, 표본을 새로 저장하고 이 점검부터 맞춘다.
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, robotsDelayMs, normRegion, overseasTitle, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, runSummary } from './lib.mjs';
+import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, robotsDelayMs, normRegion, overseasTitle, regionFromTitle, settleRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, runSummary } from './lib.mjs';
 import chongshin from './sources/chongshin.mjs';
 import mtu from './sources/mtu.mjs';
 import godpeople from './sources/godpeople.mjs';
@@ -51,6 +51,16 @@ await t('지역 정규화', () => {
   for (const x of ['[경기도 부천시] 부천열방교회', '남양주 주평강교회에서', '해외선교부 담당 전도사 모집'.replace('해외선교부', '선교부')])
     assert.equal(overseasTitle(x), false, x);
   assert.equal(areaOf('경기 성남시 분당구 금곡동'), '경기 성남시');
+  assert.equal(regionFromTitle('덕신제일교회(울산) 부목사 청빙'), '울산');
+  assert.equal(regionFromTitle('(합동) 인천 수봉산교회에서 유치부 사역자를 모십니다'), '인천');
+  assert.equal(regionFromTitle('새서울교회 사역자 청빙'), null);
+  const settled = (title, region, addr, area = null) => { const it = { title, region, addr, area }; settleRegion(it); return it.region; };
+  assert.equal(settled('파트 사역자를 모십니다', '서울', '경기 고양시 덕양구 향기로 1'), '경기');            // 갓피플 「서울 외」
+  assert.equal(settled('서울강남노회 한빛교회 부목사 청빙', '서울', '경기 용인시 기흥구 이현로 1'), '경기');   // 노회 이름은 지역이 아님
+  assert.equal(settled('천안 한빛교회 전도사 청빙', '충남', '경기 수원시 영통구 매영로 1'), '충남');          // 제목 지명과 맞으면 유지
+  assert.equal(settled('전도사 청빙', '서울', '경기 수원시 영통구 매영로 1', '서울 강남구'), '서울');         // 원문 소재지 칸 유지
+  assert.equal(settled('한인교회 전도사 청빙', '해외', '경기 수원시 영통구 매영로 1'), '해외');
+  assert.equal(settled('부목사 청빙', null, undefined), null);
 });
 await t('교회명·직책·제목', () => {
   assert.equal(extractChurch('(끌어올림) 양문교회(경기도 군포시 부곡동)에서 전임 사역자를 모십니다.'), '양문교회');

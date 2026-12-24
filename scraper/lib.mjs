@@ -194,6 +194,9 @@ export function areaOf(location) {
   const r = normRegion(location);
   return [r || p[0], p[1]].filter(Boolean).join(' ').slice(0, 30) || null;
 }
+const PLACE_RE = new RegExp(`(?<![가-힣])(${[...REGIONS.slice(0, -1), '충청[남북]', '전라[남북]', '경상[남북]', ...Object.values(CITY).join(' ').split(' ')].join('|')})(특별시|광역시|특별자치[시도]|시|도)?(?=[\\s)\\],/·]|$)`);
+/** 제목 어디든 따로 떨어져 적힌 지명 — 「○○교회(울산)」은 읽고 「서울강남노회」·「광명교회」는 읽지 않음 */
+export const placeWord = title => normRegion((String(title || '').match(PLACE_RE) || [])[1]);
 /** 제목 맨 앞 [지역/지방] 또는 (지역) 표기에서 지역 */
 export function regionFromTitle(title) {
   const m = String(title || '').match(/^\s*[\[\(]([^\]\)]{1,30})[\]\)]/);
@@ -204,10 +207,20 @@ export function regionFromTitle(title) {
     const inside = REGIONS.find(r => r !== '해외' && m[1].includes(r));
     if (inside) return inside;
   }
-  return normRegion(title);
+  return normRegion(title) || placeWord(title);
 }
 /** 제목이 해외 교회 공고인지(제목 맨 앞 또는 앞 괄호의 나라·「해외」) — 글쓴이가 국내 주소를 적어도 해외로 봄(12/17 총신대 파라과이 공고가 경기 남양주시로 나옴) */
 export const overseasTitle = title => regionFromTitle(title) === '해외';
+/** 저장 직전 지역 맞추기. 주소의 시·도를 따르되, 원문 소재지 칸(area)이나 제목에 따로 적힌 지명과 맞는 지역·해외는 그대로 둠(12/24 갓피플 「서울 외」·노회 이름) */
+export function settleRegion(it) {
+  if (overseasTitle(it.title)) { it.region = '해외'; it.area = null; if (it.addr && normRegion(it.addr) !== '해외') it.addr = null; }   // 해외 공고에 적힌 국내 주소(글쓴이 주소)는 버림(12/17)
+  if (it.addr) {
+    const sure = it.region && (it.region === '해외' || it.area?.startsWith(it.region) || placeWord(it.title) === it.region);
+    if (!sure) it.region = normRegion(it.addr) || it.region;
+    if (!it.area && /^\S+ \S+[시군구]( |$)/.test(it.addr)) it.area = areaOf(it.addr);   // 세종(시·군·구 없음)은 시·도까지만
+  }
+  it.region = it.region || regionFromTitle(it.title);
+}
 const BUMP = /[\[\(]\s*(끌어\s*올림|끌올|재공고|재게시|수정|up)\s*[\]\)]|끌어\s*올림|끌올|재공고/gi;
 // 제목 끝에 붙어 온 게시판의 「글쓴이 ○○ 날짜 …」(본문 화면 머리글) — 작성자 실명이 드러나므로 잘라 냄(12/21, 예장통합 총회 12/17 공고)
 const WRITER_TAIL = /\s+(?:글쓴이|작성자)\s*[:：]?\s*\S{1,20}(?:\s+(?:날짜|작성일|등록일)(?=\s|[:：]|\d).*)?\s*(?:…|\.\.\.)?$/;

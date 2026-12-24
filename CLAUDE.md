@@ -5,7 +5,7 @@
 > 상세 운영 설명 = `docs/운영가이드.md`. 수집기 수리 절차 = `.claude/skills/dongyeok-scraper/SKILL.md`.
 > 운영자 관련 정보(호칭·보고 방식·계정·이 맥의 사정)는 `CLAUDE.local.md`(저장소에 안 올라감)에 있다. 있으면 반드시 함께 읽는다.
 > 저장소가 공개라서 이 파일에는 운영자 실명·개인 연락처를 적지 않는다.
-> 마지막 갱신: 2026-12-24 (공고 지역 표시 95건·수집기 부품 보안 알림 4건 — 아래 「작업 기록」)
+> 마지막 갱신: 2026-12-24 (「지난 방문 뒤 새 공고」 표시·지역·직책별 검색용 페이지 — 아래 「작업 기록」)
 > 한 파일로 모은 인수인계서: 운영자 맥의 `인수인계.local.md`(운영자 정보 포함이라 저장소 제외). 다른 컴퓨터로 옮길 때는 이 파일과 `CLAUDE.local.md`를 함께 복사한다.
 
 ## 작업 방식: ponytail(모든 대화·코드)
@@ -169,10 +169,11 @@ supabase/test/             PGlite로 schema.sql 점검(17개)
 supabase/functions/kr-relay/   서울 중계 함수 index.ts + 점검 test.ts(Deno, 7개)
 scripts/mac-fetch-jobs.sh  맥 보충 수집 → data/jobs-local.json 커밋·푸시(launchd는 별도 사본에서 실행)
 scripts/hero-stats.mjs     첫 화면 숫자 줄(data/hero-stats.json: 공고·최근 2일 공고·누적 방문) — 수집할 때마다(하루 3번) 갱신(12/5부터)
+scripts/job-pages.mjs      검색용 정적 페이지(jobs/ 1 + 지역 18 + 직책 17)와 sitemap.xml — 배포 단계에서 _site에 만들고 저장소에는 없음. 실패해도 배포는 됨(경고만)
 scripts/status.mjs         상태 점검 한 번에(맥·클라우드 공용, --health면 「상태 확인」 워크플로까지)
 scripts/cloud-setup.sh     클라우드 세션 준비(작성자·의존성·Deno·글꼴)
 scripts/mobile-check.mjs   휴대폰 폭 21개 화면 점검
-scripts/test-tools.mjs     Sermon Insight·기도실 소리 점검 10개(가짜 응답, `node --test`)
+scripts/test-tools.mjs     Sermon Insight·기도실 소리·검색용 페이지 점검 11개(가짜 응답, `node --test`)
 .github/workflows/         fetch-jobs.yml(수집·배포), health.yml(상태 확인, 수동 실행 전용)
 .claude/skills/dongyeok-scraper/SKILL.md   수집기 수리·출처 추가 절차
 docs/운영가이드.md          설정·운영·법적 유의사항 전체
@@ -201,6 +202,7 @@ promo/                     홍보 문구(저장소 제외)
   - 그 회차에 실패한 출처의 이전 공고는 유지합니다.
   - 70일이 지난 공고는 지웁니다(11/16 90→70, 하루 약 150건이라 안전 상한 12,000건).
   - 원문 목록에서 사라진 공고(삭제·초빙완료)는 뺍니다(`lib.mjs` `dropVanished`). **날짜순 목록만, 두 회차 이어서 안 보일 때만, 한 번에 기간 안 공고의 10%(최소 5건)를 넘으면 멈추고 `held`로 알림**(12/2). 그날 첫 GitHub 수집은 목록을 깊게 읽습니다(보통 5쪽, 총신대 20쪽 — 4쪽부터 본문 없이, `deepAt`).
+  - 새 공고 표시: `jobs.js`의 `fs`(처음 모은 시각, 최근 14일 것만)와 브라우저의 `dy.visit`(지난 방문 때의 수집 시각, 서버로 안 보냄)를 비교. 3시간 안에 다시 열면 같은 방문으로 봄. 첫 방문에는 표시 없음
   - 화면: 마감일이 지난 공고는 「마감」으로 맨 뒤, 올린 지 30일 넘은 공고는 「원문 확인」 표시.
 - **사례비 읽는 곳**
   - 총신대: 목록 API의 본문. 응답이 끊기면 본문 없이 목록만 받습니다.
@@ -351,6 +353,7 @@ gh workflow run fetch-jobs.yml -R hyotowork-create/dongyeok --ref main -f args="
 | Sermon Insight 별도 도메인·2단계 | 운영자 → Claude | 지금 주소 `/tools/sermon.html`. 도메인 신청은 운영자. 2단계 후보: 공개 사전으로 원어 대조, 웹 검색으로 예화 근거 제시. 공개 글 초안 `promo/서먼인사이트-공개글.md` |
 | 운영자 맥 `~/Developer/seraphim-fix` 정리 | 운영자(맥 세션) | 세라핌 0.3.1 릴리스됨(10/29). 이 폴더는 이제 필요 없음 |
 | 외부 예약 토큰 만료 전 교체 | 운영자 → Claude | Supabase pg_cron `dongyeok-wake`(UTC `17,47 21-23,0-14`)가 Vault `gh_dispatch_token`으로 workflow_dispatch(wake=true)를 부름(10/13 시험 호출 204·guard 건너뜀 확인). 토큰(fine-grained `dongyeok-wake`, Actions 쓰기, dongyeok만)은 **2027년 만료** — 만료 전 새로 발급해 Vault 값만 교체. 채팅에 한 번 노출됐으나 운영자 결정으로 그대로 사용(10/13) |
+| 검색 사이트에 사이트맵 제출 | 운영자 | Google Search Console·네이버 서치어드바이저에 사이트를 등록하고 `https://hyotowork-create.github.io/dongyeok/sitemap.xml` 제출. 소유 확인용 메타 태그를 받으면 Claude가 `index.html`에 넣음(공개값) |
 | Supabase 조직에 공개 메일 초대 | 운영자 | 팀 화면 → Invite members → seraphim7997@gmail.com, Administrator |
 | 개인정보처리방침·약관 법률 검토 | 운영자 | |
 | 수집 허락 요청 메일 발송 | 운영자 | `docs/수집허락요청문.md` |
@@ -418,3 +421,4 @@ gh workflow run fetch-jobs.yml -R hyotowork-create/dongyeok --ref main -f args="
 | 2026-12-17 | 점검 후 고침(클라우드 세션): 제목이 해외(나라 이름·「해외」)인 공고는 글쓴이가 국내 주소를 적어도 지역 해외(26건, 총신대 파라과이 공고가 경기 남양주시로 나옴). 교회와 무관한 경비·미화 직원 공고 거름(백석대 2건). 교회 평가 지역 거르기에 시·도 아닌 낱말(강남) 안 나오게. DB: 공개 평가 12건 지역을 시·군·구까지로 정리(원래 값 `_region_backup_20261217`) |
 | 2026-12-21 | 청빙 제목 끝에 붙어 온 「글쓴이 ○○ 날짜 …」 제거: `cleanTitle`(lib.mjs)이 모든 출처에서 잘라 내고, 저장된 예전 공고 제목도 다시 정리(fetch-jobs.mjs). 예장통합 총회 12/17 공고 1건(pk-1nlveau)에 원문 글쓴이 실명이 보이던 것. 점검 22개 통과 |
 | 2026-12-24 | (운영자 승인, 정밀점검 뒤) **공고 지역 표시 95건 수정**: 갓피플의 「서울 외」 첫 지역이나 「서울강남노회」 같은 노회 이름이 지역으로 잡혀 주소와 어긋난 64건은 주소의 시·도로, 제목에 「(울산)」처럼 적혀 있는데 비어 있던 31건은 채움(`lib.mjs` `placeWord`·`settleRegion`). 원문 소재지 칸·제목에 따로 적힌 지명과 맞는 지역, 해외는 그대로 둠(천안 온누리비전교회 1건은 주소만 수원). **수집기 부품**: `package.json` `overrides`로 `parse5` 8.1.1·`css-what` 8.1.0(Dependabot 5건 중 4건). 남은 `domutils`는 4.x로 올리면 cheerio 1.2.0이 깨져(`adapter.isTag is not a function`) cheerio 새 판을 기다림. 같은 점검에서 총신대 공고 감소(주 약 150→50건)는 원문 게시글이 준 것으로 확인(11/24 8시간 50건 → 12월 하순 9일 150건) |
+| 2026-12-24 | (운영자 승인) **재방문·검색 유입**: ① 첫 화면 알림 「지난 방문 뒤 새 공고 N건」(기억해 둔 필터에 맞는 것만, 누르면 `#pg-jobs?new=1`), 공고 화면 「새 공고」 칩·태그, 클릭 집계 `event-new-jobs` ② 배포할 때 `jobs/` 지역·직책별 정적 페이지 36개와 `sitemap.xml` 생성(최근 30일 모집 중 공고, 쪽마다 100건, 3건 미만이면 noindex, 제목의 담임목사 이름은 뺌, 방문은 이미지로 집계). `#pg-jobs?region=`·`?pos=` 주소로 조건을 받음(저장된 필터는 안 바뀜). 꼬리말·이용 안내·개인정보처리방침 5항에 반영. 청빙 아닌 글 4건(유흥업소 광고·찌라시 광고·「1234」·게시판 안내) 제외. 공유 설명의 「27곳」을 25곳으로. DB의 `_region_backup_20261214`·`_region_backup_20261217` 표는 같은 날 운영자 지시로 삭제(사본은 운영자 맥 `~/Downloads/dongyeok/region-backup.local.json`) |

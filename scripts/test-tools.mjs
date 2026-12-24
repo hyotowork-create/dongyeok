@@ -62,3 +62,13 @@ test('기도실: 끄면 예약된 소리도 멈추고, 오르간 없이도 종�
   for (; now < 600; now += .5) { const due = timers.filter(x => x[0] <= now); timers = timers.filter(x => x[0] > now); due.forEach(x => x[1]()); }
   assert.ok(Math.max(...oscs.map(o => o.at)) < now + 7); el('sound').onclick(); assert.ok(Math.max(...oscs.map(o => o.end)) <= now + .2);
 });
+test('검색용 페이지: 이름·마감·위험한 주소를 빼고 글자를 막음', async () => {
+  const { build, hideName } = await import('./job-pages.mjs');
+  for (const [a, b] of [['은혜교회 (담임목사: 홍길동)에서 전도사님을', '은혜교회에서 전도사님을'], ['은혜교회(홍길동 목사)에서', '은혜교회에서'], ['은혜교회(한 홍 담임목사)에서', '은혜교회에서'], ['은혜교회(담임목사 청빙)', '은혜교회(담임목사 청빙)'], ['은혜교회(전임 목사)', '은혜교회(전임 목사)'], ['은혜교회(청년부 목사)', '은혜교회(청년부 목사)']]) assert.equal(hideName(a), b);
+  const j = (id, x) => ({ id, dk: id, title: id, url: 'https://a.kr/' + id, date: '2026-12-20', region: '서울', positions: ['강도사'], source: 's', ...x });
+  const out = build({ updatedAt: '2026-12-24T06:00:00Z', sources: [{ id: 's', name: '출처' }], items: [j('a', { title: '<img src=x>"' }), j('b'), j('c'), j('d', { closed: true }), j('e', { deadline: '2026-12-01' }), j('f', { url: 'javascript:1' }), j('g', { date: '2026-10-01' })] }, Date.parse('2026-12-24T06:00:00Z'));
+  const h = out['jobs/seoul/index.html'];
+  assert.equal(h.match(/#pg-job\?id=/g).length, 3); assert.ok(h.includes('&lt;img src=x&gt;&quot;') && !h.includes('<img src=x>') && !h.includes('javascript:'));
+  assert.match(out['sitemap.xml'], /jobs\/seoul\//); assert.doesNotMatch(out['sitemap.xml'], /jobs\/busan\//); assert.match(out['jobs/busan/index.html'], /noindex/);
+  assert.ok(Object.keys(out).every(p => !p.includes('undefined')));
+});

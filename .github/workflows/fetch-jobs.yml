@@ -120,6 +120,7 @@ jobs:
           cp index.html config.js 404.html manifest.webmanifest _site/
           cp -r icons tools prayer _site/
           cp -r data _site/
+          node scripts/job-pages.mjs _site || echo "::warning title=검색용 페이지::만들지 못함 — 사이트는 그대로 배포"
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

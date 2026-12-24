@@ -246,7 +246,9 @@ async function main() {
   await writeFile(OUT_JSON, JSON.stringify(data, null, 1) + '\n');
   // file://로 index.html을 바로 열어도 읽히도록 스크립트 형태로도 저장
   // 사이트가 받는 사본은 화면이 쓰지 않는 수집 기록 칸·빈 값을 뺌(11/5, 약 3분의 1 작아짐). jobs.json은 수집 상태라 그대로 둠
-  const slimItem = ({ payChecked, posHint, firstSeen, miss, ...it }) => Object.fromEntries(Object.entries(it).filter(([, v]) => v != null && v !== false && !(Array.isArray(v) && !v.length)));
+  // fs: 처음 모은 시각(초) — 사이트의 「지난 방문 뒤 새 공고」용. 최근 14일 것만
+  const newFrom = new Date(Date.now() - 14 * 86400e3).toISOString();
+  const slimItem = ({ payChecked, posHint, firstSeen, miss, ...it }) => Object.fromEntries(Object.entries({ ...it, fs: firstSeen > newFrom && it.date >= newFrom.slice(0, 10) ? Math.floor(Date.parse(firstSeen) / 1000) : null }).filter(([, v]) => v != null && v !== false && !(Array.isArray(v) && !v.length)));
   const recentFrom = new Date(Date.now() - RECENT_DAYS * 86400e3).toISOString().slice(0, 10);
   const head = '// 자동 생성 파일 — scraper/fetch-jobs.mjs가 덮어씁니다. 직접 고치지 마세요.\n';
   await writeFile(OUT_JS, head + 'window.JOBS_DATA = ' + JSON.stringify({ ...data, deepAt: undefined, items: items.filter(it => it.date >= recentFrom).map(slimItem) }) + ';\n');

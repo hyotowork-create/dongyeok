@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T21:24:27.504Z",
+ "updatedAt": "2026-12-29T03:20:17.858Z",
  "deepAt": "2026-12-29",
  "sources": [
   {
@@ -8,7 +8,7 @@
    "group": "신학교",
    "home": "https://dept.csu.ac.kr/?m1=page&menu_id=1110",
    "status": "ok",
-   "count": 991,
+   "count": 147,
    "note": "서울 중계 서버 경유(해외 접속 차단 출처)"
   },
   {
@@ -25,7 +25,7 @@
    "group": "신학교",
    "home": "https://www.mtu.ac.kr/mtu/board/list.do?mId=162",
    "status": "ok",
-   "count": 99,
+   "count": 40,
    "note": "robots.txt 내용 확인 불가(규칙 없음으로 처리) — 기관에 허락 받기 권장"
   },
   {
@@ -49,8 +49,8 @@
    "name": "합동신학대학원대",
    "group": "신학교",
    "home": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03",
-   "status": "error",
-   "note": "fetch failed (UND_ERR_SOCKET)"
+   "status": "ok",
+   "count": 14
   },
   {
    "id": "daeshin",
@@ -58,7 +58,7 @@
    "group": "신학교",
    "home": "https://www.daeshin.ac.kr/html/05_community/03.php",
    "status": "ok",
-   "count": 71,
+   "count": 14,
    "note": "서울 중계 서버 경유(해외 접속 차단 출처)"
   },
   {
@@ -77,7 +77,7 @@
    "group": "신학교",
    "home": "http://www.wgst.ac.kr/wgst_renew/board/board.asp?key=6131",
    "status": "ok",
-   "count": 56
+   "count": 10
   },
   {
    "id": "hanil",
@@ -85,7 +85,7 @@
    "group": "신학교",
    "home": "https://www.hanil.ac.kr/portal/default/bbs/list.do?menuId=M0004000500000000",
    "status": "ok",
-   "count": 71
+   "count": 13
   },
   {
    "id": "ytus",
@@ -101,7 +101,7 @@
    "group": "신학교",
    "home": "https://www.bpu.ac.kr/Board/BoardList.aspx?CategoryNo=1&PageNo=1&KeyWord=&KeyField=&BoardMstNo=6",
    "status": "ok",
-   "count": 45,
+   "count": 9,
    "note": "robots.txt 내용 확인 불가(규칙 없음으로 처리) — 기관에 허락 받기 권장"
   },
   {
@@ -110,7 +110,7 @@
    "group": "신학교",
    "home": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php",
    "status": "ok",
-   "count": 65
+   "count": 14
   },
   {
    "id": "bu",
@@ -118,7 +118,7 @@
    "group": "신학교",
    "home": "https://community.bu.ac.kr/graduateschool/3938/subview.do",
    "status": "ok",
-   "count": 49
+   "count": 10
   },
   {
    "id": "ttgu",
@@ -126,7 +126,7 @@
    "group": "신학교",
    "home": "https://www.ttgu.ac.kr/index.php?mid=ttgu_board_03",
    "status": "ok",
-   "count": 45
+   "count": 9
   },
   {
    "id": "mokwon",
@@ -134,7 +134,7 @@
    "group": "신학교",
    "home": "https://www.mokwon.ac.kr/theo/html/sub04/0404.html",
    "status": "ok",
-   "count": 74,
+   "count": 14,
    "note": "서울 중계 서버 경유(해외 접속 차단 출처)"
   },
   {
@@ -143,7 +143,7 @@
    "group": "신학교",
    "home": "https://www.uhs.ac.kr/gsthe/2386/subview.do",
    "status": "ok",
-   "count": 50
+   "count": 10
   },
   {
    "id": "hansei",
@@ -151,7 +151,7 @@
    "group": "신학교",
    "home": "http://graduate.hansei.ac.kr/view.do?no=12624",
    "status": "ok",
-   "count": 34
+   "count": 9
   },
   {
    "id": "acts",
@@ -169,23 +169,23 @@
    "group": "교단",
    "home": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05",
    "status": "ok",
-   "count": 78
+   "count": 16
   },
   {
    "id": "prok",
    "name": "기장 총회",
    "group": "교단",
    "home": "https://www.prok.org/Board/Index/176244",
-   "status": "robots",
-   "note": "robots.txt에 접근할 수 없어 수집하지 않음 (www.prok.org: fetch failed)"
+   "status": "ok",
+   "count": 13
   },
   {
    "id": "kbaptist",
    "name": "기침 총회",
    "group": "교단",
    "home": "https://www.koreabaptist.or.kr/Board/Index/21317",
-   "status": "robots",
-   "note": "robots.txt에 접근할 수 없어 수집하지 않음 (www.koreabaptist.or.kr: fetch failed)"
+   "status": "ok",
+   "count": 14
   },
   {
    "id": "kehc",
@@ -193,7 +193,7 @@
    "group": "교단",
    "home": "https://www.kehc.org/home/recruit/view_list/page/0",
    "status": "ok",
-   "count": 247
+   "count": 48
   },
   {
    "id": "cjob",
@@ -210,7 +210,7 @@
    "group": "기독교 언론",
    "home": "https://www.pckworld.com/adsearch/",
    "status": "ok",
-   "count": 55
+   "count": 12
   },
   {
    "id": "repress",
@@ -226,7 +226,7 @@
    "group": "기독교 언론",
    "home": "https://bbs.kr.christianitydaily.com/?bo_table=minister",
    "status": "ok",
-   "count": 67,
+   "count": 13,
    "note": "robots.txt 내용 확인 불가(규칙 없음으로 처리) — 기관에 허락 받기 권장"
   },
   {
@@ -235,7 +235,7 @@
    "group": "구인 사이트",
    "home": "https://minitries.co.kr/",
    "status": "ok",
-   "count": 68
+   "count": 14
   }
  ],
  "links": [
@@ -332,6 +332,1275 @@
  ],
  "items": [
   {
+   "id": "mt-2nsu6w",
+   "dk": "2nsu6w",
+   "source": "mtu",
+   "title": "[중부/연수서] 안국교회에서 파트타임 부담임목사님을 모십니다.",
+   "church": "안국교회",
+   "region": "인천",
+   "area": "인천 연수구",
+   "positions": [
+    "파트 교육전도사",
+    "전임 부목사",
+    "담임목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 부목사"
+   ],
+   "addr": "인천 연수구 비류대로 156번길 24",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "신앙고백·간증"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=1&brdIdx=21002",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "ds-fxyvzk",
+   "dk": "fxyvzk",
+   "source": "daeshin",
+   "title": "[대전] 혜천교회 부목사(행정 및 교구) 초빙",
+   "church": "혜천교회",
+   "region": "대전",
+   "area": null,
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 100,
+    "max": 300,
+    "label": "월 100~300만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택",
+     "퇴직금"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "신앙고백·간증",
+     "가족관계증명서"
+    ],
+    "maxAge": 49
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001621499999999",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "ds-ydyr4m",
+   "dk": "ydyr4m",
+   "source": "daeshin",
+   "title": "김천서문교회 교육전도사 청빙",
+   "church": "김천서문교회",
+   "region": "경북",
+   "area": null,
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001621399999999",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "hi-fv1ckp",
+   "dk": "fv1ckp",
+   "source": "hanil",
+   "title": "화정교회(광주시 서구) 부목사님 or 전임전도사님을 기다립니다.",
+   "church": "화정교회",
+   "region": "광주",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105815",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "hi-1ynvrhn",
+   "dk": "1ynvrhn",
+   "source": "hanil",
+   "title": "인천신광교회 청소년부, 청년부 교역자를 모십니다.",
+   "church": "인천신광교회",
+   "region": "인천",
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "사찰·관리집사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105813",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "hi-vywexj",
+   "dk": "vywexj",
+   "source": "hanil",
+   "title": "군산중부교회 전임교역자(부목사,전임전도사) 청빙과정을 마쳤습니다.",
+   "church": "군산중부교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105812",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "bp-3cf19r",
+   "dk": "3cf19r",
+   "source": "bpu",
+   "title": "창원 상남교회에서 소년부( 및 어와나)를 섬겨주실 사역자를 정중히 모십니다.",
+   "church": "상남교회",
+   "region": "경남",
+   "area": "경남 창원시",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 120,
+    "max": 120,
+    "label": "월 120만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": "경남 창원시 성산구 신사로173",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102979&BoardMstNo=6",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "bp-1svcufq",
+   "dk": "1svcufq",
+   "source": "bpu",
+   "title": "대구 고산동부교회에서 함께 동역할 교역자님(부목사)을 청빙합니다",
+   "church": "고산동부교회",
+   "region": "대구",
+   "area": "대구 수성구",
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "전임 부목사"
+   ],
+   "addr": "대구 수성구 노변로 91",
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102978&BoardMstNo=6",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "bp-hbprgk",
+   "dk": "hbprgk",
+   "source": "bpu",
+   "title": "부산산정현교회에서 전임 사역자를 모십니다. (여성우대)",
+   "church": "부산산정현교회",
+   "region": "부산",
+   "area": null,
+   "positions": [
+    "전임 전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "심방전도사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102977&BoardMstNo=6",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "bp-1ynvrhn",
+   "dk": "1ynvrhn",
+   "source": "bpu",
+   "title": "인천신광교회 청소년부, 청년부 교역자를 모십니다.",
+   "church": "인천신광교회",
+   "region": "인천",
+   "area": "인천 미추홀구",
+   "positions": [
+    "파트 교육전도사",
+    "사찰·관리집사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사"
+   ],
+   "addr": "인천 미추홀구 미추홀대로 598번길 75",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102976&BoardMstNo=6",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "bp-vywexj",
+   "dk": "vywexj",
+   "source": "bpu",
+   "title": "군산중부교회 전임교역자(부목사,전임전도사) 청빙과정을 마쳤습니다.",
+   "church": "군산중부교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102975&BoardMstNo=6",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "bp-6x1r1x",
+   "dk": "6x1r1x",
+   "source": "bpu",
+   "title": "성현교회 중고등부, 청년부 교육전도사(목사) 청빙합니다.",
+   "church": "성현교회",
+   "region": "부산",
+   "area": "부산 사하구",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사"
+   ],
+   "addr": "부산 사하구 오작로 99",
+   "info": {
+    "work": [
+     "토·주일"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ],
+    "maxAge": 47
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102971&BoardMstNo=6",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "sj-1qh3asi",
+   "dk": "1qh3asi",
+   "source": "sjs",
+   "title": "동성교회에서 유치부 파트교역자를 청빙합니다.(교육전도사 또는 교육목사)",
+   "church": "동성교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": null,
+   "info": {
+    "work": [
+     "토·주일"
+    ],
+    "perks": [
+     "교통비"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51713&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "sj-vywexj",
+   "dk": "vywexj",
+   "source": "sjs",
+   "title": "군산중부교회 전임교역자(부목사,전임전도사) 청빙과정을 마쳤습니다.",
+   "church": "군산중부교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사"
+   ],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51712&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "sj-181vrtz",
+   "dk": "181vrtz",
+   "source": "sjs",
+   "title": "광진교회 교구 목사 및 청년부 교역자 청빙",
+   "church": "광진교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [
+    "준전임 전도사",
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51711&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "sj-19d7yrj",
+   "dk": "19d7yrj",
+   "source": "sjs",
+   "title": "인천신광교회 청소년부, 청년부 (준저임 or 파트) 사역자 청빙",
+   "church": "인천신광교회",
+   "region": "인천",
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "사찰·관리집사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "준전임 전도사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51710&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "sj-4ssywz",
+   "dk": "4ssywz",
+   "source": "sjs",
+   "title": "수유동교회(서울강북노회, 농합)에서 함께 동역할 전임교역자(부목사 및 전도사)를 청빙합니다.",
+   "church": "수유동교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "min": 275,
+    "max": 300,
+    "label": "월 275~300만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ],
+    "maxAge": 44
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51709&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "tt-1462bvt",
+   "dk": "1462bvt",
+   "source": "ttgu",
+   "title": "용인온누리교회 동역자 청빙",
+   "church": "용인온누리교회",
+   "region": "경기",
+   "area": null,
+   "positions": [
+    "교역자(직책 미상)"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.ttgu.ac.kr/index.php?mid=ttgu_board_03&page=1&document_srl=1108486",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "uh-eggdjg",
+   "dk": "eggdjg",
+   "source": "uhs",
+   "title": "[중부/파주] 문산중앙교회에서 파트타임 교역자(부목사,수련목,전도사)를 모십니다.",
+   "church": "문산중앙교회",
+   "region": "경기",
+   "area": "경기 파주시",
+   "positions": [
+    "파트 교육전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 부목사"
+   ],
+   "addr": "경기 파주시 문산읍",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "신앙고백·간증"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.uhs.ac.kr/bbs/gsthe/183/9774/artclView.do",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "uh-1qo8dy9",
+   "dk": "1qo8dy9",
+   "source": "uhs",
+   "title": "[경기연회/안산동지방] 부암교회에서 부목사님과 파트전도사님을 모집합니다.",
+   "church": "부암교회",
+   "region": "경기",
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "퇴직금"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.uhs.ac.kr/bbs/gsthe/183/9773/artclView.do",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "uh-1ik61mj",
+   "dk": "1ik61mj",
+   "source": "uhs",
+   "title": "상동교회에서 함께 동역하실 부담임목사님을 청빙합니다.",
+   "church": "상동교회",
+   "region": "서울",
+   "area": "서울 중구",
+   "positions": [
+    "전임 부목사",
+    "담임목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 부목사"
+   ],
+   "addr": "서울 중구 남대문로 30",
+   "info": {
+    "perks": [
+     "사택",
+     "4대보험"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.uhs.ac.kr/bbs/gsthe/183/9772/artclView.do",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "pk-stlpbz",
+   "dk": "stlpbz",
+   "source": "pck",
+   "title": "동성교회에서 유치부 파트교역자를 청빙합니다.(교육전도사 or 교육목사)",
+   "church": "동성교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": null,
+   "info": {
+    "work": [
+     "토·주일"
+    ],
+    "perks": [
+     "교통비"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=6012",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "pk-vywexj",
+   "dk": "vywexj",
+   "source": "pck",
+   "title": "군산중부교회 전임교역자(부목사,전임전도사) 청빙과정을 마쳤습니다.",
+   "church": "군산중부교회",
+   "region": "전북",
+   "area": null,
+   "positions": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": true,
+   "truncated": false,
+   "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=6011",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "cd-t1xmuh",
+   "dk": "t1xmuh",
+   "source": "cdaily",
+   "title": "중고등부(Youth) 사역자 청빙 (Part-time)",
+   "church": null,
+   "region": "해외",
+   "area": null,
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": false,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://bbs.kr.christianitydaily.com/?bo_table=minister&wr_id=19802&page=1",
+   "firstSeen": "2026-12-29T03:19:24.000Z"
+  },
+  {
+   "id": "cs-9f09n3",
+   "dk": "9f09n3",
+   "source": "chongshin",
+   "title": "익산 천광교회 교역자 청빙",
+   "church": "천광교회",
+   "region": "전북",
+   "area": "전북 익산시",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "교구 및 교육부서 사역",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 부목사",
+    "강도사"
+   ],
+   "addr": "전북 익산시 동서로49길 23-9",
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "신앙고백·간증",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": "합동",
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130170",
+   "firstSeen": "2026-12-29T03:19:23.999Z"
+  },
+  {
+   "id": "cs-1xpkfzp",
+   "dk": "1xpkfzp",
+   "source": "chongshin",
+   "title": "온누리교회 용인캠퍼스 차세대 파트교역자 청빙",
+   "church": "온누리교회",
+   "region": "경기",
+   "area": "경기 용인시",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "중고등부",
+   "tags": [],
+   "pay": {
+    "min": 93,
+    "max": 130,
+    "label": "월 93~130만원",
+    "roles": [
+     {
+      "role": "재학생",
+      "v": 93
+     }
+    ]
+   },
+   "payChecked": true,
+   "addr": "경기 용인시 처인구 추계리",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "설교(영상·원고)"
+    ]
+   },
+   "denomination": "대한예수교장로회",
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130165",
+   "firstSeen": "2026-12-29T03:19:23.999Z"
+  },
+  {
+   "id": "cs-1p0982o",
+   "dk": "1p0982o",
+   "source": "chongshin",
+   "title": "[주 3일 · 월 160만 원] (광명시 하안동) 더평안교회 중고등부 파트 사역자님을 모십니다 (수·토·일)",
+   "church": "더평안교회",
+   "region": "경기",
+   "area": "경기 광명시",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "중고등부",
+   "tags": [],
+   "pay": {
+    "min": 160,
+    "max": 160,
+    "label": "월 160만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "강도사"
+   ],
+   "addr": "경기 광명시 하안동",
+   "info": {
+    "work": [
+     "주3일",
+     "토·주일"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "설교(영상·원고)"
+    ]
+   },
+   "denomination": "합동",
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130172",
+   "firstSeen": "2026-12-28T03:19:19.765Z"
+  },
+  {
+   "id": "cs-1bib28h",
+   "dk": "1bib28h",
+   "source": "chongshin",
+   "title": "일원중앙교회와 함께 할 귀중한 동역자(파트)를 모십니다",
+   "church": "일원중앙교회",
+   "region": "서울",
+   "area": "서울 강남구",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "아래참조",
+   "tags": [],
+   "pay": {
+    "min": 100,
+    "max": 140,
+    "label": "월 100~140만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "강도사",
+    "심방전도사"
+   ],
+   "addr": "서울 강남구 일원동",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "목회·사역계획서"
+    ]
+   },
+   "denomination": "대한예수교장로회",
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130169",
+   "firstSeen": "2026-12-26T09:19:39.918Z"
+  },
+  {
+   "id": "ds-14gbwv5",
+   "dk": "14gbwv5",
+   "source": "daeshin",
+   "title": "은혜로교회에서 동역자를 모십니다 (함께 사역하셨던 목사님이 담임으로 가셨습니다.)...",
+   "church": "은혜로교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서"
+    ],
+    "maxAge": 49
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": true,
+   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001621599999999",
+   "firstSeen": "2026-12-24T09:19:19.161Z"
+  },
+  {
+   "id": "bp-1xjrfv7",
+   "dk": "1xjrfv7",
+   "source": "bpu",
+   "title": "백양로교회 영유아부 교육전도사(교육목사) 청빙",
+   "church": "백양로교회",
+   "region": "부산",
+   "area": "부산 부산진구",
+   "positions": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": "부산 부산진구 동평로 12",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102980&BoardMstNo=6",
+   "firstSeen": "2026-12-22T21:23:57.636Z"
+  },
+  {
+   "id": "cs-1fnhvjt",
+   "dk": "1fnhvjt",
+   "source": "chongshin",
+   "title": "성실교회 영아부에서 동역자를 모십니다",
+   "church": "성실교회",
+   "region": "서울",
+   "area": "서울 강북구",
+   "positions": [
+    "교역자(직책 미상)"
+   ],
+   "dept": "영아부",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "addr": "서울 강북구 수유동",
+   "info": null,
+   "denomination": "합동",
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130166",
+   "firstSeen": "2026-12-18T21:24:19.364Z"
+  },
+  {
+   "id": "cs-pxy4o2",
+   "dk": "pxy4o2",
+   "source": "chongshin",
+   "title": "도봉구 창동에 위치한 신창교회에서 전임사역자를 모십니다.",
+   "church": "신창교회",
+   "region": "서울",
+   "area": "서울 도봉구",
+   "positions": [
+    "전임 전도사"
+   ],
+   "dept": "어린이부/청년부(교구)",
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "강도사"
+   ],
+   "addr": "서울 도봉구 창동",
+   "info": null,
+   "denomination": "대한예수교장로회 합동",
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130168",
+   "firstSeen": "2026-12-17T03:19:19.774Z"
+  },
+  {
+   "id": "hs-1o4v74d",
+   "dk": "1o4v74d",
+   "source": "hapdong",
+   "title": "호평제일교회 동역자(중등부 파트 타임 사역자)를 모십니다.",
+   "church": "호평제일교회",
+   "region": null,
+   "area": null,
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사"
+   ],
+   "addr": null,
+   "info": null,
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16666&page=1",
+   "firstSeen": "2026-12-14T21:24:01.920Z"
+  },
+  {
+   "id": "sj-uy0o9f",
+   "dk": "uy0o9f",
+   "source": "sjs",
+   "title": "군포교회에서 교육 교역자(고학년부)를 청빙합니다.",
+   "church": "군포교회",
+   "region": "경기",
+   "area": "경기 군포시",
+   "positions": [
+    "파트 목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [
+    "파트 목사"
+   ],
+   "addr": "경기 군포시 당산로 13",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51714&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
+   "firstSeen": "2026-12-11T03:19:25.750Z"
+  },
+  {
+   "id": "cs-1gdrq8v",
+   "dk": "1gdrq8v",
+   "source": "chongshin",
+   "title": "반월제일교회에서 함께 동역할 파트 사역자를 모십니다.",
+   "church": "반월제일교회",
+   "region": "경기",
+   "area": "경기 안산시",
+   "positions": [
+    "파트 교육전도사"
+   ],
+   "dept": "아래 참조",
+   "tags": [],
+   "pay": {
+    "min": 140,
+    "max": 140,
+    "label": "월 140만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사"
+   ],
+   "addr": "경기 안산시 상록구 건건동",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "신앙고백·간증",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": "대한예수교장로회 합동",
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130167",
+   "firstSeen": "2026-12-05T09:19:22.346Z"
+  },
+  {
    "id": "cs-1o4v74d",
    "dk": "1o4v74d",
    "source": "chongshin",
@@ -355,6 +1624,132 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130164",
    "firstSeen": "2026-11-28T09:19:09.166Z"
+  },
+  {
+   "id": "bp-zcjoun",
+   "dk": "zcjoun",
+   "source": "bpu",
+   "title": "포항소망교회에서 부목사님을 모십니다.",
+   "church": "포항소망교회",
+   "region": "경북",
+   "area": null,
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택",
+     "퇴직금"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서"
+    ],
+    "maxAge": 45
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102972&BoardMstNo=6",
+   "firstSeen": "2026-10-14T03:19:17.306Z"
+  },
+  {
+   "id": "mt-ssqx5b",
+   "dk": "ssqx5b",
+   "source": "mtu",
+   "title": "[서울/은평] 따뜻한 사랑의 공동체 서울 은평지방 신사동교회 (담임목사: 이광희)에서 전도사님을 모십니다.",
+   "church": "신사동교회",
+   "region": "서울",
+   "area": null,
+   "positions": [
+    "파트 교육전도사",
+    "전임 전도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "전임 전도사"
+   ],
+   "addr": null,
+   "info": {
+    "work": [
+     "토·주일"
+    ],
+    "perks": [
+     "퇴직금"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "신앙고백·간증"
+    ]
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=1&brdIdx=21001",
+   "firstSeen": "2026-10-12T05:26:53.698Z"
+  },
+  {
+   "id": "ds-757i5m",
+   "dk": "757i5m",
+   "source": "daeshin",
+   "title": "영신교회(대구칠곡)에서 사역자를 모십니다.",
+   "church": "영신교회",
+   "region": "대구",
+   "area": "대구 북구",
+   "positions": [
+    "파트 목사",
+    "준전임 전도사",
+    "강도사"
+   ],
+   "dept": null,
+   "tags": [],
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 목사",
+    "준전임 전도사",
+    "강도사"
+   ],
+   "addr": "대구 북구 관음중앙로21길 4-28",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "가족관계증명서"
+    ],
+    "maxAge": 50
+   },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001621299999999",
+   "firstSeen": "2026-10-07T07:29:44.219Z"
   },
   {
    "id": "bp-uuibgv",
@@ -1572,52 +2967,6 @@
    "truncated": false,
    "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2551&id=acts_csrd_guide&ca_no=1",
    "firstSeen": "2026-12-28T03:19:19.766Z"
-  },
-  {
-   "id": "cs-1p0982o",
-   "dk": "1p0982o",
-   "source": "chongshin",
-   "title": "[주 3일, 월 160만원] (광명시 하안동) 더평안교회 중고등부 파트 사역자님을 모십니다. (수,토,일)",
-   "church": "더평안교회",
-   "region": "경기",
-   "area": "경기 광명시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "중고등부",
-   "tags": [],
-   "pay": {
-    "min": 160,
-    "max": 160,
-    "label": "월 160만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "강도사"
-   ],
-   "addr": "경기 광명시 하안동",
-   "info": {
-    "work": [
-     "주3일",
-     "토·주일"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "설교(영상·원고)"
-    ]
-   },
-   "denomination": "합동",
-   "date": "2026-12-28",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130136",
-   "firstSeen": "2026-12-28T03:19:19.765Z"
   },
   {
    "id": "pk-16u5d2u",
@@ -3443,49 +4792,6 @@
    "firstSeen": "2026-12-26T21:24:02.643Z"
   },
   {
-   "id": "cs-1bib28h",
-   "dk": "1bib28h",
-   "source": "chongshin",
-   "title": "일원중앙교회와 함께 할 귀중한 동역자(파트)를 모십니다",
-   "church": "일원중앙교회",
-   "region": "서울",
-   "area": "서울 강남구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래참조",
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 140,
-    "label": "월 100~140만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "강도사",
-    "심방전도사"
-   ],
-   "addr": "서울 강남구 일원동",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "목회·사역계획서"
-    ]
-   },
-   "denomination": "대한예수교장로회",
-   "date": "2026-12-27",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130127",
-   "firstSeen": "2026-12-26T09:19:39.918Z"
-  },
-  {
    "id": "cs-15tx8it",
    "dk": "15tx8it",
    "source": "chongshin",
@@ -4943,48 +6249,6 @@
    "truncated": false,
    "url": "https://www.kehc.org/home/recruit/read_post/28452/page/0",
    "firstSeen": "2026-12-11T03:19:25.750Z"
-  },
-  {
-   "id": "cs-1gdrq8v",
-   "dk": "1gdrq8v",
-   "source": "chongshin",
-   "title": "반월제일교회에서 함께 동역할 파트 사역자를 모십니다.",
-   "church": "반월제일교회",
-   "region": "경기",
-   "area": "경기 안산시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래 참조",
-   "tags": [],
-   "pay": {
-    "min": 140,
-    "max": 140,
-    "label": "월 140만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": "경기 안산시 상록구 건건동",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "신앙고백·간증",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": "대한예수교장로회 합동",
-   "date": "2026-12-26",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130115",
-   "firstSeen": "2026-12-05T09:19:22.346Z"
   },
   {
    "id": "pr-6rgs67",
@@ -6553,50 +7817,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16656&page=1",
-   "firstSeen": "2026-12-24T09:19:19.161Z"
-  },
-  {
-   "id": "ds-14gbwv5",
-   "dk": "14gbwv5",
-   "source": "daeshin",
-   "title": "은혜로교회에서 동역자를 모십니다 (함께 사역하셨던 목사님이 담임으로 가셨습니다.)...",
-   "church": "은혜로교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 부목사"
-   ],
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서"
-    ],
-    "maxAge": 49
-   },
-   "denomination": null,
-   "date": "2026-12-24",
-   "deadline": null,
-   "closed": false,
-   "truncated": true,
-   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001619699999999",
    "firstSeen": "2026-12-24T09:19:19.161Z"
   },
   {
@@ -9922,33 +11142,6 @@
    "firstSeen": "2026-12-22T21:23:57.636Z"
   },
   {
-   "id": "cs-1fnhvjt",
-   "dk": "1fnhvjt",
-   "source": "chongshin",
-   "title": "성실교회 영아부에서 동역자를 모십니다.",
-   "church": "성실교회",
-   "region": "서울",
-   "area": "서울 강북구",
-   "positions": [
-    "교역자(직책 미상)"
-   ],
-   "dept": "영아부",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "addr": "서울 강북구 수유동",
-   "info": null,
-   "denomination": "합동",
-   "date": "2026-12-23",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130068",
-   "firstSeen": "2026-12-18T21:24:19.364Z"
-  },
-  {
    "id": "cs-rx94ek",
    "dk": "rx94ek",
    "source": "chongshin",
@@ -10756,46 +11949,6 @@
    "firstSeen": "2026-10-19T09:19:37.452Z"
   },
   {
-   "id": "bp-zcjoun",
-   "dk": "zcjoun",
-   "source": "bpu",
-   "title": "포항소망교회에서 부목사님을 모십니다.",
-   "church": "포항소망교회",
-   "region": "경북",
-   "area": null,
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 부목사"
-   ],
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택",
-     "퇴직금"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ],
-    "maxAge": 45
-   },
-   "denomination": null,
-   "date": "2026-12-23",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102790&BoardMstNo=6",
-   "firstSeen": "2026-10-14T03:19:17.306Z"
-  },
-  {
    "id": "bu-1ojbzc8",
    "dk": "1ojbzc8",
    "source": "bu",
@@ -11092,44 +12245,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105751",
-   "firstSeen": "2026-12-22T21:23:57.636Z"
-  },
-  {
-   "id": "bp-1xjrfv7",
-   "dk": "1xjrfv7",
-   "source": "bpu",
-   "title": "백양로교회 영유아부 교육전도사(교육목사) 청빙",
-   "church": "백양로교회",
-   "region": "부산",
-   "area": "부산 부산진구",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": "부산 부산진구 동평로 12",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-22",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=102783&BoardMstNo=6",
    "firstSeen": "2026-12-22T21:23:57.636Z"
   },
   {
@@ -16659,48 +17774,6 @@
    "firstSeen": "2026-11-01T03:19:28.211Z"
   },
   {
-   "id": "ds-757i5m",
-   "dk": "757i5m",
-   "source": "daeshin",
-   "title": "영신교회(대구칠곡)에서 사역자를 모십니다.",
-   "church": "영신교회",
-   "region": "대구",
-   "area": "대구 북구",
-   "positions": [
-    "파트 목사",
-    "준전임 전도사",
-    "강도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 목사",
-    "준전임 전도사",
-    "강도사"
-   ],
-   "addr": "대구 북구 관음중앙로21길 4-28",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "가족관계증명서"
-    ],
-    "maxAge": 50
-   },
-   "denomination": null,
-   "date": "2026-12-21",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001618299999999",
-   "firstSeen": "2026-10-07T07:29:44.219Z"
-  },
-  {
    "id": "cs-fb71o3",
    "dk": "fb71o3",
    "source": "chongshin",
@@ -18096,39 +19169,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130008",
    "firstSeen": "2026-12-17T21:24:08.697Z"
-  },
-  {
-   "id": "sj-uy0o9f",
-   "dk": "uy0o9f",
-   "source": "sjs",
-   "title": "군포교회에서 교육 교역자(고학년부)를 청빙합니다.",
-   "church": "군포교회",
-   "region": "경기",
-   "area": "경기 군포시",
-   "positions": [
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "파트 목사"
-   ],
-   "addr": "경기 군포시 당산로 13",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=51564&pageno=3&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=3|*bbsid=main4600",
-   "firstSeen": "2026-12-11T03:19:25.750Z"
   },
   {
    "id": "ds-2qici0",
@@ -22848,35 +23888,6 @@
    "firstSeen": "2026-12-17T03:19:19.774Z"
   },
   {
-   "id": "cs-pxy4o2",
-   "dk": "pxy4o2",
-   "source": "chongshin",
-   "title": "도봉구 창동에 위치한 신창교회에서 전임사역자를 모십니다.",
-   "church": "신창교회",
-   "region": "서울",
-   "area": "서울 도봉구",
-   "positions": [
-    "전임 전도사",
-    "찬양인도자",
-    "사찰·관리집사"
-   ],
-   "dept": "어린이부/청소년부/청년부(찬양인도 및 교구)",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "addr": "서울 도봉구 창동",
-   "info": null,
-   "denomination": "대한예수교장로회 합동",
-   "date": "2026-12-17",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129945",
-   "firstSeen": "2026-12-17T03:19:19.774Z"
-  },
-  {
    "id": "cs-14uzd3d",
    "dk": "14uzd3d",
    "source": "chongshin",
@@ -23630,7 +24641,7 @@
    "deadline": null,
    "closed": false,
    "truncated": false,
-   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=1&brdIdx=20981",
+   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=2&brdIdx=20981",
    "firstSeen": "2026-12-14T03:19:18.279Z"
   },
   {
@@ -24070,50 +25081,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129953",
    "firstSeen": "2026-10-21T03:19:19.660Z"
-  },
-  {
-   "id": "mt-ssqx5b",
-   "dk": "ssqx5b",
-   "source": "mtu",
-   "title": "[서울/은평] 따뜻한 사랑의 공동체 서울 은평지방 신사동교회 (담임목사: 이광희)에서 전도사님을 모십니다.",
-   "church": "신사동교회",
-   "region": "서울",
-   "area": null,
-   "positions": [
-    "파트 교육전도사",
-    "전임 전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "전임 전도사"
-   ],
-   "addr": null,
-   "info": {
-    "work": [
-     "토·주일"
-    ],
-    "perks": [
-     "퇴직금"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "신앙고백·간증"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-12-17",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=1&brdIdx=20982",
-   "firstSeen": "2026-10-12T05:26:53.698Z"
   },
   {
    "id": "mn-1cuttpr",
@@ -25683,7 +26650,7 @@
    "denomination": null,
    "date": "2026-12-16",
    "deadline": null,
-   "closed": false,
+   "closed": true,
    "truncated": false,
    "url": "https://www.kehc.org/home/recruit/read_post/28409/page/0",
    "firstSeen": "2026-12-16T09:19:18.002Z"
@@ -25717,7 +26684,8 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.kehc.org/home/recruit/read_post/28408/page/0",
-   "firstSeen": "2026-12-16T09:19:18.002Z"
+   "firstSeen": "2026-12-16T09:19:18.002Z",
+   "miss": 1
   },
   {
    "id": "ks-17i3rri",
@@ -27412,48 +28380,6 @@
    "truncated": false,
    "url": "https://www.acts.ac.kr/modules/board/bd_view.asp?no=2549&id=acts_csrd_guide&ca_no=1",
    "firstSeen": "2026-10-21T03:19:19.661Z"
-  },
-  {
-   "id": "cs-ptvaxg",
-   "dk": "ptvaxg",
-   "source": "chongshin",
-   "title": "온누리교회 용인캠퍼스 차세대 파트교역자 청빙",
-   "church": "용인온누리교회",
-   "region": "경기",
-   "area": "경기 용인시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "중고등부",
-   "tags": [],
-   "pay": {
-    "min": 103,
-    "max": 130,
-    "label": "월 103~130만원",
-    "roles": [
-     {
-      "role": "재학생",
-      "v": 103
-     }
-    ]
-   },
-   "payChecked": true,
-   "addr": "경기 용인시 처인구 추계리",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "설교(영상·원고)"
-    ]
-   },
-   "denomination": "대한예수교장로회",
-   "date": "2026-12-16",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1129907",
-   "firstSeen": "2026-10-17T03:19:25.385Z"
   },
   {
    "id": "ke-1vvf3gu",
@@ -30849,34 +31775,6 @@
    "truncated": false,
    "url": "https://www.cjob.co.kr/bbs/board.php?bo_table=offerKG&wr_id=8707",
    "firstSeen": "2026-12-14T21:24:01.922Z"
-  },
-  {
-   "id": "hs-1o4v74d",
-   "dk": "1o4v74d",
-   "source": "hapdong",
-   "title": "호평제일교회 동역자(중등부 파트 타임 사역자)를 모십니다.",
-   "church": "호평제일교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사"
-   ],
-   "addr": null,
-   "info": null,
-   "denomination": null,
-   "date": "2026-12-14",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=16602&page=4",
-   "firstSeen": "2026-12-14T21:24:01.920Z"
   },
   {
    "id": "gp-1m4hr0",
@@ -200931,2908 +201829,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123633",
-   "firstSeen": "2026-10-07T06:34:51.990Z"
-  },
-  {
-   "id": "ks-5fi3gp",
-   "dk": "5fi3gp",
-   "source": "kwangshin",
-   "title": "따뜻한 동행, 무선중앙교회에서 귀한 동역자를 모십니다.",
-   "church": "무선중앙교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 333,
-    "max": 333,
-    "label": "월 333만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43140",
-   "firstSeen": "2026-10-19T21:19:38.442Z",
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택",
-     "사택 보조"
-    ]
-   }
-  },
-  {
-   "id": "hs-1q73upk",
-   "dk": "1q73upk",
-   "source": "hapdong",
-   "title": "동도교회와 함께 할 동역자를 모십니다.",
-   "church": "동도교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 30,
-    "max": 30,
-    "label": "월 30만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 부목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=15855&page=1",
-   "firstSeen": "2026-10-19T21:19:38.441Z",
-   "addr": null,
-   "info": {
-    "perks": [
-     "퇴직금",
-     "교통비"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "추천서",
-     "설교(영상·원고)"
-    ]
-   }
-  },
-  {
-   "id": "ds-vpswqi",
-   "dk": "vpswqi",
-   "source": "daeshin",
-   "title": "왜관교회에서 귀한 동역자를 모십니다.",
-   "church": "왜관교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "교역자(직책 미상)"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001570199999999",
-   "firstSeen": "2026-10-19T21:19:38.441Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "ke-1t2vdtq",
-   "dk": "1t2vdtq",
-   "source": "kehc",
-   "title": "서울남지방회 수정교회에서 함께 하실 파트전도사님(목사님)을 모십니다.",
-   "church": "수정교회",
-   "region": "인천",
-   "area": "인천 검단구",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [
-    "전도사"
-   ],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "인천 검단구 불로로 64",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kehc.org/home/recruit/read_post/27915/page/0",
-   "firstSeen": "2026-10-19T21:19:38.441Z"
-  },
-  {
-   "id": "ke-2q5dvg",
-   "dk": "2q5dvg",
-   "source": "kehc",
-   "title": "서울남지방회 수정교회에서 함께 동역하실 부목사님을 모십니다.",
-   "church": "수정교회",
-   "region": "인천",
-   "area": "인천 검단구",
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [
-    "목사"
-   ],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "인천 검단구 불로로 64",
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ],
-    "maxAge": 35
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kehc.org/home/recruit/read_post/27914/page/0",
-   "firstSeen": "2026-10-19T21:19:38.441Z"
-  },
-  {
-   "id": "cs-vpswqi",
-   "dk": "vpswqi",
-   "source": "chongshin",
-   "title": "왜관교회에서 귀한 동역자를 모십니다.",
-   "church": "왜관교회",
-   "region": "경북",
-   "area": "경북 칠곡군",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "전임: 중고등부와 교구 1명 / 파트: 유초등부 1명, 유치부 1명",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "denomination": "예장합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123560",
-   "firstSeen": "2026-10-19T21:19:38.440Z"
-  },
-  {
-   "id": "cs-16hdp79",
-   "dk": "16hdp79",
-   "source": "chongshin",
-   "title": "양지제일교회에서 중고등부(파트)사역자를 모십니다!",
-   "church": "양지제일교회",
-   "region": "경기",
-   "area": "경기 용인시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "중고등부",
-   "tags": [],
-   "pay": {
-    "min": 110,
-    "max": 110,
-    "label": "월 110만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사"
-   ],
-   "denomination": "예장 합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123559",
-   "firstSeen": "2026-10-19T21:19:38.440Z"
-  },
-  {
-   "id": "cs-fx5eqg",
-   "dk": "fx5eqg",
-   "source": "chongshin",
-   "title": "27년도 수원은혜교회에서 동역할 전임 부목사님을 모십니다",
-   "church": "수원은혜교회",
-   "region": "경기",
-   "area": "경기 수원시",
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": "교육부서 및 기타부서",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "심방전도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123557",
-   "firstSeen": "2026-10-19T21:19:38.440Z"
-  },
-  {
-   "id": "cs-6iq9jp",
-   "dk": "6iq9jp",
-   "source": "chongshin",
-   "title": "교육파트 사역자님을 모십니다(교육전도사 또는 목사).",
-   "church": "장자교회",
-   "region": "서울",
-   "area": "서울 동작구",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": "교육부서",
-   "tags": [],
-   "pay": {
-    "min": 120,
-    "max": 120,
-    "label": "월 120만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "denomination": "대한예수교장로회 합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123552",
-   "firstSeen": "2026-10-19T21:19:38.440Z"
-  },
-  {
-   "id": "cs-16n46m3",
-   "dk": "16n46m3",
-   "source": "chongshin",
-   "title": "빛소금광염교회 파트사역자를 모십니다",
-   "church": "빛소금광염교회",
-   "region": "서울",
-   "area": "서울 노원구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "교육부 또는 20세대",
-   "tags": [],
-   "pay": {
-    "min": 80,
-    "max": 100,
-    "label": "월 80~100만원",
-    "roles": [
-     {
-      "role": "교육전도사",
-      "v": 80
-     },
-     {
-      "role": "강도사",
-      "v": 90
-     },
-     {
-      "role": "교육목사",
-      "v": 100
-     }
-    ]
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "강도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123549",
-   "firstSeen": "2026-10-19T21:19:38.440Z"
-  },
-  {
-   "id": "cs-pnatk5",
-   "dk": "pnatk5",
-   "source": "chongshin",
-   "title": "영성교회(부천)에서 전임/준점임/파트 사역자 모십니다.",
-   "church": "영성교회",
-   "region": "경기",
-   "area": "경기 부천시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래참조",
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 100,
-    "label": "월 100만원",
-    "roles": [
-     {
-      "role": "파트",
-      "v": 100
-     }
-    ]
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "준전임 전도사",
-    "전임 부목사"
-   ],
-   "denomination": "예장합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123546",
-   "firstSeen": "2026-10-19T21:19:38.440Z"
-  },
-  {
-   "id": "hs-1lu9og",
-   "dk": "1lu9og",
-   "source": "hapdong",
-   "title": "예수호매실교회 교육목사 또는 교육전도사 청빙",
-   "church": "예수호매실교회",
-   "region": "경기",
-   "area": "경기 수원시",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 100,
-    "label": "월 100만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hapdong.ac.kr/bbs/board.php?bo_table=e03&wr_id=15854&page=1",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "경기 수원시 권선구 금곡동 1117-5",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "hi-1qh54bq",
-   "dk": "1qh54bq",
-   "source": "hanil",
-   "title": "피아노 반주자를 모십니다.",
-   "church": null,
-   "region": null,
-   "area": null,
-   "positions": [
-    "반주자"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105052",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "hi-b37md9",
-   "dk": "b37md9",
-   "source": "hanil",
-   "title": "파라과이 남미교회에서 부교역자(전도사, 부목사)를 모집합니다.",
-   "church": "남미교회",
-   "region": "해외",
-   "area": null,
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105050",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "bp-b37md9",
-   "dk": "b37md9",
-   "source": "bpu",
-   "title": "파라과이 남미교회에서 부교역자(전도사, 부목사)를 모집합니다",
-   "church": "남미교회",
-   "region": "해외",
-   "area": null,
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 부목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=101957&BoardMstNo=6",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "bp-nzsnfi",
-   "dk": "nzsnfi",
-   "source": "bpu",
-   "title": "경북 봉화 문단교회에서 담임 목사님을 청빙합니다.",
-   "church": "문단교회",
-   "region": "경북",
-   "area": null,
-   "positions": [
-    "담임목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=101955&BoardMstNo=6",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "sj-1lu9og",
-   "dk": "1lu9og",
-   "source": "sjs",
-   "title": "예수호매실교회 교육목사 또는 교육전도사 청빙",
-   "church": "예수호매실교회",
-   "region": "경기",
-   "area": "경기 수원시",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 100,
-    "label": "월 100만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50756&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "경기 수원시 권선구 금곡동 1117-5",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "sj-x33f2f",
-   "dk": "x33f2f",
-   "source": "sjs",
-   "title": "주심교회(서울강남노회)에서 파트사역자(영유아부)를 청빙합니다",
-   "church": "주심교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 80,
-    "max": 80,
-    "label": "월 80만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50755&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   }
-  },
-  {
-   "id": "sj-b37md9",
-   "dk": "b37md9",
-   "source": "sjs",
-   "title": "파라과이 남미교회에서 부교역자(전도사, 부목사)를 모집합니다.",
-   "church": "남미교회",
-   "region": "해외",
-   "area": null,
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50753&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "bu-1yz761v",
-   "dk": "1yz761v",
-   "source": "bu",
-   "title": "[경기도 성남시] 곁에있는교회",
-   "church": "곁에있는교회",
-   "region": "경기",
-   "area": "경기 성남시",
-   "positions": [
-    "전임 전도사",
-    "심방전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 40,
-    "max": 333,
-    "label": "월 40~333만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "심방전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://community.bu.ac.kr/bbs/graduateschool/1110/60027/artclView.do",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "경기 성남시 중원구 상대원동",
-   "info": {
-    "perks": [
-     "사택",
-     "퇴직금",
-     "식대"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서"
-    ]
-   }
-  },
-  {
-   "id": "bu-dw8gqx",
-   "dk": "dw8gqx",
-   "source": "bu",
-   "title": "[경기도 시흥시] 주왕교회",
-   "church": "주왕교회",
-   "region": "경기",
-   "area": "경기 시흥시",
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 250,
-    "max": 250,
-    "label": "월 250만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 부목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://community.bu.ac.kr/bbs/graduateschool/1110/60026/artclView.do",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "경기 시흥시 삼미시장4길 42",
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "가족관계증명서"
-    ],
-    "maxAge": 37
-   }
-  },
-  {
-   "id": "bu-1hwqicn",
-   "dk": "1hwqicn",
-   "source": "bu",
-   "title": "[경기도 시흥시] 예심교회",
-   "church": "예심교회",
-   "region": "경기",
-   "area": "경기 시흥시",
-   "positions": [],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 250,
-    "max": 250,
-    "label": "월 250만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://community.bu.ac.kr/bbs/graduateschool/1110/60024/artclView.do",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "경기 시흥시 호현로 42-13",
-   "info": {
-    "perks": [
-     "사택",
-     "4대보험"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "bu-1mhi1kv",
-   "dk": "1mhi1kv",
-   "source": "bu",
-   "title": "[강원도 동해시] 해군동해교회",
-   "church": "해군동해교회",
-   "region": "강원",
-   "area": "강원 동해시",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 150,
-    "max": 150,
-    "label": "월 150만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://community.bu.ac.kr/bbs/graduateschool/1110/60023/artclView.do",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "강원 동해시 중앙로 145",
-   "info": {
-    "perks": [
-     "교통비"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "신앙고백·간증",
-     "설교(영상·원고)"
-    ]
-   }
-  },
-  {
-   "id": "bu-ekqg0p",
-   "dk": "ekqg0p",
-   "source": "bu",
-   "title": "[경기도 용인시] 이룸교회",
-   "church": "이룸교회",
-   "region": "경기",
-   "area": "경기 용인시",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사",
-    "준전임 전도사",
-    "전임 전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 410,
-    "label": "월 100~410만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "준전임 전도사",
-    "전임 전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://community.bu.ac.kr/bbs/graduateschool/1110/60021/artclView.do",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "경기 용인시 수지구 심곡로 92",
-   "info": {
-    "perks": [
-     "교통비"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   }
-  },
-  {
-   "id": "bu-14phhsy",
-   "dk": "14phhsy",
-   "source": "bu",
-   "title": "[서울시 양천구] 대흥교회",
-   "church": "대흥교회",
-   "region": "서울",
-   "area": "서울 양천구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 150,
-    "label": "월 100~150만원",
-    "roles": [
-     {
-      "role": "재학생",
-      "v": 100
-     },
-     {
-      "role": "졸업생",
-      "v": 150
-     }
-    ]
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://community.bu.ac.kr/bbs/graduateschool/1110/60017/artclView.do",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "서울 양천구 목동중앙서로7나길 30",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   }
-  },
-  {
-   "id": "tt-173etwt",
-   "dk": "173etwt",
-   "source": "ttgu",
-   "title": "한세교회 - 유초등부 교육전도사(파트) 청빙",
-   "church": "한세교회",
-   "region": "경기",
-   "area": "경기 안산시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 100,
-    "label": "월 100만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": "경기 안산시 단원구 초지로 116",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.ttgu.ac.kr/index.php?mid=ttgu_board_03&page=5&document_srl=1108065",
-   "firstSeen": "2026-10-19T09:19:37.452Z"
-  },
-  {
-   "id": "tt-ewl7ui",
-   "dk": "ewl7ui",
-   "source": "ttgu",
-   "title": "이룸교회 중등부 및 워킹우먼교구 교역자 청빙",
-   "church": "이룸교회",
-   "region": "경기",
-   "area": "경기 용인시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 410,
-    "max": 410,
-    "label": "월 410만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [],
-   "addr": "경기 용인시 수지구 심곡로 92",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.ttgu.ac.kr/index.php?mid=ttgu_board_03&page=5&document_srl=1108064",
-   "firstSeen": "2026-10-19T09:19:37.452Z"
-  },
-  {
-   "id": "pk-guihns",
-   "dk": "guihns",
-   "source": "pck",
-   "title": "춘천동부교회 부목사 청빙",
-   "church": "춘천동부교회",
-   "region": "강원",
-   "area": "강원 춘천시",
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 부목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=5691",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": "강원 춘천시 금강로 68-6",
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "pk-ckl0a2",
-   "dk": "ckl0a2",
-   "source": "pck",
-   "title": "경북 봉화 문단 교회에서 담임 목사님을 청빙합니다.",
-   "church": null,
-   "region": "경북",
-   "area": null,
-   "positions": [
-    "담임목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.pck.or.kr/bbs/board.php?bo_table=SM05_05&wr_id=5690",
-   "firstSeen": "2026-10-19T09:19:37.452Z",
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "cj-4kw4h2",
-   "dk": "4kw4h2",
-   "source": "cjob",
-   "title": "은녹교회 5대 담임목사님을 모십니다.",
-   "church": "은녹교회",
-   "region": "서울",
-   "area": "서울 은평구",
-   "positions": [
-    "담임목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "addr": "서울 은평구 서오릉로 30-11",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "추천서",
-     "졸업·재학증명서",
-     "목회·사역계획서",
-     "가족관계증명서"
-    ],
-    "maxAge": 55
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.cjob.co.kr/bbs/board.php?bo_table=offerKG&wr_id=8652",
-   "firstSeen": "2026-10-19T09:19:37.452Z"
-  },
-  {
-   "id": "gp-srmtk3",
-   "dk": "srmtk3",
-   "source": "godpeople",
-   "title": "인천 성마을교회에서 파트사역자를 모십니다.",
-   "church": "성마을교회",
-   "region": "인천",
-   "area": "인천 남동구",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육목사",
-    "교육전도사",
-    "유초등부"
-   ],
-   "pay": {
-    "min": 80,
-    "max": 130,
-    "label": "월 80~130만원",
-    "roles": [
-     {
-      "role": "졸업생",
-      "v": 130
-     },
-     {
-      "role": "재학생",
-      "v": 80
-     }
-    ]
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "심방전도사"
-   ],
-   "addr": "인천 남동구 남동대로711번길 26-11",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4zwV3yKYoN",
-   "firstSeen": "2026-10-19T09:19:37.451Z"
-  },
-  {
-   "id": "gp-4eqfef",
-   "dk": "4eqfef",
-   "source": "godpeople",
-   "title": "열린교회 어린이부 사역자",
-   "church": "의정부열린교회",
-   "region": "경기",
-   "area": null,
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육목사",
-    "전임전도사",
-    "교육전도사"
-   ],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6TVfWAJDhj",
-   "firstSeen": "2026-10-19T09:19:37.451Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "gp-8a5s8p",
-   "dk": "8a5s8p",
-   "source": "godpeople",
-   "title": "동대문구 대광교회에서 영아 및 유치부 전도사님을 모십니다",
-   "church": "대광교회",
-   "region": "서울",
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육전도사",
-    "유아유치부"
-   ],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4fIbWEle11",
-   "firstSeen": "2026-10-19T09:19:37.451Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "cs-sriteo",
-   "dk": "sriteo",
-   "source": "chongshin",
-   "title": "(서울)남산교회에 청년부 사역자를 모십니다.",
-   "church": "남산교회",
-   "region": "서울",
-   "area": "서울 용산구",
-   "positions": [
-    "준전임 전도사"
-   ],
-   "dept": "청년부",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "준전임 전도사"
-   ],
-   "denomination": "대한예수교장로회합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123543",
-   "firstSeen": "2026-10-19T09:19:37.451Z"
-  },
-  {
-   "id": "cs-1lu9og",
-   "dk": "1lu9og",
-   "source": "chongshin",
-   "title": "예수호매실교회 교육목사 또는 교육 전도사 청빙",
-   "church": "예수호매실교회",
-   "region": "경기",
-   "area": "경기 수원시",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": "중고등부",
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 100,
-    "label": "월 100만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123539",
-   "firstSeen": "2026-10-19T09:19:37.451Z"
-  },
-  {
-   "id": "cs-13lwiyr",
-   "dk": "13lwiyr",
-   "source": "chongshin",
-   "title": "애일교회에서 함께 동역할 파트 사역자를 정중히 청빙합니다.",
-   "church": "애일교회",
-   "region": "서울",
-   "area": "서울 동대문구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "청년부 or 중고등부",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "강도사"
-   ],
-   "denomination": "예장합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123530",
-   "firstSeen": "2026-10-19T09:19:37.451Z"
-  },
-  {
-   "id": "cs-as4njv",
-   "dk": "as4njv",
-   "source": "chongshin",
-   "title": "청년부사역자(파트)",
-   "church": "시흥소망교회",
-   "region": "경기",
-   "area": "경기 시흥시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "청년부(출30명)",
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 120,
-    "label": "월 100~120만원",
-    "roles": [
-     {
-      "role": "전도사",
-      "v": 100
-     },
-     {
-      "role": "강도사",
-      "v": 110
-     },
-     {
-      "role": "목사",
-      "v": 120
-     }
-    ]
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "강도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123525",
-   "firstSeen": "2026-10-19T09:19:37.451Z"
-  },
-  {
-   "id": "cs-jl8y2j",
-   "dk": "jl8y2j",
-   "source": "chongshin",
-   "title": "(끌어올림, 변동사항 있음)수원화산교회에서 2027년 함께 힘써 나아갈 동역자를 모십니다.",
-   "church": "수원화산교회",
-   "region": "경기",
-   "area": "경기 수원시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래 참고",
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사"
-   ],
-   "denomination": "대한예수교장로회 총회 (합동측)",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123514",
-   "firstSeen": "2026-10-19T09:19:37.451Z"
-  },
-  {
-   "id": "mt-156u1o3",
-   "dk": "156u1o3",
-   "source": "mtu",
-   "title": "[중부/부천서] 시온성교회에서 전도사님을 정중히 모십니다.",
-   "church": "시온성교회",
-   "region": "경기",
-   "area": "경기 부천시",
-   "positions": [
-    "전임 전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 90,
-    "max": 90,
-    "label": "월 90만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사"
-   ],
-   "addr": "경기 부천시 길주로 319",
-   "info": {
-    "docs": [
-     "이력서",
-     "신앙고백·간증"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=5&brdIdx=20813",
-   "firstSeen": "2026-10-19T09:19:37.451Z"
-  },
-  {
-   "id": "mt-1sc74h4",
-   "dk": "1sc74h4",
-   "source": "mtu",
-   "title": "[서울/강북] 우이교회에서 전임전도사(수련목회자 가능)를 모십니다.",
-   "church": "우이교회",
-   "region": "서울",
-   "area": "서울 강북구",
-   "positions": [
-    "전임 전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "서울 강북구 삼양로 97길 1",
-   "info": {
-    "perks": [
-     "식대"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=5&brdIdx=20812",
-   "firstSeen": "2026-10-19T09:19:37.451Z"
-  },
-  {
-   "id": "kb-bz3e55",
-   "dk": "bz3e55",
-   "source": "kbaptist",
-   "title": "날마다 교회 교역자(파트) 청빙 공고",
-   "church": null,
-   "region": "부산",
-   "area": "부산 사상구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 110,
-    "max": 110,
-    "label": "월 110만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "준전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "부산 사상구 백양대로 804번길 42-20",
-   "info": {
-    "docs": [
-     "이력서",
-     "추천서",
-     "신앙고백·간증",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.koreabaptist.or.kr/Board/Detail/21317/705016",
-   "firstSeen": "2026-10-19T03:19:22.830Z"
-  },
-  {
-   "id": "ks-1o22sow",
-   "dk": "1o22sow",
-   "source": "kwangshin",
-   "title": "우리목포교회에서 함께하실 부목사님, 강도사님, 졸업(예정)자를 모십니다.",
-   "church": "우리목포교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "전임 부목사",
-    "강도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43138",
-   "firstSeen": "2026-10-19T03:19:22.830Z",
-   "posHint": [
-    "전임 부목사",
-    "강도사"
-   ],
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서"
-    ]
-   }
-  },
-  {
-   "id": "ks-r55tnw",
-   "dk": "r55tnw",
-   "source": "kwangshin",
-   "title": "풍암겨자씨교회 교육파트교역자를 모십니다.",
-   "church": "풍암겨자씨교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43137",
-   "firstSeen": "2026-10-19T03:19:22.830Z",
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   }
-  },
-  {
-   "id": "ks-6xcxp1",
-   "dk": "6xcxp1",
-   "source": "kwangshin",
-   "title": "대구성도교회 교역자 청빙공고",
-   "church": "대구성도교회",
-   "region": "대구",
-   "area": null,
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사",
-    "준전임 전도사",
-    "전임 전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "준전임 전도사",
-    "전임 전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43136",
-   "firstSeen": "2026-10-19T03:19:22.830Z",
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "추천서",
-     "졸업·재학증명서",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "ks-nsnsn8",
-   "dk": "nsnsn8",
-   "source": "kwangshin",
-   "title": "우리중앙교회는 다음세대 사역에 동역하실 파트 교역자를 다음과 같이 초빙하고자 합니다.",
-   "church": "우리중앙교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 150,
-    "label": "월 100~150만원",
-    "roles": [
-     {
-      "role": "교육전도사",
-      "v": 100
-     },
-     {
-      "role": "교육목사",
-      "v": 150
-     }
-    ]
-   },
-   "payChecked": true,
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43135",
-   "firstSeen": "2026-10-19T03:19:22.830Z",
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": null,
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   }
-  },
-  {
-   "id": "gp-1j4fi7z",
-   "dk": "1j4fi7z",
-   "source": "godpeople",
-   "title": "시흥 예심교회에서 함께할 사역자를 모집합니다.",
-   "church": "예심교회",
-   "region": "경기",
-   "area": "경기 시흥시",
-   "positions": [
-    "교역자(직책 미상)"
-   ],
-   "dept": null,
-   "tags": [
-    "행정목사",
-    "장년부"
-   ],
-   "pay": {
-    "min": 250,
-    "max": 250,
-    "label": "월 250만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [],
-   "addr": "경기 시흥시 호현로 42-13",
-   "info": {
-    "perks": [
-     "사택",
-     "4대보험"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3480JMfROD",
-   "firstSeen": "2026-10-19T03:19:22.829Z"
-  },
-  {
-   "id": "gp-1g05fwo",
-   "dk": "1g05fwo",
-   "source": "godpeople",
-   "title": "중고등부 전도사님 속초은혜의교회",
-   "church": "은혜의교회",
-   "region": "강원",
-   "area": "강원 속초시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육전도사"
-   ],
-   "pay": {
-    "min": 150,
-    "max": 150,
-    "label": "월 150만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 부목사",
-    "심방전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=4ReUEHz1xo",
-   "firstSeen": "2026-10-19T03:19:22.829Z",
-   "addr": "강원 속초시 영랑호반길 107-12",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   }
-  },
-  {
-   "id": "gp-10q3zd3",
-   "dk": "10q3zd3",
-   "source": "godpeople",
-   "title": "군포큰나무교회와 함께하실 분을 모십니다.(교육목사, 준전임 총…",
-   "church": "군포큰나무교회",
-   "region": "경기",
-   "area": "경기 군포시",
-   "positions": [
-    "파트 목사",
-    "준전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육목사",
-    "부목사",
-    "청년부"
-   ],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 목사",
-    "준전임 전도사",
-    "전임 부목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6aTLUZdzQH",
-   "firstSeen": "2026-10-19T03:19:22.829Z",
-   "addr": "경기 군포시 금당로 59-3",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   }
-  },
-  {
-   "id": "gp-1ftf45r",
-   "dk": "1ftf45r",
-   "source": "godpeople",
-   "title": "교육파트 사역자를 모십니다.",
-   "church": "꿈소망교회",
-   "region": "서울",
-   "area": null,
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육목사",
-    "교육전도사",
-    "찬양사역"
-   ],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=7DUgs034ax",
-   "firstSeen": "2026-10-19T03:19:22.829Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "gp-7d7h3t",
-   "dk": "7d7h3t",
-   "source": "godpeople",
-   "title": "유초등부를 맡을 파트타임사역자를 모집합니다. 이중직가능하며 …",
-   "church": "동행하는교회",
-   "region": "경기",
-   "area": "경기 성남시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육전도사",
-    "아동부",
-    "유초등부"
-   ],
-   "pay": {
-    "min": 50,
-    "max": 50,
-    "label": "월 50만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "심방전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=6XXbvv5E1g",
-   "firstSeen": "2026-10-19T03:19:22.829Z",
-   "addr": "경기 성남시 분당구 성남대로171번길 8",
-   "info": {
-    "work": [
-     "주일만"
-    ],
-    "docs": [
-     "이력서",
-     "신앙고백·간증"
-    ]
-   }
-  },
-  {
-   "id": "gp-4lyas5",
-   "dk": "4lyas5",
-   "source": "godpeople",
-   "title": "송파 오금동 \"평강교회\" 에서 청년부 파트 사역자분을…",
-   "church": "평강교회",
-   "region": "서울",
-   "area": "서울 송파구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육전도사",
-    "청년부"
-   ],
-   "pay": {
-    "min": 100,
-    "max": 100,
-    "label": "월 100만원",
-    "roles": [
-     {
-      "role": "파트",
-      "v": 100
-     },
-     {
-      "role": "파트",
-      "v": 100
-     }
-    ]
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5QqCWOMaWL",
-   "firstSeen": "2026-10-19T03:19:22.829Z",
-   "addr": "서울 송파구 성내천로 8",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "신앙고백·간증"
-    ]
-   }
-  },
-  {
-   "id": "mt-1aur7cb",
-   "dk": "1aur7cb",
-   "source": "mtu",
-   "title": "[중부/논현] 인천제일교회에서 사역자(부목사 또는 전도사)를 모십니다.",
-   "church": "인천제일교회",
-   "region": "인천",
-   "area": "인천 남동구",
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "인천 남동구 논현로 12",
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "설교(영상·원고)"
-    ],
-    "maxAge": 39
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=5&brdIdx=20810",
-   "firstSeen": "2026-10-19T03:19:22.829Z"
-  },
-  {
-   "id": "mt-caww9g",
-   "dk": "caww9g",
-   "source": "mtu",
-   "title": "[서울/강북] 우이교회에서 파트전도사님을 모십니다.",
-   "church": "우이교회",
-   "region": "서울",
-   "area": "서울 강북구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "addr": "서울 강북구 삼양로 97길 1",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.mtu.ac.kr/mtu/board/view.do?mId=162&page=5&brdIdx=20808",
-   "firstSeen": "2026-10-19T03:19:22.829Z"
-  },
-  {
-   "id": "sj-1ewqmaf",
-   "dk": "1ewqmaf",
-   "source": "sjs",
-   "title": "경기 광주 한소망교회에서 부목사님을 모십니다.",
-   "church": "한소망교회",
-   "region": "경기",
-   "area": "경기 광주시",
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 220,
-    "max": 220,
-    "label": "월 220만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 부목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50750&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
-   "firstSeen": "2026-10-19T03:19:22.829Z",
-   "addr": "경기 광주시 신현동",
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "설교(영상·원고)"
-    ],
-    "maxAge": 45
-   }
-  },
-  {
-   "id": "sj-1a85ooq",
-   "dk": "1a85ooq",
-   "source": "sjs",
-   "title": "경기도 광주 한소망교회에서 유치부를 담당할 교육목사님 또는 교육전도사님을 모십니다.",
-   "church": "한소망교회",
-   "region": "경기",
-   "area": "경기 광주시",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "min": 100,
-    "max": 100,
-    "label": "월 100만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50748&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
-   "firstSeen": "2026-10-19T03:19:22.829Z",
-   "addr": "경기 광주시 신현동",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서"
-    ]
-   }
-  },
-  {
-   "id": "cs-191wrbc",
-   "dk": "191wrbc",
-   "source": "chongshin",
-   "title": "의정부함께하는교회 전임사역자를 모십니다.",
-   "church": "함께하는교회",
-   "region": "경기",
-   "area": "경기 의정부시",
-   "positions": [
-    "전임 전도사"
-   ],
-   "dept": "유초등부, 청년부와 주중행정",
-   "tags": [],
-   "pay": {
-    "min": 230,
-    "max": 230,
-    "label": "월 230만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "전임 부목사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123509",
-   "firstSeen": "2026-10-19T03:19:22.828Z"
-  },
-  {
-   "id": "cs-eje2rk",
-   "dk": "eje2rk",
-   "source": "chongshin",
-   "title": "★과천약수교회에서 파트 사역자를 모십니다(영아부, 유치부)",
-   "church": "과천약수교회",
-   "region": "경기",
-   "area": "경기 과천시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "영아부, 유치부",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "강도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123507",
-   "firstSeen": "2026-10-19T03:19:22.828Z"
-  },
-  {
-   "id": "cs-1wq23kb",
-   "dk": "1wq23kb",
-   "source": "chongshin",
-   "title": "대구문화교회에서 말씀 사역을 함께 할 전임사역자를 초빙합니다.",
-   "church": "대구문화교회",
-   "region": "대구",
-   "area": "대구 남구",
-   "positions": [
-    "전임 전도사"
-   ],
-   "dept": "아래 참고",
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123503",
-   "firstSeen": "2026-10-19T03:19:22.828Z"
-  },
-  {
-   "id": "cs-1h3anqb",
-   "dk": "1h3anqb",
-   "source": "chongshin",
-   "title": "강남교회(노량진)에서 동역자를 모십니다 [전임여전도사/파트/인턴]",
-   "church": "강남교회",
-   "region": "서울",
-   "area": "서울 동작구",
-   "positions": [
-    "파트 교육전도사",
-    "심방전도사"
-   ],
-   "dept": "아래 참조",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "전임 전도사",
-    "심방전도사"
-   ],
-   "denomination": "대한예수교장로회 합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123501",
-   "firstSeen": "2026-10-19T03:19:22.828Z"
-  },
-  {
-   "id": "cs-s2puwu",
-   "dk": "s2puwu",
-   "source": "chongshin",
-   "title": "배곧동산교회에서 2027년 함께 할 전임교역자를 모십니다.",
-   "church": "배곧동산교회",
-   "region": "경기",
-   "area": "경기 시흥시",
-   "positions": [
-    "전임 전도사"
-   ],
-   "dept": "아래참조",
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "denomination": "장로교 합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123480",
-   "firstSeen": "2026-10-19T03:19:22.828Z"
-  },
-  {
-   "id": "cs-ua0j9z",
-   "dk": "ua0j9z",
-   "source": "chongshin",
-   "title": "잠실새내교회 교구 전임목사, 교육부서 파트전도사 모집합니다.",
-   "church": "잠실새내교회",
-   "region": "서울",
-   "area": "서울 송파구",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 부목사"
-   ],
-   "dept": "아래",
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 부목사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123478",
-   "firstSeen": "2026-10-19T03:19:22.828Z"
-  },
-  {
-   "id": "gp-aoxwcz",
-   "dk": "aoxwcz",
-   "source": "godpeople",
-   "title": "창천교회에서 함께 동역하실 심방전도사님을 모십니다.",
-   "church": "창천교회",
-   "region": "서울",
-   "area": "서울 서대문구",
-   "positions": [
-    "전임 전도사",
-    "심방전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "전임전도사",
-    "심방전도사"
-   ],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "심방전도사"
-   ],
-   "addr": "서울 서대문구 연세로 38",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "신앙고백·간증"
-    ],
-    "maxAge": 57
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=5sAVcZmnSd",
-   "firstSeen": "2026-10-18T21:19:24.464Z"
-  },
-  {
-   "id": "gp-1nphn1t",
-   "dk": "1nphn1t",
-   "source": "godpeople",
-   "title": "광은교회에서 교구 심방전도사님을 모십니다.",
-   "church": "광은교회",
-   "region": "경기",
-   "area": "경기 광명시",
-   "positions": [
-    "심방전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "심방전도사"
-   ],
-   "pay": {
-    "min": 230,
-    "max": 230,
-    "label": "월 230만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "심방전도사"
-   ],
-   "addr": "경기 광명시 광오로 3",
-   "info": {
-    "perks": [
-     "4대보험"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "신앙고백·간증"
-    ],
-    "maxAge": 55
-   },
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": false,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=3vLbAQ3Ekf",
-   "firstSeen": "2026-10-18T21:19:24.464Z"
-  },
-  {
-   "id": "gp-1mk6fdd",
-   "dk": "1mk6fdd",
-   "source": "godpeople",
-   "title": "오산침례교회에서 파트사역자를 모십니다.(유치부파트전도사, 음…",
-   "church": "오산침례교회",
-   "region": "경기",
-   "area": "경기 오산시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [
-    "교육전도사",
-    "찬양사역",
-    "유아유치부"
-   ],
-   "pay": {
-    "min": 100,
-    "max": 120,
-    "label": "월 100~120만원",
-    "roles": [
-     {
-      "role": "파트",
-      "v": 100
-     },
-     {
-      "role": "목사",
-      "v": 120
-     },
-     {
-      "role": "파트",
-      "v": 100
-     },
-     {
-      "role": "목사",
-      "v": 120
-     },
-     {
-      "role": "파트",
-      "v": 100
-     },
-     {
-      "role": "목사",
-      "v": 120
-     }
-    ]
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=1WeKhsnuVI",
-   "firstSeen": "2026-10-18T21:19:24.464Z",
-   "addr": "경기 오산시 은여울로 17",
-   "info": {
-    "work": [
-     "토·주일"
-    ],
-    "perks": [
-     "교통비"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "신앙고백·간증"
-    ]
-   }
-  },
-  {
-   "id": "gp-hg5git",
-   "dk": "hg5git",
-   "source": "godpeople",
-   "title": "수원중앙침례교회 SNS 홍보 디지털 콘텐츠 담당자 모집 사역자 …",
-   "church": "수원중앙침례교회",
-   "region": "경기",
-   "area": "경기 수원시",
-   "positions": [
-    "전임 전도사",
-    "전임 부목사"
-   ],
-   "dept": null,
-   "tags": [
-    "행정목사",
-    "전임전도사",
-    "행정전도사"
-   ],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": "채용시까지",
-   "closed": false,
-   "truncated": true,
-   "url": "https://recruit.godpeople.com/?GO=recruit_view&rc_idxx=2gEoBXjhUa",
-   "firstSeen": "2026-10-18T21:19:24.464Z",
-   "addr": "경기 수원시 팔달구 매산로 108",
-   "info": {
-    "work": [
-     "주6일"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "신앙고백·간증"
-    ]
-   }
-  },
-  {
-   "id": "ds-1h6q4wu",
-   "dk": "1h6q4wu",
-   "source": "daeshin",
-   "title": "안산서현교회에서 동역자분을 귀하게 모십니다",
-   "church": "안산서현교회",
-   "region": "경기",
-   "area": null,
-   "positions": [
-    "교역자(직책 미상)"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.daeshin.ac.kr/html/05_community/03.php?AT=V&b_id=0001569499999999",
-   "firstSeen": "2026-10-18T21:19:24.464Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "cs-1h6q4wu",
-   "dk": "1h6q4wu",
-   "source": "chongshin",
-   "title": "안산서현교회에서 동역자분을 귀하게 모십니다",
-   "church": "안산서현교회",
-   "region": "경기",
-   "area": "경기 안산시",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래 글 참고",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123473",
-   "firstSeen": "2026-10-18T21:19:24.463Z"
-  },
-  {
-   "id": "sj-c49ypq",
-   "dk": "c49ypq",
-   "source": "sjs",
-   "title": "대구신암교회에서 교구 및 교육부서를 담당할 사역자를 모십니다",
-   "church": "대구신암교회",
-   "region": "대구",
-   "area": "대구 동구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "준전임 전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50745&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
-   "firstSeen": "2026-10-15T03:19:26.863Z",
-   "addr": "대구 동구 아양로14길 17",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "cs-m19la4",
-   "dk": "m19la4",
-   "source": "chongshin",
-   "title": "전농중앙교회에서 함께 사역할 좋은 동역자(전임목사 & 교육전도사 or 교육목사)를 초빙합니다.",
-   "church": "전농중앙교회",
-   "region": "서울",
-   "area": "서울 동대문구",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 부목사"
-   ],
-   "dept": "아래 참조",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 부목사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123532",
-   "firstSeen": "2026-10-14T09:19:31.447Z"
-  },
-  {
-   "id": "cs-dk17j0",
-   "dk": "dk17j0",
-   "source": "chongshin",
-   "title": "울산대영교회에서 동역자(전임, 파트)를 모십니다.",
-   "church": "울산대영교회",
-   "region": "울산",
-   "area": "울산 북구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "내용 참조",
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "전임 전도사",
-    "강도사"
-   ],
-   "denomination": "예장합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123547",
-   "firstSeen": "2026-10-13T09:19:29.946Z"
-  },
-  {
-   "id": "bp-c49ypq",
-   "dk": "c49ypq",
-   "source": "bpu",
-   "title": "대구신암교회에서 교구 및 교육부서를 담당할 사역자를 모십니다",
-   "church": "대구신암교회",
-   "region": "대구",
-   "area": "대구 동구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "준전임 전도사"
-   ],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=101953&BoardMstNo=6",
-   "firstSeen": "2026-10-13T03:14:56.486Z",
-   "addr": "대구 동구 아양로14길 17",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "cs-as04g7",
-   "dk": "as04g7",
-   "source": "chongshin",
-   "title": "강서구 늘빛교회에서 전임 및 파트사역자(유초등부,청년교회)를 모십니다.",
-   "church": "늘빛교회",
-   "region": "서울",
-   "area": "서울 강서구",
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": "아래참조",
-   "tags": [],
-   "pay": {
-    "min": 130,
-    "max": 280,
-    "label": "월 130~280만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사",
-    "준전임 전도사",
-    "전임 전도사"
-   ],
-   "denomination": "대한예수교장로회(합동)",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123537",
-   "firstSeen": "2026-10-12T11:42:08.794Z"
-  },
-  {
-   "id": "sj-eyhkaa",
-   "dk": "eyhkaa",
-   "source": "sjs",
-   "title": "동현교회에서 함께 사역할 사역자를 모십니다.(기존지원자유효)",
-   "church": "동현교회",
-   "region": null,
-   "area": null,
-   "positions": [
-    "교역자(직책 미상)"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.sjs.ac.kr/ht_ml/w_04ed/4600.php?pagetype=&bbs_idx=50744&pageno=1&pagekind=c&bbsid=main4600&cafeid=&ref_code=&keyword=&keyfield=&category=&qstr=&gopage=/ht_ml/w_04ed/4600.php?pagetype=|*pageno=1|*bbsid=main4600",
-   "firstSeen": "2026-10-12T05:26:53.699Z",
-   "addr": null,
-   "info": {
-    "perks": [
-     "사택"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "hi-c49ypq",
-   "dk": "c49ypq",
-   "source": "hanil",
-   "title": "대구신암교회에서 교구 및 교육부서를 담당할 사역자를 모십니다",
-   "church": "대구신암교회",
-   "region": "대구",
-   "area": null,
-   "positions": [
-    "파트 교육전도사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [],
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.hanil.ac.kr/portal/default/bbs/view.do?menuId=M0004000500000000&boardSeq=105041",
-   "firstSeen": "2026-10-07T07:28:05.758Z",
-   "addr": null,
-   "info": null
-  },
-  {
-   "id": "bp-mlybod",
-   "dk": "mlybod",
-   "source": "bpu",
-   "title": "울산세계로교회에서 교육목사(교육전도사)님을 모십니다.",
-   "church": "울산세계로교회",
-   "region": "울산",
-   "area": "울산 북구",
-   "positions": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "dept": null,
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "denomination": null,
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.bpu.ac.kr/Board/BoardView.aspx?BoardNo=101959&BoardMstNo=6",
-   "firstSeen": "2026-10-07T07:28:05.758Z",
-   "posHint": [
-    "파트 교육전도사",
-    "파트 목사"
-   ],
-   "addr": "울산 북구",
-   "info": {
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "가족관계증명서"
-    ]
-   }
-  },
-  {
-   "id": "cs-1ng6cb2",
-   "dk": "1ng6cb2",
-   "source": "chongshin",
-   "title": "충정교회에서 동역자를 모십니다",
-   "church": "충정교회",
-   "region": "경기",
-   "area": "경기 고양시",
-   "positions": [
-    "파트 교육전도사",
-    "전임 부목사"
-   ],
-   "dept": "아래 참조",
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "파트 교육전도사",
-    "전임 부목사"
-   ],
-   "denomination": "합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123485",
-   "firstSeen": "2026-10-07T06:34:51.990Z"
-  },
-  {
-   "id": "cs-qpubqk",
-   "dk": "qpubqk",
-   "source": "chongshin",
-   "title": "양문교회'(서울 동작구)에서 동역자를 정중히 모십니다.",
-   "church": "양문교회",
-   "region": "서울",
-   "area": "서울 동작구",
-   "positions": [
-    "전임 전도사",
-    "심방전도사"
-   ],
-   "dept": "교구 전임 여전도사",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사",
-    "심방전도사"
-   ],
-   "denomination": "대한예수교장로회 합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123487",
-   "firstSeen": "2026-10-07T06:34:51.990Z"
-  },
-  {
-   "id": "cs-emwqf8",
-   "dk": "emwqf8",
-   "source": "chongshin",
-   "title": "옥수중앙교회에서 동역할 청년부(전임) 교역자를 모십니다.",
-   "church": "옥수중앙교회",
-   "region": "서울",
-   "area": "서울 성동구",
-   "positions": [
-    "전임 전도사"
-   ],
-   "dept": "청년부",
-   "tags": [],
-   "pay": {
-    "note": "내규·협의"
-   },
-   "payChecked": true,
-   "posHint": [
-    "전임 전도사"
-   ],
-   "denomination": "대한예수교장로회 합동",
-   "date": "2026-10-19",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1123484",
    "firstSeen": "2026-10-07T06:34:51.990Z"
   }
  ]

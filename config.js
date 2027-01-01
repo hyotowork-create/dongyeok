@@ -40,6 +40,15 @@ window.SITE_CONFIG = {
       source: 'https://github.com/hyotowork-create/Seraphim'
     },
     {
+      id: 'studio',
+      name: '동역스튜디오',
+      summary: '설교 원고 하나로 주보 칼럼부터 예배용 PPT까지 — 목회자료 5가지를 만들어 주는 도구',
+      features: ['주보 칼럼·성경공부 교안·소그룹 나눔지', '설교 PPT 구성안과 예배용 PPT 8장 내려받기', '카카오톡·인스타그램용 나눔카드 3장', '숏츠·주일광고 대본과 자막 파일', 'AI가 만든 초안이니 사용 전에 꼭 살펴보세요'],
+      platforms: '웹 브라우저(설치 없음)',
+      license: '무료 · 로그인 없음 · AI 생성 하루 5회',
+      link: 'https://dongyeok-studio.hyotowork.workers.dev/'
+    },
+    {
       id: 'sermon',
       name: 'Sermon Insight',
       summary: '강단의 말이 본문에 뿌리내리고 있는지 비춰 보는 설교 분석 도구',

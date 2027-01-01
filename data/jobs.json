@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:20:05.983Z",
+ "updatedAt": "2027-01-01T09:20:06.487Z",
  "deepAt": "2027-01-01",
  "sources": [
   {
@@ -67,7 +67,7 @@
    "group": "신학교",
    "home": "https://www.kwangshin.ac.kr/front/boardList.do?brd_mgrno=184&menu_no=467",
    "status": "ok",
-   "note": "맥에서 보충 수집(2026-12-31) — 해외 접속 차단",
+   "note": "맥에서 보충 수집(2027-01-01) — 해외 접속 차단",
    "failed": "robots robots.txt에 접근할 수 없어 수집하지 않음 (www.kwangshin.ac.kr: fetch failed)",
    "count": 10
   },
@@ -101,7 +101,7 @@
    "group": "신학교",
    "home": "https://www.bpu.ac.kr/Board/BoardList.aspx?CategoryNo=1&PageNo=1&KeyWord=&KeyField=&BoardMstNo=6",
    "status": "ok",
-   "count": 7,
+   "count": 6,
    "note": "robots.txt 내용 확인 불가(규칙 없음으로 처리) — 기관에 허락 받기 권장"
   },
   {
@@ -159,7 +159,7 @@
    "group": "신학교",
    "home": "https://www.acts.ac.kr/modules/board/bd_list.asp?id=acts_csrd_guide&ca_no=1&left=unilife3_12",
    "status": "ok",
-   "note": "맥에서 보충 수집(2026-12-31) — 해외 접속 차단",
+   "note": "맥에서 보충 수집(2027-01-01) — 해외 접속 차단",
    "failed": "error fetch failed (ECONNRESET)",
    "count": 10
   },
@@ -432,6 +432,94 @@
    "truncated": false,
    "url": "https://bbs.kr.christianitydaily.com/?bo_table=minister&wr_id=19807&page=1",
    "firstSeen": "2026-12-31T21:23:43.824Z"
+  },
+  {
+   "id": "cs-1t8gvkl",
+   "dk": "1t8gvkl",
+   "source": "chongshin",
+   "title": "울산서현교회를 함께 세워 갈 전임목사님을 모십니다",
+   "church": "울산서현교회",
+   "region": "울산",
+   "area": "울산 울주군",
+   "positions": [
+    "전임 부목사"
+   ],
+   "dept": "/",
+   "tags": [],
+   "pay": null,
+   "payChecked": true,
+   "posHint": [
+    "전임 부목사",
+    "심방전도사"
+   ],
+   "addr": "울산 울주군 굴화리",
+   "info": {
+    "perks": [
+     "사택",
+     "퇴직금",
+     "식대",
+     "교통비"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ],
+    "maxAge": 45
+   },
+   "denomination": "예장합동",
+   "date": "2027-01-01",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130215",
+   "firstSeen": "2026-11-25T09:19:24.745Z"
+  },
+  {
+   "id": "cs-1vzlv9s",
+   "dk": "1vzlv9s",
+   "source": "chongshin",
+   "title": "인천 낮은숲교회에서 교구심방/유아유치부 사역자(전임)를 모십니다.",
+   "church": "낮은숲교회",
+   "region": "인천",
+   "area": "인천 미추홀구",
+   "positions": [
+    "심방전도사"
+   ],
+   "dept": "교구/유아유치부",
+   "tags": [],
+   "pay": {
+    "min": 200,
+    "max": 200,
+    "label": "월 200만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "심방전도사"
+   ],
+   "addr": "인천 미추홀구 학익동",
+   "info": {
+    "perks": [
+     "사택 보조",
+     "교통비"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "가족관계증명서"
+    ]
+   },
+   "denomination": "예장 합동",
+   "date": "2027-01-01",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130216",
+   "firstSeen": "2026-11-16T09:24:26.756Z"
   },
   {
    "id": "mn-1i788pz",
@@ -1885,12 +1973,6 @@
     "roles": []
    },
    "payChecked": true,
-   "denomination": null,
-   "date": "2026-12-30",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43401",
    "posHint": [
     "파트 교육전도사"
    ],
@@ -1906,6 +1988,12 @@
      "가족관계증명서"
     ]
    },
+   "denomination": null,
+   "date": "2026-12-30",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43401",
    "firstSeen": "2026-12-30T09:19:14.124Z"
   },
   {
@@ -1926,12 +2014,6 @@
     "note": "내규·협의"
    },
    "payChecked": true,
-   "denomination": null,
-   "date": "2026-12-30",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43400",
    "posHint": [
     "전임 전도사",
     "전임 부목사"
@@ -1945,6 +2027,12 @@
      "가족관계증명서"
     ]
    },
+   "denomination": null,
+   "date": "2026-12-30",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43400",
    "firstSeen": "2026-12-30T09:19:14.124Z"
   },
   {
@@ -3337,12 +3425,6 @@
     "note": "내규·협의"
    },
    "payChecked": true,
-   "denomination": null,
-   "date": "2026-12-29",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43392",
    "posHint": [
     "파트 교육전도사"
    ],
@@ -3354,6 +3436,12 @@
      "가족관계증명서"
     ]
    },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43392",
    "firstSeen": "2026-12-30T09:19:14.124Z"
   },
   {
@@ -5710,12 +5798,12 @@
     "note": "내규·협의"
    },
    "payChecked": true,
-   "denomination": null,
-   "date": "2026-12-29",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43393",
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 전도사",
+    "전임 부목사"
+   ],
    "addr": null,
    "info": {
     "docs": [
@@ -5727,6 +5815,12 @@
     ],
     "maxAge": 45
    },
+   "denomination": null,
+   "date": "2026-12-29",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43393",
    "firstSeen": "2026-11-16T06:18:43.764Z"
   },
   {
@@ -7280,6 +7374,7 @@
    "tags": [],
    "pay": null,
    "payChecked": true,
+   "posHint": [],
    "addr": null,
    "info": {
     "docs": [
@@ -7985,12 +8080,6 @@
     "note": "내규·협의"
    },
    "payChecked": true,
-   "denomination": null,
-   "date": "2026-12-28",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43390",
    "posHint": [
     "전임 전도사"
    ],
@@ -8005,6 +8094,12 @@
      "설교(영상·원고)"
     ]
    },
+   "denomination": null,
+   "date": "2026-12-28",
+   "deadline": null,
+   "closed": false,
+   "truncated": false,
+   "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43390",
    "firstSeen": "2026-10-13T05:58:35.920Z"
   },
   {
@@ -12581,15 +12676,15 @@
    "tags": [],
    "pay": null,
    "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
    "denomination": null,
    "date": "2026-12-23",
    "deadline": null,
    "closed": false,
    "truncated": false,
    "url": "https://www.kwangshin.ac.kr/front/boardView.do?brd_mgrno=184&menu_no=467&brd_no=43388",
-   "posHint": [],
-   "addr": null,
-   "info": null,
    "firstSeen": "2026-12-23T21:24:02.754Z"
   },
   {
@@ -14680,7 +14775,8 @@
    "closed": false,
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130079",
-   "firstSeen": "2026-12-12T09:19:25.323Z"
+   "firstSeen": "2026-12-12T09:19:25.323Z",
+   "miss": 1
   },
   {
    "id": "cd-12wdz8l",
@@ -20866,50 +20962,6 @@
    "truncated": false,
    "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130039",
    "firstSeen": "2026-11-28T09:19:09.166Z"
-  },
-  {
-   "id": "cs-1t8gvkl",
-   "dk": "1t8gvkl",
-   "source": "chongshin",
-   "title": "울산서현교회를 함께 세워 갈 전임목사님을 모십니다",
-   "church": "울산서현교회",
-   "region": "울산",
-   "area": "울산 울주군",
-   "positions": [
-    "전임 부목사"
-   ],
-   "dept": "/",
-   "tags": [],
-   "pay": null,
-   "payChecked": true,
-   "posHint": [
-    "전임 부목사",
-    "심방전도사"
-   ],
-   "addr": "울산 울주군 굴화리",
-   "info": {
-    "perks": [
-     "사택",
-     "퇴직금",
-     "식대",
-     "교통비"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "설교(영상·원고)",
-     "가족관계증명서"
-    ],
-    "maxAge": 45
-   },
-   "denomination": "예장합동",
-   "date": "2026-12-21",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://dept.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1130033",
-   "firstSeen": "2026-11-25T09:19:24.745Z"
   },
   {
    "id": "cd-1u2bss7",
@@ -103532,50 +103584,6 @@
    "closed": false,
    "truncated": false,
    "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1127769",
-   "firstSeen": "2026-11-16T09:24:26.756Z"
-  },
-  {
-   "id": "cs-1vzlv9s",
-   "dk": "1vzlv9s",
-   "source": "chongshin",
-   "title": "인천 낮은숲교회에서 교구심방/유아유치부 사역자(전임)를 모십니다.",
-   "church": "낮은숲교회",
-   "region": "인천",
-   "area": "인천 미추홀구",
-   "positions": [
-    "심방전도사"
-   ],
-   "dept": "교구/유아유치부",
-   "tags": [],
-   "pay": {
-    "min": 200,
-    "max": 200,
-    "label": "월 200만원",
-    "roles": []
-   },
-   "payChecked": true,
-   "posHint": [
-    "심방전도사"
-   ],
-   "addr": "인천 미추홀구 학익동",
-   "info": {
-    "perks": [
-     "사택 보조",
-     "교통비"
-    ],
-    "docs": [
-     "이력서",
-     "자기소개서",
-     "졸업·재학증명서",
-     "가족관계증명서"
-    ]
-   },
-   "denomination": "예장 합동",
-   "date": "2026-11-18",
-   "deadline": null,
-   "closed": false,
-   "truncated": false,
-   "url": "https://www.csu.ac.kr/?m1=page_ministry_detail&menu_id=1110&board_content_id=1127768",
    "firstSeen": "2026-11-16T09:24:26.756Z"
   },
   {

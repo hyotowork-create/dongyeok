@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T22:39:23.305Z",
+ "updatedAt": "2027-01-01T08:45:44.283Z",
  "sources": [
   {
    "id": "kwangshin",
@@ -34,8 +34,28 @@
    ],
    "dept": null,
    "tags": [],
-   "pay": null,
-   "payChecked": false,
+   "pay": {
+    "min": 100,
+    "max": 160,
+    "label": "월 100~160만원",
+    "roles": []
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사"
+   ],
+   "addr": "서울 관악구",
+   "info": {
+    "perks": [
+     "퇴직금",
+     "식대"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
    "denomination": null,
    "date": "2026-12-30",
    "deadline": null,
@@ -56,8 +76,23 @@
    ],
    "dept": null,
    "tags": [],
-   "pay": null,
-   "payChecked": false,
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": "전북 익산시 선화로 125",
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ]
+   },
    "denomination": null,
    "date": "2026-12-30",
    "deadline": null,
@@ -221,8 +256,27 @@
    ],
    "dept": null,
    "tags": [],
-   "pay": null,
-   "payChecked": false,
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사",
+    "파트 목사",
+    "전임 전도사",
+    "전임 부목사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "졸업·재학증명서",
+     "설교(영상·원고)",
+     "가족관계증명서"
+    ],
+    "maxAge": 45
+   },
    "denomination": null,
    "date": "2026-12-29",
    "deadline": null,
@@ -243,8 +297,21 @@
    ],
    "dept": null,
    "tags": [],
-   "pay": null,
-   "payChecked": false,
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "파트 교육전도사"
+   ],
+   "addr": null,
+   "info": {
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "가족관계증명서"
+    ]
+   },
    "denomination": null,
    "date": "2026-12-29",
    "deadline": null,
@@ -265,8 +332,24 @@
    ],
    "dept": null,
    "tags": [],
-   "pay": null,
-   "payChecked": false,
+   "pay": {
+    "note": "내규·협의"
+   },
+   "payChecked": true,
+   "posHint": [
+    "전임 전도사"
+   ],
+   "addr": null,
+   "info": {
+    "perks": [
+     "사택"
+    ],
+    "docs": [
+     "이력서",
+     "자기소개서",
+     "설교(영상·원고)"
+    ]
+   },
    "denomination": null,
    "date": "2026-12-28",
    "deadline": null,
@@ -288,7 +371,10 @@
    "dept": null,
    "tags": [],
    "pay": null,
-   "payChecked": false,
+   "payChecked": true,
+   "posHint": [],
+   "addr": null,
+   "info": null,
    "denomination": null,
    "date": "2026-12-23",
    "deadline": null,
@@ -496,6 +582,7 @@
    "tags": [],
    "pay": null,
    "payChecked": true,
+   "posHint": [],
    "addr": null,
    "info": {
     "docs": [

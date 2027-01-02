@@ -12,7 +12,7 @@ import { spawnSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
-import { Http, KrRelay, BlockedError, RobotsError, isNotJob, CLERGY, classifyPositions, parseSalary, cleanTitle, cleanChurch, extractChurch, churchKey, titleKey, normRegion, areaOf, regionFromTitle, settleRegion, parseAddress, parseInfo, PERK_NAMES, extractPositions, parseDate, kstToday, fnv, dropVanished } from './lib.mjs';
+import { Http, KrRelay, BlockedError, RobotsError, isNotJob, CLERGY, classifyPositions, parseSalary, cleanTitle, cleanChurch, extractChurch, churchKey, titleKey, normRegion, areaOf, regionFromTitle, settleRegion, parseAddress, parseInfo, PERK_NAMES, extractPositions, parseDate, kstToday, fnv, dropVanished, markZero } from './lib.mjs';
 import chongshin from './sources/chongshin.mjs';
 import puts from './sources/puts.mjs';
 import mtu from './sources/mtu.mjs';
@@ -137,9 +137,9 @@ async function main() {
   if (deep) { for (const s of SOURCES) s.pages = Math.max(s.pages, s.deepPages || DEEP_PAGES); console.log('오늘 첫 수집 — 목록을 깊게 읽음'); }
   const fresh = []; const statuses = [];
   for (const src of SOURCES) {
-    if (args.offline || (ONLY && !ONLY.has(src.id))) { const old = (prev.sources || []).find(s => s.id === src.id); if (old) statuses.push(old); continue; }
     const st = { id: src.id, name: src.name, group: src.group || '신학교', home: src.home, checkedAt: new Date().toISOString() };
     if (!src.enabled) { Object.assign(st, { status: 'off', note: src.disabledReason || '꺼짐' }); statuses.push(st); console.log(`- ${src.name}: 꺼짐 (${st.note})`); continue; }
+    if (args.offline || (ONLY && !ONLY.has(src.id))) { const old = (prev.sources || []).find(s => s.id === src.id); if (old) statuses.push(old); continue; }
     try {
       const raws = await src.collect({ http, today });
       const items = raws.map(r => toItem(src, r, today)).filter(x => x && /^https?:\/\//.test(x.url) && !isNotJob(x.title, src.id));   // 청빙 아닌 글은 처음부터 받지 않음(본문도 안 읽음)
@@ -201,6 +201,8 @@ async function main() {
   const liveOk = new Set(statuses.filter(s => s.status === 'ok' && !/맥/.test(s.note || '')).map(s => s.id));
   const { gone, held } = dropVanished(byId, fresh, liveOk);
   for (const s of statuses) { delete s.held; if (held.has(s.id)) { s.held = held.get(s.id); console.log(`${s.name}: 목록에서 한꺼번에 ${s.held}건이 안 보여 지우지 않음`); } }
+  markZero(statuses, prev.items || []);
+  for (const s of statuses) if (s.zero) console.log(`⚠ ${s.name}: 0건 — 저장된 공고는 ${s.zero}건인데 목록이 비어 옴`);
   if (gone.size) console.log(`원문 목록에서 사라진 공고 뺌: ${[...gone].map(([k, n]) => `${k} ${n}`).join(', ')}`);
   const seenNow = new Set(), firstDate = new Set(SOURCES.filter(s => s.firstDate).map(s => s.id));
   for (const it of fresh) {
@@ -236,7 +238,7 @@ async function main() {
   }
   let links = [];
   try { links = (JSON.parse(await readFile(join(ROOT, 'scraper', 'link-only.json'), 'utf8')).links || []).filter(l => /^https?:\/\//.test(l.url)); } catch { /* 없으면 생략 */ }
-  const data = { updatedAt: new Date().toISOString(), deepAt: deep ? today : prev.deepAt, sources: statuses.map(({ checkedAt, ...s }) => s), links, items };
+  const data = { updatedAt: args.offline ? prev.updatedAt : new Date().toISOString(), deepAt: deep ? today : prev.deepAt, sources: statuses.map(({ checkedAt, ...s }) => s), links, items };
   console.log(`합계 ${items.length}건 (이번 수집 ${fresh.length}건, 요청 ${http.count}회${http.relay ? `, 그중 서울 중계 ${http.relayCount}회(접속 실패로 다시 시도 ${http.relayRetry}회)` : ''})`);
   if (args.dry) { console.log(JSON.stringify(items.slice(0, 5), null, 2)); return; }
   // 켜진 출처가 모두 실패하면 파일을 건드리지 않고 실패로 끝냄 → GitHub Actions가 저장소 주인에게 실패 메일을 보냄

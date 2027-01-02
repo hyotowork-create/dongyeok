@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="동역">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="동역 · 부교역자 라운지">
-<meta property="og:description" content="신학교·교단·기독교 사이트 25곳의 청빙 공고를 하루 세 번 한곳에. 공고 아래에는 그 교회에서 먼저 사역한 동역자들의 평가.">
+<meta property="og:description" content="신학교·교단·기독교 사이트 24곳의 청빙 공고를 하루 세 번 한곳에. 공고 아래에는 그 교회에서 먼저 사역한 동역자들의 평가.">
 <meta property="og:url" content="https://hyotowork-create.github.io/dongyeok/">
 <meta property="og:image" content="https://images.unsplash.com/photo-1507692049790-de58290a4334?auto=format&amp;fit=crop&amp;w=1200&amp;h=630&amp;q=75">
 <meta property="og:image:width" content="1200">
@@ -636,7 +636,7 @@ dialog h2{font-size:20px;margin-bottom:6px}
     <div class="more-wrap"><button class="btn btn-line" id="jobs-more" type="button" hidden>더 보기</button></div>
     <section id="jobs-links" hidden style="margin-top:44px">
       <div class="sec-head"><h2>다른 청빙 게시판</h2></div>
-      <p class="hint" style="margin-bottom:12px">아래 게시판은 수집을 허락하지 않았거나 로그인이 필요해 목록에 넣지 않았습니다. 해당 사이트에서 직접 확인하세요.</p>
+      <p class="hint" style="margin-bottom:12px">아래 게시판은 자동 수집을 막아 두었거나 로그인이 필요해 목록에 넣지 않았습니다. 해당 사이트에서 직접 확인하세요.</p>
       <ul class="list box" id="jobs-links-list"></ul>
     </section>
   </div>
@@ -2510,7 +2510,7 @@ function renderHeroLive() {
     const k = new Date(new Date(d.updatedAt).getTime() + 9 * 3600e3), ymd = k.toISOString().slice(0, 10);
     const day = Math.round((Date.parse(ymd) - Date.parse('2026-10-12')) / 864e5) + 1;
     const asof = `${ymd.replace(/-/g, '.')}(${'일월화수목금토'[k.getUTCDay()]})`;
-    hs.innerHTML = stat(d.jobs, ['건', '청빙 공고(최근 70일)']) + stat(d.newJobs, ['건', '최근 2일 올라온 공고']) + stat(d.visits, ['회', `누적 방문 · 오픈 ${day}일째`]);
+    hs.innerHTML = stat(d.jobs, ['건', '청빙 공고(최근 70일)']) + stat(d.newJobs, ['건', '최근 2일 올라온 공고']) + stat(d.visits, ['회', `누적 화면 열람 · 오픈 ${day}일째`]);
     hs.hidden = false;
   }).catch(() => {});
   const pick = JOBS.filter(j => !jobOver(j)).slice(0, 18);

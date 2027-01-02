@@ -459,12 +459,22 @@ export function dropVanished(byId, fresh, liveOk) {
   return { gone, held };
 }
 
+/** 「정상」인데 0건인 출처를 표시(zero = 저장된 공고 수). 원래 글이 드문 곳(5건 미만)은 뺌 — 1/2 갓피플이 막혀 빈 목록을 주는데 5일 동안 정상으로 남은 일 */
+export function markZero(statuses, items) {
+  for (const s of statuses) {
+    delete s.zero;
+    const stored = s.status === 'ok' && s.count === 0 ? items.filter(it => it.source === s.id).length : 0;
+    if (stored >= 5) s.zero = stored;
+  }
+}
+
 /** 출처 상태에서 알릴 것 — scripts/status.mjs와 수집 워크플로 요약이 함께 씀. bad=false는 참고(평소에도 맥이 맡는 곳) */
 export function sourceAlerts(s) {
   const out = [];
   if (s.status === 'off') return out;
   if (s.status !== 'ok') out.push({ bad: true, text: `${s.status} — ${s.note || ''}` });
   if (s.partial) out.push({ bad: true, text: `일부만 모음 — ${s.partial}` });
+  if (s.zero) out.push({ bad: true, text: `0건 — 저장된 공고는 ${s.zero}건인데 목록이 비어 옴. 차단·게시판 개편인지 확인` });
   if (s.held) out.push({ bad: true, text: `목록에서 한꺼번에 ${s.held}건이 안 보임 — 게시판 개편인지 확인` });
   if (s.failed) out.push({ bad: /서울 중계 실패/.test(s.failed), text: `GitHub 실패를 맥 파일로 채움 — ${s.failed}` });
   return out;

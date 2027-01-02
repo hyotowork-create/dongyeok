@@ -6,7 +6,7 @@ import * as cheerio from 'cheerio';
 export default {
   id: 'godpeople', short: 'gp', name: '갓피플', group: '구인 사이트',
   home: 'https://recruit.godpeople.com/?GO=recruit_find&rc_tab=1',
-  enabled: true,
+  enabled: false, disabledReason: '사이트가 수집 로봇을 막음(2026-12-28부터 빈 목록, 2027-01-02부터 403·접속 확인 화면) — 우회하지 않고 링크만. 갓피플 허락 받으면 다시 켬',
   pages: 2,          // 1쪽 = 100건
   firstDate: true,   // 끌어올린 글은 목록에 오늘 시각으로 다시 나옴 → 처음 올린 날을 유지(12/4 운영자 결정)
   async collect({ http }) {

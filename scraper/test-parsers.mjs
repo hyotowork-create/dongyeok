@@ -3,7 +3,7 @@
 // 사이트 구조가 바뀌어 수집이 0건이 되면, 표본을 새로 저장하고 이 점검부터 맞춘다.
 import { readFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, robotsDelayMs, normRegion, overseasTitle, regionFromTitle, settleRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, runSummary } from './lib.mjs';
+import { Http, isNotJob, classifyPositions, parseSalary, parseRobots, robotsAllows, robotsDelayMs, normRegion, overseasTitle, regionFromTitle, settleRegion, extractChurch, extractPositions, cleanTitle, titleKey, parseDate, areaOf, parseAddress, parseInfo, dropVanished, sourceAlerts, markZero, runSummary } from './lib.mjs';
 import chongshin from './sources/chongshin.mjs';
 import mtu from './sources/mtu.mjs';
 import godpeople from './sources/godpeople.mjs';
@@ -229,5 +229,12 @@ await t('출처 알림·요약: 일부 수집·지우기 멈춤·가려진 실�
   for (const w of ['a 일부만', 'b 목록', 'd GitHub', 'e blocked']) assert.ok(bad.includes(w), w);
   assert.ok(info.startsWith('c GitHub') && !bad.includes('c GitHub') && !s.includes('\n'));
   assert.match(runSummary({ updatedAt: 'T', items: [], sources: [{ id: 'a', status: 'ok' }] }), /문제 출처: 없음 · 참고: 없음/);
+});
+await t('0건 경고: 공고가 있던 출처가 「정상 0건」이면 알림', async () => {
+  const items = [...Array(6)].map(() => ({ source: 'a' })).concat([{ source: 'b' }], [...Array(9)].map(() => ({ source: 'c' })));
+  const st = [{ id: 'a', status: 'ok', count: 0 }, { id: 'b', status: 'ok', count: 0 }, { id: 'c', status: 'ok', count: 3, zero: 9 }, { id: 'c', status: 'off' }];
+  markZero(st, items);
+  assert.deepEqual(st.map(s => s.zero), [6, undefined, undefined, undefined]);
+  assert.match(runSummary({ updatedAt: 'T', items: [], sources: st }), /문제 출처: a 0건 — 저장된 공고는 6건[^/]*참고: 없음/);
 });
 console.log(`\n${n}개 점검 통과`);
